@@ -1,0 +1,9 @@
+{
+  "_note": "Kun forskellen fra config.json. Køb efter et fald på 1,5 % fra toppen de sidste 15 minutter.",
+  "drop": 0.015,
+  "drop_window_sec": 900,
+  "cooldown_sec": 1800,
+  "take_profit": 0.01,
+  "stop_loss": 0.015,
+  "max_hold_sec": 7200
+}

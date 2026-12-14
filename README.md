@@ -33,3 +33,15 @@ Botten logger også, hvad prisen gjorde 1, 5, 15, 30 og 60 minutter efter **hver
 - **Start:** sker af sig selv. Når en runde slutter (ca. 23 timer), starter botten den næste. En vagt tjekker desuden, om den er gået i stå.
 - **Stop:** åbn Actions, vælg "eu vagt", tryk ... og *Disable workflow*. Stop derefter kørslen af "eu" med *Cancel workflow*.
 - **Nulstil:** slet `data/state.json`, mens botten er stoppet.
+
+## Tre ekstra forsøg
+
+Kører ved siden af, hver med egne $500, egen mappe og egen kørsel. Samme gebyr, samme indsats (20 %, højst 60 % i spil) og samme ærlige priser fra OKX' ordrebog. Ingen af dem bruger likvidationer til at købe.
+
+| Forsøg | Køber når | Sælger ved | Status |
+|---|---|---|---|
+| **Fald** | prisen er faldet 1,5 % fra toppen de sidste 15 minutter | +1 %, −1,5 % eller efter 2 timer | [datafald](datafald/STATUS.md) |
+| **Trend** | prisen slår den højeste pris fra den sidste time, og der er flest købere i bogen | 0,8 % under den bedste pris undervejs, −1,5 % eller efter 4 timer | [datatrend](datatrend/STATUS.md) |
+| **Følger** | BTC er steget 0,25 % på et minut, og en altcoin er steget under halvt så meget | +0,5 %, −0,5 % eller efter 15 minutter | [datafolger](datafolger/STATUS.md) |
+
+Alle tal er startgæt. Hvert forsøg logger kursen efter hvert signal, så de kan justeres ud fra data. Hvert forsøg venter efter et signal (30, 30 og 10 minutter), før samme mønt kan give et nyt.

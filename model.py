@@ -62,12 +62,13 @@ def direction(lam, threshold, imbalance, net, cfg):
 class Prices:
     """Én pris pr. sekund, seneste 15 minutter."""
 
-    def __init__(self):
+    def __init__(self, keep=1000):
         self.p = {}
+        self.keep = keep
 
     def add(self, sec, price):
         self.p[int(sec)] = price
-        if len(self.p) > 1000:
+        if len(self.p) > self.keep:
             for k in sorted(self.p)[:100]:
                 del self.p[k]
 
@@ -76,6 +77,17 @@ class Prices:
         start, end = int(start), int(end)
         v = [self.p[s] for s in range(start, end) if s in self.p]
         return sum(v) / len(v) if v and len(v) >= 0.85 * (end - start) else None
+
+    def high(self, start, end):
+        v = [self.p[s] for s in range(int(start), int(end)) if s in self.p]
+        return max(v) if len(v) >= 0.85 * (int(end) - int(start)) else None
+
+    def at(self, sec):
+        """Prisen ved et sekund, eller nærmeste inden for 3 sekunder før."""
+        for s in range(int(sec), int(sec) - 4, -1):
+            if s in self.p:
+                return self.p[s]
+        return None
 
     def sigma(self, now, window=600, step=5):
         """Volatilitet pr. kvadratrod-sekund fra 5-sekunders afkast."""

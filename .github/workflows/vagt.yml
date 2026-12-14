@@ -25,7 +25,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - run: |
-          for pair in eu.yml:data; do
+          for pair in eu.yml:data eu-fald.yml:datafald eu-trend.yml:datatrend eu-folger.yml:datafolger; do
             wf=${pair%%:*}; dir=${pair##*:}
             run=$(gh run list -w "$wf" --limit 20 --json databaseId,status \
                   --jq '[.[]|select(.status!="completed")][0].databaseId // empty')

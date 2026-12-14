@@ -75,4 +75,76 @@ def test_cascade_logs_event_and_follows_price(tmp_path, monkeypatch):
     book(c, 100.9, 101.1, t + 61)
     b.track(t + 61)
     assert b.p.s["events"][0]["after"] == [pytest.approx(0.01)]
-    assert "Prisen efter en kaskade" in eu.status({**b.p.s, "value": 500})
+    assert "Prisen efter et signal" in eu.status({**b.p.s, "value": 500})
+
+
+def run_mode(mode, code):
+    import os, subprocess
+    env = {**os.environ, "EU_MODE": mode}
+    r = subprocess.run([sys.executable, "-c", code], cwd=Path(__file__).parent, env=env, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    return r.stdout.strip()
+
+
+PRELUDE = """
+import eu
+b = eu.EU.__new__(eu.EU)
+b.c = {x: eu.Coin(0) for x in eu.CFG['assets']}
+def book(c, mid, t, ofi=0.0):
+    c.bids, c.asks, c.book_t, c.ofi = [(mid * .9999, 100)], [(mid * 1.0001, 100)], t, ofi
+def hist(c, f, t0, t1):
+    for s in range(t0, t1):
+        c.prices.add(s, f(s))
+"""
+
+
+def test_fald_signal():
+    out = run_mode("fald", PRELUDE + """
+c, t = b.c['SOL'], 10000
+hist(c, lambda s: 100.0, t - 900, t)
+book(c, 99.0, t); print(b.signal('SOL', c, t, False))
+book(c, 98.4, t); print(b.signal('SOL', c, t, False))
+c.last_signal = t - 60; print(b.signal('SOL', c, t, False))
+print(eu.DATA.name)
+""")
+    assert out.split() == ["None", "fald", "None", "datafald"]
+
+
+def test_trend_signal_and_trailing_stop(tmp_path):
+    out = run_mode("trend", PRELUDE + """
+c, t = b.c['ETH'], 10000
+hist(c, lambda s: 100.0 + (s % 7) * .01, t - 3600, t)
+book(c, 100.2, t, ofi=.5); print(b.signal('ETH', c, t, False))
+book(c, 100.2, t, ofi=-.5); print(b.signal('ETH', c, t, False))
+book(c, 100.0, t, ofi=.5); print(b.signal('ETH', c, t, False))
+print(eu.CFG['trail'])
+""")
+    assert out.split() == ["trend", "None", "None", "0.008"]
+
+
+def test_folger_signal():
+    out = run_mode("folger", PRELUDE + """
+t = 10000
+for k in ('BTC', 'XRP'):
+    hist(b.c[k], lambda s: 100.0, t - 120, t)
+book(b.c['BTC'], 100.3, t); book(b.c['XRP'], 100.05, t)
+print(b.signal('XRP', b.c['XRP'], t, False))
+book(b.c['XRP'], 100.25, t); print(b.signal('XRP', b.c['XRP'], t, False))
+print(b.signal('BTC', b.c['BTC'], t, False))
+""")
+    assert out.split() == ["folger", "None", "None"]
+
+
+def test_trailing_stop_sells(tmp_path, monkeypatch):
+    b = make(tmp_path, monkeypatch)
+    monkeypatch.setitem(eu.CFG, "trail", .008)
+    monkeypatch.setitem(eu.CFG, "take_profit", .10)
+    c, t = b.c["BNB"], 1000.0
+    book(c, 99.9, 100.0, t)
+    b.buy("BNB", "trend", t)
+    book(c, 102.0, 102.1, t + 60)
+    b.manage(t + 60)
+    book(c, 101.1, 101.2, t + 120)
+    b.manage(t + 120)
+    x = b.p.s["closed"][0]
+    assert x["why"] == "gevinst" and x["pnl"] > 0

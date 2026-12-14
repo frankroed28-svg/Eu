@@ -12,6 +12,7 @@ så indstillingerne senere kan vælges ud fra data.
 import argparse
 import asyncio
 import json
+import os
 import subprocess
 import time
 from datetime import datetime
@@ -21,10 +22,23 @@ from zoneinfo import ZoneInfo
 import model as m
 
 ROOT = Path(__file__).parent
-DATA = ROOT / "data"
+# EU_MODE vælger forsøg, hvert med egen saldo og egen mappe:
+#   kaskade = køb efter likvidationskaskader (data)
+#   fald    = køb efter et kraftigt fald på 15 minutter (datafald)
+#   trend   = køb, når prisen slår sin højeste pris den sidste time (datatrend)
+#   folger  = køb en altcoin, der halter efter et hurtigt BTC-hop (datafolger)
+MODE = os.environ.get("EU_MODE", "kaskade")
+DATA = ROOT / ("data" if MODE == "kaskade" else "data" + MODE)
 CFG = json.loads((ROOT / "config.json").read_text())
+if MODE != "kaskade":
+    CFG.update(json.loads((ROOT / f"config{MODE}.json").read_text()))
 DK = ZoneInfo("Europe/Copenhagen")
-NAMES = {"dyk": "Dyk (køb efter fald)", "squeeze": "Squeeze (køb under stigning)"}
+NAMES = {"kaskade": {"dyk": "Dyk (køb efter fald)", "squeeze": "Squeeze (køb under stigning)"},
+         "fald": {"fald": "Fald (køb efter kraftigt fald)"},
+         "trend": {"trend": "Trend (køb ved ny top)"},
+         "folger": {"folger": "Følger (halter efter BTC)"}}[MODE]
+TITLE = {"kaskade": "kaskader på almindelig kryptohandel", "fald": "køb efter kraftige fald", "trend": "køb ved ny top",
+         "folger": "altcoins, der halter efter BTC"}[MODE]
 
 
 def walk_book(levels, usd=None, qty=None):
@@ -47,6 +61,8 @@ class Coin:
         self.bids = self.asks = []
         self.book_t = self.ofi = self.ofi_t = 0.0
         self.hot = False
+        self.prices = m.Prices(keep=4000)
+        self.last_signal = 0.0
 
     @property
     def mid(self):
@@ -228,7 +244,9 @@ class EU:
             bid = c.bids[0][0]
             pos["best"], pos["worst"] = max(pos["best"], bid), min(pos["worst"], bid)
             r = bid / pos["entry"] - 1
-            if r >= CFG["take_profit"]:
+            if CFG.get("trail") and pos["best"] > pos["entry"] and bid <= pos["best"] * (1 - CFG["trail"]):
+                self.sell(pos, t, "gevinst" if r > 0 else "stop")
+            elif r >= CFG["take_profit"]:
                 self.sell(pos, t, "gevinst")
             elif r <= -CFG["stop_loss"]:
                 self.sell(pos, t, "stop")
@@ -245,21 +263,50 @@ class EU:
                     e["after"].append(c.mid / e["mid"] - 1 if self.fresh(c, t) and e["mid"] else None)
         self.p.s["events"] = self.p.s["events"][-3000:]
 
+    def signal(self, coin, c, t, hot):
+        """Navnet på strategien, hvis der er et købssignal nu, ellers None."""
+        if not self.fresh(c, t):
+            return None
+        if MODE == "kaskade":
+            if hot and not c.hot and c.hawkes.net:
+                return "squeeze" if c.hawkes.net > 0 else "dyk"
+            return None
+        if t - c.last_signal < CFG["cooldown_sec"]:
+            return None
+        if MODE == "fald":
+            top = c.prices.high(t - CFG["drop_window_sec"], t)
+            return "fald" if top and c.mid / top - 1 <= -CFG["drop"] else None
+        if MODE == "trend":
+            top = c.prices.high(t - CFG["trend_window_sec"], t - 60)
+            return "trend" if top and c.mid > top * (1 + CFG["breakout"]) and c.ofi > CFG["ofi_min"] else None
+        if MODE == "folger" and coin != "BTC":
+            b = self.c["BTC"]
+            b0, a0 = b.prices.at(t - CFG["lead_sec"]), c.prices.at(t - CFG["lead_sec"])
+            if b0 and a0 and self.fresh(b, t):
+                rb, ra = b.mid / b0 - 1, c.mid / a0 - 1
+                if rb >= CFG["btc_jump"] and ra < rb * CFG["lag_share"]:
+                    return "folger"
+        return None
+
     async def ticker(self):
         while True:
             t = time.time()
+            for c in self.c.values():
+                if self.fresh(c, t):
+                    c.prices.add(t, c.mid)
             for coin, c in self.c.items():
                 lam, mu = c.hawkes.read(t)
                 hot = lam >= m.cascade_threshold(mu, CFG)
-                if hot and not c.hot and self.fresh(c, t) and c.hawkes.net:
-                    strategy = "squeeze" if c.hawkes.net > 0 else "dyk"
+                strategy = self.signal(coin, c, t, hot)
+                c.hot = hot
+                if strategy:
+                    c.last_signal = t
                     self.p.s["events"].append({"t": t, "coin": coin, "strategy": strategy, "mid": c.mid,
                                                "ofi": c.ofi, "net": c.hawkes.net, "lam": lam, "after": []})
-                    self.log("KASKADE", coin, strategy, f"OFI {c.ofi:+.2f}")
+                    self.log("SIGNAL", coin, strategy, f"OFI {c.ofi:+.2f}")
                     why = self.buy(coin, strategy, t)
                     if why:
                         self.p.skip(why)
-                c.hot = hot
             self.manage(t)
             self.track(t)
             await asyncio.sleep(1 - time.time() % 1)
@@ -267,6 +314,7 @@ class EU:
     # ---------- rapport ----------
     def report(self, running=True):
         t = time.time()
+        self.p.s.update(mode=MODE, names=NAMES)
         self.p.s["prices"] = {k: f"{c.mid:.6g}" if self.fresh(c, t) else "ingen pris" for k, c in self.c.items()}
         self.p.s["mu"] = {k: c.hawkes.mu(t) for k, c in self.c.items()}  # til dashboardet
         self.p.s.update(updated=t, running=running, feeds=dict(self.feeds),
@@ -298,7 +346,7 @@ class EU:
 def status(s):
     when = lambda t: datetime.fromtimestamp(t, DK).strftime("%d/%m %H:%M")
     closed, value = s["closed"], s.get("value", s["cash"])
-    out = ["# eu: kaskader på almindelig kryptohandel (papirpenge)", "",
+    out = [f"# eu: {TITLE} (papirpenge)", "",
            f"Opdateret {when(s.get('updated', time.time()))}. {'Kører.' if s.get('running', True) else 'Session slut.'} "
            f"Startet {when(s['since'])}.", "",
            "| | |", "|---|---|",
@@ -307,7 +355,7 @@ def status(s):
            f"| Afsluttede handler | {len(closed)} ({sum(x['pnl'] > 0 for x in closed)} med gevinst) |",
            f"| Åbne handler | {len(s['open'])} |",
            f"| Betalt i gebyr | ca. ${sum(x['cost'] * CFG['fee'] * 2 for x in closed):,.2f} |",
-           f"| Kaskader set | {len(s['events'])} |", ""]
+           f"| Signaler set | {len(s['events'])} |", ""]
     if len(closed) < 300:
         out += ["Under 300 handler: resultatet kan sagtens være held eller uheld.", ""]
     out += ["## Pr. strategi", "", "| Strategi | Handler | Med gevinst | Resultat |", "|---|---|---|---|"]
@@ -315,8 +363,8 @@ def status(s):
         q = [x for x in closed if x["strategy"] == k]
         out.append(f"| {name} | {len(q)} | {sum(x['pnl'] > 0 for x in q)} | ${sum(x['pnl'] for x in q):+,.2f} |")
     hz = CFG["horizons_sec"]
-    out += ["", "## Prisen efter en kaskade", "",
-            "Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. "
+    out += ["", "## Prisen efter et signal", "",
+            "Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. "
             "En handel koster ca. 0,2 % i gebyr frem og tilbage plus spread.", "",
             "| Efter | " + " | ".join(f"{h // 60} min" for h in hz) + " |", "|---|" + "---|" * len(hz)]
     for k, name in NAMES.items():
@@ -344,8 +392,8 @@ def push(log):
     def git(*a):
         return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=60)
     try:
-        git("add", "data")
-        git("commit", "-m", "eu: papir-status " + datetime.now(DK).strftime("%d/%m %H:%M"))
+        git("add", DATA.name)
+        git("commit", "-m", f"eu {MODE}: papir-status " + datetime.now(DK).strftime("%d/%m %H:%M"))
         for _ in range(3):
             git("pull", "--rebase", "origin", "main")
             if git("push", "origin", "HEAD:main").returncode == 0:
