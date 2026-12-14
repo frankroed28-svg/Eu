@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 13:56. Kører. Startet 14/12 13:54.
+Opdateret 14/12 14:01. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$499.79** |
-| Resultat | $-0.21 |
+| **Værdi** | **$499.77** |
+| Resultat | $-0.23 |
 | Afsluttede handler | 0 (0 med gevinst) |
 | Åbne handler | 1 |
 | Betalt i gebyr | ca. $0.00 |
-| Kaskader set | 1 |
+| Kaskader set | 2 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,14 +26,20 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | – | – | – | – | – |
+| Dyk (køb efter fald) | -0.02 % (n=2) | -0.03 % (n=1) | – | – | – |
 | Squeeze (køb under stigning) | – | – | – | – | – |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3 |
-| Bybit | forbundet | 0 |
-| Gate | forbundet | 1 |
-| OKX | forbundet | 2 |
+| Binance | forbundet | 5 |
+| Bybit | forbundet | 1 |
+| Gate | forbundet | 2 |
+| OKX | forbundet | 3 |
+
+## Hvorfor den lod være
+
+| Grund | Antal |
+|---|---|
+| har allerede mønten | 1 |
