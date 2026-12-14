@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 19:37. Kører. Startet 14/12 13:54.
+Opdateret 14/12 19:42. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$493.25** |
-| Resultat | $-6.75 |
+| **Værdi** | **$493.74** |
+| Resultat | $-6.26 |
 | Afsluttede handler | 40 (15 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $7.96 |
-| Kaskader set | 482 |
+| Kaskader set | 488 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=344) | +0.01 % (n=334) | +0.00 % (n=317) | +0.08 % (n=305) | -0.09 % (n=265) |
-| Squeeze (køb under stigning) | +0.02 % (n=137) | -0.05 % (n=132) | -0.09 % (n=124) | -0.27 % (n=122) | -0.35 % (n=118) |
+| Dyk (køb efter fald) | -0.01 % (n=345) | +0.01 % (n=344) | +0.01 % (n=326) | +0.09 % (n=308) | -0.09 % (n=265) |
+| Squeeze (køb under stigning) | +0.02 % (n=142) | -0.05 % (n=137) | -0.08 % (n=130) | -0.26 % (n=123) | -0.35 % (n=120) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1527 |
-| Bybit | forbundet | 1029 |
-| Gate | forbundet | 974 |
-| OKX | forbundet | 1051 |
+| Binance | forbundet | 1537 |
+| Bybit | forbundet | 1034 |
+| Gate | forbundet | 976 |
+| OKX | forbundet | 1061 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46740.6 |
-| ETH | 1447.34 |
-| SOL | 57.005 |
-| XRP | 0.76655 |
-| DOGE | 0.046995 |
-| HYPE | 62.4085 |
-| BNB | 444.2 |
+| BTC | 46784.9 |
+| ETH | 1449.14 |
+| SOL | 57.065 |
+| XRP | 0.76725 |
+| DOGE | 0.047125 |
+| HYPE | 62.35 |
+| BNB | 444.83 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 308 |
+| har allerede mønten | 314 |
 | risikoloft nået | 131 |
