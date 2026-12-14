@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 18:17. Kører. Startet 14/12 13:54.
+Opdateret 14/12 18:22. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$493.60** |
-| Resultat | $-6.40 |
+| **Værdi** | **$494.02** |
+| Resultat | $-5.98 |
 | Afsluttede handler | 34 (13 med gevinst) |
 | Åbne handler | 2 |
 | Betalt i gebyr | ca. $6.78 |
-| Kaskader set | 380 |
+| Kaskader set | 381 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=259) | +0.01 % (n=256) | -0.02 % (n=256) | +0.00 % (n=223) | +0.03 % (n=123) |
-| Squeeze (køb under stigning) | +0.03 % (n=118) | -0.05 % (n=118) | -0.09 % (n=118) | -0.26 % (n=115) | -0.29 % (n=108) |
+| Dyk (køb efter fald) | -0.01 % (n=262) | +0.01 % (n=261) | -0.02 % (n=256) | +0.05 % (n=256) | -0.01 % (n=127) |
+| Squeeze (køb under stigning) | +0.03 % (n=118) | -0.05 % (n=118) | -0.09 % (n=118) | -0.26 % (n=115) | -0.35 % (n=114) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1285 |
-| Bybit | forbundet | 917 |
-| Gate | forbundet | 832 |
-| OKX | forbundet | 807 |
+| Binance | forbundet | 1308 |
+| Bybit | forbundet | 921 |
+| Gate | forbundet | 842 |
+| OKX | forbundet | 822 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46612.4 |
-| ETH | 1443.03 |
-| SOL | 56.845 |
-| XRP | 0.76405 |
-| DOGE | 0.046925 |
-| HYPE | 62.0365 |
-| BNB | 443.565 |
+| BTC | 46729.1 |
+| ETH | 1444.7 |
+| SOL | 56.945 |
+| XRP | 0.76655 |
+| DOGE | 0.046975 |
+| HYPE | 62.14 |
+| BNB | 444.565 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 225 |
+| har allerede mønten | 226 |
 | risikoloft nået | 119 |
