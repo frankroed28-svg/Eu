@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 19:32. Kører. Startet 14/12 13:54.
+Opdateret 14/12 19:37. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$492.89** |
-| Resultat | $-7.11 |
+| **Værdi** | **$493.25** |
+| Resultat | $-6.75 |
 | Afsluttede handler | 40 (15 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $7.96 |
-| Kaskader set | 467 |
+| Kaskader set | 482 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=328) | +0.01 % (n=325) | -0.01 % (n=309) | +0.07 % (n=298) | -0.09 % (n=265) |
-| Squeeze (køb under stigning) | +0.02 % (n=131) | -0.05 % (n=130) | -0.10 % (n=123) | -0.27 % (n=122) | -0.35 % (n=118) |
+| Dyk (køb efter fald) | -0.01 % (n=344) | +0.01 % (n=334) | +0.00 % (n=317) | +0.08 % (n=305) | -0.09 % (n=265) |
+| Squeeze (køb under stigning) | +0.02 % (n=137) | -0.05 % (n=132) | -0.09 % (n=124) | -0.27 % (n=122) | -0.35 % (n=118) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1516 |
-| Bybit | forbundet | 1024 |
-| Gate | forbundet | 968 |
-| OKX | forbundet | 1018 |
+| Binance | forbundet | 1527 |
+| Bybit | forbundet | 1029 |
+| Gate | forbundet | 974 |
+| OKX | forbundet | 1051 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46683.4 |
-| ETH | 1444.74 |
-| SOL | 56.965 |
-| XRP | 0.76585 |
-| DOGE | 0.046965 |
-| HYPE | 62.3625 |
-| BNB | 443.905 |
+| BTC | 46740.6 |
+| ETH | 1447.34 |
+| SOL | 57.005 |
+| XRP | 0.76655 |
+| DOGE | 0.046995 |
+| HYPE | 62.4085 |
+| BNB | 444.2 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 295 |
-| risikoloft nået | 129 |
+| har allerede mønten | 308 |
+| risikoloft nået | 131 |
