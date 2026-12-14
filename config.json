@@ -1,0 +1,16 @@
+{
+  "start_usd": 500,
+  "assets": ["BTC", "ETH", "SOL", "XRP", "DOGE", "HYPE", "BNB"],
+  "hawkes_alpha": 0.06,
+  "hawkes_beta": 0.10,
+  "cascade_multiple": 5,
+  "cascade_min_rise": 0.10,
+  "ofi_smooth_sec": 2,
+  "fee": 0.001,
+  "take_profit": 0.006,
+  "stop_loss": 0.006,
+  "max_hold_sec": 1800,
+  "max_bet": 0.20,
+  "max_exposure": 0.60,
+  "horizons_sec": [60, 300, 900, 1800, 3600]
+}

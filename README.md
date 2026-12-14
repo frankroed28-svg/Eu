@@ -1,0 +1,33 @@
+# eu
+
+**Kun papirpenge.** Ingen wallet, ingen nøgler og ingen kode, der kan sende en ordre. Starter med $500.
+
+Samme kaskade-signal som v3, men brugt på almindelig kryptohandel (spot), som er lovligt i EU. Ingen gearing og ingen short: botten køber selve mønten og sælger den igen.
+
+Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 5. minut.
+
+## Sådan virker den
+
+1. Lytter på tvangslukninger (likvidationer) i BTC, ETH, SOL, XRP, DOGE, HYPE og BNB fra OKX, Bybit, Binance og Gate.
+2. En Hawkes-proces måler, om de kommer hurtigere og hurtigere. Bliver tempoet højt nok, er det en kaskade.
+3. To strategier testes:
+   - **Dyk:** longs blev tvangslukket, og prisen faldt. Botten køber og håber på et rebound.
+   - **Squeeze:** shorts blev tvangslukket, og prisen steg. Botten køber og håber på mere fart.
+4. Den sælger ved +0,6 % (gevinst), −0,6 % (stop) eller efter 30 minutter.
+5. Den køber til sælgernes pris og sælger til købernes pris i OKX' ordrebog og betaler 0,1 % i gebyr hver vej.
+
+Indsatsen er 20 % af værdien pr. handel og højst 60 % i alt. Én handel ad gangen pr. mønt.
+
+Botten logger også, hvad prisen gjorde 1, 5, 15, 30 og 60 minutter efter **hver** kaskade. Det er det vigtigste tal: hvis prisen i snit ikke flytter sig mere end gebyret, kan ingen indstillinger redde strategien.
+
+## Ærligt talt
+
+- Gevinst, stop og 30 minutter er mine startgæt. De skal justeres ud fra tabellen "Prisen efter en kaskade", når der er nok data.
+- Priserne er fra OKX mod USDT. I EU handler man typisk mod euro eller USDC, men prisen er næsten den samme.
+- Papirhandler er venligere end virkeligheden: botten kommer aldrig for sent.
+
+## Start og stop
+
+- **Start:** sker af sig selv. Når en runde slutter (ca. 23 timer), starter botten den næste. En vagt tjekker desuden, om den er gået i stå.
+- **Stop:** åbn Actions, vælg "eu vagt", tryk ... og *Disable workflow*. Stop derefter kørslen af "eu" med *Cancel workflow*.
+- **Nulstil:** slet `data/state.json`, mens botten er stoppet.
