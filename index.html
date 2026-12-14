@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#030509">
-<title>eu Kaskader på spot</title>
+<title>eu Spot-handel</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='2' width='14' height='28' rx='3' fill='%23f2e8d0' transform='rotate(16 16 16)'/%3E%3C/svg%3E">
 <style>
 :root{--bg:#030509;--pane:#070b12;--line:#1c2738;--ink:#e9eef7;--dim:#93a1b8;--good:#2fe39a;--bad:#ff4d6a;--warn:#ffc53d;--BTC:#d98a1f;--ETH:#3f86f0;--SOL:#e0559f;--XRP:#16a0a8;--DOGE:#b9b4e8;--HYPE:#8fae3a;--BNB:#8a6cf0}
@@ -47,7 +47,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 </head>
 <body>
 <main>
-<header><h1><i>eu</i> // Kaskader på spot</h1><span class="tag w">PAPIRPENGE</span><span id="clock" title="Klokken nu"></span></header>
+<header><h1><i>eu</i> // Spot-handel</h1><span class="tag w">PAPIRPENGE</span><nav class="tf" aria-label="Forsøg"><a href="#">Kaskade</a><a href="#fald">Fald</a><a href="#trend">Trend</a><a href="#folger">Følger</a></nav><span id="clock" title="Klokken nu"></span></header>
 <div id="tick"><div></div></div>
 <div id="warn" hidden></div>
 <div class="grid">
@@ -56,7 +56,7 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 <button class="p full" id="hero"><canvas id="cv" aria-hidden="true"></canvas><div class="h">Likvidationer live<span id="live" class="dim">forbinder</span></div>
 <span class="c" id="cBTC" style="--k:var(--BTC);right:8px;bottom:8px;text-align:right"></span><span class="c" id="cETH" style="--k:var(--ETH);left:50%;bottom:8px;transform:translateX(-50%);text-align:center"></span><span class="c" id="cSOL" style="--k:var(--SOL);left:8px;bottom:8px"></span><span class="c" id="cXRP" style="--k:var(--XRP);left:8px;top:calc(50% - 24px)"></span><span class="c" id="cDOGE" style="--k:var(--DOGE);left:8px;top:34px"></span><span class="c" id="cHYPE" style="--k:var(--HYPE);right:8px;top:34px;text-align:right"></span><span class="c" id="cBNB" style="--k:var(--BNB);right:8px;top:calc(50% - 24px);text-align:right"></span></button>
 <button class="p" id="pO"><div class="h">Ordrebog<span id="oc"></span></div><div class="grow" id="ga"></div></button>
-<button class="p" id="pM"><div class="h">Efter kaskade<span class="dim">kurs i %</span></div><div class="dim" id="fxl" style="font-size:11px"></div><div class="grow" id="fx"></div></button>
+<button class="p" id="pM"><div class="h"><span id="fxh">Efter kaskade</span><span class="dim">kurs i %</span></div><div class="dim" id="fxl" style="font-size:11px"></div><div class="grow" id="fx"></div></button>
 <button class="p full" id="pT"><div class="h">Handler<span class="dim">streg = stop til gevinst</span></div><div id="lad" style="width:100%"></div></button>
 <button class="p full" id="pS"><div class="h">Strategier<span class="dim" id="ds"></span></div><div id="sk" style="width:100%"></div></button>
 <button class="p full" id="pL"><div class="h">Log<span class="g">● live</span></div><div id="lg" style="width:100%"></div></button>
@@ -65,7 +65,10 @@ dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid 
 <dialog id="dlg" aria-labelledby="dt"><div class="top"><h2 id="dt"></h2><button id="dx">Luk</button></div><div id="db"></div></dialog>
 <script>
 'use strict';
-const DIR='data';
+const MODE={'#fald':'fald','#trend':'trend','#folger':'folger'}[location.hash]||'kaskade',DIR=MODE==='kaskade'?'data':'data'+MODE,KAS=MODE==='kaskade',EV=KAS?'kaskade':'signal';
+addEventListener('hashchange',()=>location.reload());
+document.querySelectorAll('.tf a').forEach(a=>(a.getAttribute('href')==='#'+(KAS?'':MODE))&&a.setAttribute('aria-current','page'));
+const DESC={dyk:'<b>Dyk</b> køber, når en kaskade af tvangslukkede longs har presset prisen ned, og håber på et rebound.',squeeze:'<b>Squeeze</b> køber, når tvangslukkede shorts presser prisen op, og håber på mere fart.',fald:'<b>Fald</b> køber, når prisen er faldet kraftigt fra toppen de sidste 15 minutter, og håber på et rebound.',trend:'<b>Trend</b> køber, når prisen slår sin højeste pris fra den sidste time, og der er flest købere i bogen. Den sælger, når prisen falder et stykke fra toppen undervejs.',folger:'<b>Følger</b> køber en altcoin, når BTC lige er steget hurtigt, og altcoinen endnu ikke har fulgt med.'};
 const COINS=['BTC','ETH','SOL','XRP','DOGE','HYPE','BNB'],HEX={BTC:'#d98a1f',ETH:'#3f86f0',SOL:'#e0559f',XRP:'#16a0a8',DOGE:'#b9b4e8',HYPE:'#8fae3a',BNB:'#8a6cf0'},RAW='https://raw.githubusercontent.com/frankroed28-svg/Eu/main/';
 // Samme formler som model.py. config.json fra repoet overskriver tallene her.
 let cfg={hawkes_alpha:.06,hawkes_beta:.1,cascade_multiple:5,cascade_min_rise:.1,ofi_smooth_sec:2,ofi_min:.3,min_edge:.025,start_usd:1000},bot=null,sel='BTC',open=null;
@@ -102,7 +105,7 @@ function chart(el,pts,{y0,y1,color,step,ref,refText,fmt}){
 // ---------- felter ----------
 function bid(x){return S[x.coin]?.bid||x.entry}
 function val(x){return x.qty*bid(x)*(1-cfg.fee)}
-const NAME={dyk:'Dyk',squeeze:'Squeeze'},WHY={gevinst:'gevinst',stop:'stop',tid:'tiden løb ud'};
+const KEYS=()=>Object.keys(bot?.names||(KAS?{dyk:1,squeeze:1}:{[MODE]:1})),NAME=new Proxy({},{get:(_,k)=>{const n=String(bot?.names?.[k]||k).split(' ')[0];return n[0].toUpperCase()+n.slice(1)}}),WHY={gevinst:'gevinst',stop:'stop',tid:'tiden løb ud'};
 function stats(){const cl=bot.closed,op=bot.open,bank=bot.cash+op.reduce((a,x)=>a+val(x),0);
   return{cl,op,bank,pnl:bank-cfg.start_usd,w:cl.filter(x=>x.pnl>0).length,all:[...cl,...op].sort((a,b)=>b.t-a.t)}}
 function curve(){let v=cfg.start_usd;return[{v,t:bot.since},...bot.closed.map(x=>({v:v+=x.pnl,t:x.end,x}))]}
@@ -114,22 +117,22 @@ function drawBot(){
   const v=[...curve().map(p=>p.v),bank],a=Math.min(...v)-2,b=Math.max(...v)+2,X=i=>v.length<2?100:i/(v.length-1)*100,Y=x=>38-(x-a)/(b-a)*36,d=v.map((x,i)=>(i?`H${X(i)}V`:`M0 `)+Y(x)).join('');
   $('spark').innerHTML=`<svg viewBox="0 0 100 40" preserveAspectRatio="none" style="height:54px;margin-top:6px"><path d="${d}V40H0Z" fill="${pnl<0?'#ff4d6a22':'#2fe39a22'}"/><path d="M0 ${Y(cfg.start_usd)}H100" stroke="#93a1b8" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="${pnl<0?'#ff4d6a':'#2fe39a'}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
   // kurs efter kaskade: to linjer, nul og gebyrgrænse
-  const H=cfg.horizons_sec,ser=['dyk','squeeze'].map(k=>H.map((_,i)=>fwd(k,i))),vals=ser.flat().filter(Boolean).map(x=>x.m),be=cfg.fee*200;
+  const H=cfg.horizons_sec,ser=KEYS().map(k=>H.map((_,i)=>fwd(k,i))),vals=ser.flat().filter(Boolean).map(x=>x.m),be=cfg.fee*200;
   const lo=Math.min(-be,...vals)-.05,hi=Math.max(be,...vals)+.05,FX=i=>8+i/(H.length-1)*84,FY=x=>70-(x-lo)/(hi-lo)*62;
-  $('fx').innerHTML=`<svg viewBox="0 0 100 84" preserveAspectRatio="none" style="height:100%;min-height:110px"><path d="M0 ${FY(0)}H100" stroke="#93a1b8" vector-effect="non-scaling-stroke"/><path d="M0 ${FY(be)}H100" stroke="#2fe39a" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>${ser.map((q,j)=>{const p=q.map((x,i)=>x?[FX(i),FY(x.m)]:null).filter(Boolean);return p.length?`<path d="${p.map((c,i)=>(i?'L':'M')+c.join(' ')).join('')}" fill="none" stroke="#e9eef7" stroke-width="2" ${j?'stroke-dasharray="5 3"':''} vector-effect="non-scaling-stroke"/>`:''}).join('')}${H.map((h,i)=>`<text x="${FX(i)}" y="82" text-anchor="middle" fill="#93a1b8" font-size="6">${h/60}m</text>`).join('')}</svg>`;$('fxl').textContent=`— dyk  - - squeeze  grøn: gebyr ${nf(be,1)} %`;
+  $('fx').innerHTML=`<svg viewBox="0 0 100 84" preserveAspectRatio="none" style="height:100%;min-height:110px"><path d="M0 ${FY(0)}H100" stroke="#93a1b8" vector-effect="non-scaling-stroke"/><path d="M0 ${FY(be)}H100" stroke="#2fe39a" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>${ser.map((q,j)=>{const p=q.map((x,i)=>x?[FX(i),FY(x.m)]:null).filter(Boolean);return p.length?`<path d="${p.map((c,i)=>(i?'L':'M')+c.join(' ')).join('')}" fill="none" stroke="#e9eef7" stroke-width="2" ${j?'stroke-dasharray="5 3"':''} vector-effect="non-scaling-stroke"/>`:''}).join('')}${H.map((h,i)=>`<text x="${FX(i)}" y="82" text-anchor="middle" fill="#93a1b8" font-size="6">${h/60}m</text>`).join('')}</svg>`;$('fxl').textContent=KEYS().map((k,j)=>(j?'- - ':'— ')+NAME[k].toLowerCase()).join('  ')+`  grøn: gebyr ${nf(be,1)} %`;
   const span=cfg.take_profit+cfg.stop_loss;
-  $('lad').innerHTML=all.slice(0,6).map(x=>{const D='pnl'in x,r=ret(x),p=D?x.pnl:val(x)-x.cost,k=!D?'warn':p<0?'bad':'good',pos=Math.max(0,Math.min(100,(r+cfg.stop_loss)/span*100));return`<div class="lad"><span class="sc" style="background:var(--${k})">${x.strategy==='dyk'?'D':'S'}</span><b>${esc(x.coin)}</b><span>${(r*100>=0?'+':'')+nf(r*100)} %</span><span class="tr"><i style="width:${pos}%;background:var(--${k})"></i><u style="left:${cfg.stop_loss/span*100}%"></u></span><span class="${cls(p)}">${sgn(p)+small(D?esc(x.why):'åben')}</span></div>`}).join('')||'<span class="dim">Ingen handler endnu</span>';
-  $('ds').textContent=`${bot.events.length} kaskader`;$('sk').innerHTML=strat();
+  $('lad').innerHTML=all.slice(0,6).map(x=>{const D='pnl'in x,r=ret(x),p=D?x.pnl:val(x)-x.cost,k=!D?'warn':p<0?'bad':'good',pos=Math.max(0,Math.min(100,(r+cfg.stop_loss)/span*100));return`<div class="lad"><span class="sc" style="background:var(--${k})">${esc(x.strategy[0].toUpperCase())}</span><b>${esc(x.coin)}</b><span>${(r*100>=0?'+':'')+nf(r*100)} %</span><span class="tr"><i style="width:${pos}%;background:var(--${k})"></i><u style="left:${cfg.stop_loss/span*100}%"></u></span><span class="${cls(p)}">${sgn(p)+small(D?esc(x.why):'åben')}</span></div>`}).join('')||'<span class="dim">Ingen handler endnu</span>';
+  $('ds').textContent=`${bot.events.length} ${KAS?'kaskader':'signaler'}`;$('sk').innerHTML=strat();
   $('tick').firstChild.innerHTML=[0,1].map(i=>`<span ${i?'aria-hidden="true"':''}>${all.slice(0,10).map(x=>{const p='pnl'in x?x.pnl:val(x)-x.cost;return`<span><b style="color:var(--${esc(x.coin)})">${esc(x.coin)}</b> ${NAME[x.strategy]} <b class="${'pnl'in x?cls(p):'w'}">${sgn(p)}</b></span>`}).join('')}</span>`).join('');
   drawLog();age();if(open)fill();
 }
-function strat(){return['dyk','squeeze'].map(k=>{const q=bot.closed.filter(x=>x.strategy===k),p=q.reduce((a,x)=>a+x.pnl,0),o=bot.open.filter(x=>x.strategy===k).length;return`<div class="lg" style="grid-template-columns:78px 1fr auto"><b>${NAME[k]}</b><span class="dim">${q.filter(x=>x.pnl>0).length} af ${q.length} med gevinst${o?`, ${o} åben`:''}</span><b class="${cls(p)}" style="text-align:right">${sgn(p)}${small(skr(p))}</b></div>`}).join('')}
+function strat(){return KEYS().map(k=>{const q=bot.closed.filter(x=>x.strategy===k),p=q.reduce((a,x)=>a+x.pnl,0),o=bot.open.filter(x=>x.strategy===k).length;return`<div class="lg" style="grid-template-columns:78px 1fr auto"><b>${NAME[k]}</b><span class="dim">${q.filter(x=>x.pnl>0).length} af ${q.length} med gevinst${o?`, ${o} åben`:''}</span><b class="${cls(p)}" style="text-align:right">${sgn(p)}${small(skr(p))}</b></div>`}).join('')}
 function skips(n){if(!bot.skips)return'';const k=Object.entries(bot.skips).sort((a,b)=>b[1]-a[1]),m=k[0]?.[1]||1;return k.slice(0,n).map(([t,c])=>`<div class="bar"><span>${esc(t)}</span><b>${c}</b><i style="width:${c/m*100}%"></i></div>`).join('')||'<span class="dim">Ingen endnu</span>'}
 function age(){if(!bot?.updated)return;const old=now()-bot.updated>1500||bot.running===false;$('upd').textContent='kl. '+tm(bot.updated);$('warn').hidden=!old;
   if(old)$('warn').innerHTML=`Botten har ikke skrevet siden ${day(bot.updated)}. Den burde genstarte af sig selv inden for en halv time. Ellers <a href="https://github.com/frankroed28-svg/Eu/actions">se Actions</a>.`}
 function logRows(n){const r=tape.map(x=>[x.t,'LIKVID','dim',`${x.c} ${x.push>0?'▲ short':x.push<0?'▼ long':'ukendt'} ${x.src}`]);
   if(bot){for(const x of[...bot.closed,...bot.open]){r.push([x.t,'KØB','w',`${x.coin} ${NAME[x.strategy]} ${usd(x.cost)}`]);if('pnl'in x)r.push([x.end,'SALG',cls(x.pnl),`${x.coin} ${WHY[x.why]||x.why} ${sgn(x.pnl)}`])}
-    for(const x of bot.events.slice(-60))r.push([x.t,'KASKADE','r',`${x.coin} ${NAME[x.strategy]}`])}
+    for(const x of bot.events.slice(-60))r.push([x.t,EV.toUpperCase(),'r',`${x.coin} ${NAME[x.strategy]}`])}
   return r.sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>`<div class="lg"><span class="dim">${clock(x[0])}</span><b class="${x[2]}">${x[1]}</b><span>${esc(x[3])}</span></div>`).join('')||'<span class="dim">Venter på data</span>'}
 function drawLog(){$('lg').innerHTML=logRows(innerWidth<900?8:17);if(open==='pL')fill()}
 function tick(){
@@ -155,8 +158,8 @@ const V={
  hero:['Likvidationer live',()=>`<p>Ringen har en farve til hver mønt. Den lyser op og bliver urolig, når der kommer likvidationer. Grønne streger er shorts, der lukkes og presser prisen op. Røde er longs, der presser den ned.</p><p class="dim">Forbundet til ${Object.keys(feeds).filter(k=>feeds[k]).join(', ')||'ingen børser'}. Set, siden du åbnede siden: ${COINS.map(c=>c+' '+S[c].n).join(', ')}.</p>${tape.slice(0,15).map(x=>`<div class="lg" style="padding:5px 0"><span class="dim">${clock(x.t)}</span><b style="color:var(--${x.c})">${x.c}</b><span>${x.push>0?'▲ short':x.push<0?'▼ long':'ukendt'} ${x.src} ${nf(x.px,x.px>1000?1:x.px>.5?4:5)}</span></div>`).join('')||'<p class="dim">Venter på den næste.</p>'}`],
  pO:['Ordrebog',()=>{const s=S[sel],b=s.book;let o='<p class="dim">Venter på OKX.</p>';if(b){const m=Math.max(...b.flat().map(x=>+x[1])),r=(x,c)=>`<div class="ob"><span>${nf(x[0],x[0]>1000?1:x[0]>10?2:x[0]>.5?4:5)}</span><i style="width:${x[1]/m*100}%;background:var(--${c})"></i></div>`;o=b[1].slice().reverse().map(x=>r(x,'bad')).join('')+'<div style="height:6px"></div>'+b[0].map(x=>r(x,'good')).join('')}return`<p>Røde er sælgere, grønne er købere. Botten kræver mindst ${nf(cfg.ofi_min)} til en af siderne.</p>${pick()}${o}<h3>Balance nu</h3>${COINS.map(c=>`<div class="kv" style="padding:4px 0"><b style="color:var(--${c})">${c}</b><span class="${cls(S[c].ofi)}">${S[c].ot?(S[c].ofi<0?'▼ ':'▲ ')+nf(Math.abs(S[c].ofi)):'–'}</span></div>`).join('')}`}],
  pT:['Handler',()=>`<p class="dim">Botten sælger ved +${nf(cfg.take_profit*100,1)} %, ved −${nf(cfg.stop_loss*100,1)} % eller efter ${cfg.max_hold_sec/60} minutter. Tryk på en handel for at se mere.</p>${stats().all.slice(0,60).map(x=>{const D='pnl'in x,p=D?x.pnl:val(x)-x.cost,k=x.coin+x.t;return`<details class="item" data-k="${k}" ${openT.has(k)?'open':''}><summary><span class="dim">${day(x.t)}</span><span><b style="color:var(--${esc(x.coin)})">${esc(x.coin)}</b> ${NAME[x.strategy]}</span><b class="${cls(p)}">${sgn(p)+small(D?skr(p):'åben')}</b></summary><div>Købte for ${usd(x.cost)} (${kr(x.cost)}) til ${px(x.entry)}. ${D?`Solgt til ${px(x.exit)} efter ${Math.round((x.end-x.t)/60)} min: ${WHY[x.why]||x.why}.`:`Kan sælges til ${px(bid(x))} lige nu.`} Bedste pris undervejs ${px(x.best)}, værste ${px(x.worst)}.</div></details>`}).join('')||'Ingen endnu.'}`,()=>$('db').querySelectorAll('.item').forEach(e=>e.ontoggle=()=>openT[e.open?'add':'delete'](e.dataset.k))],
- pM:['Kursen efter en kaskade',()=>{const H=cfg.horizons_sec,be=cfg.fee*200;return`<p>Hvad prisen i snit gjorde efter <b>hver</b> kaskade, uanset om botten handlede. En handel koster ca. ${nf(be,1)} % frem og tilbage i gebyr plus forskellen mellem købs- og salgspris. Ligger tallene ikke tydeligt over den grænse, kan ingen indstillinger redde strategien.</p><p><b>Dyk</b> er efter tvangslukkede longs (prisen faldt). <b>Squeeze</b> er efter tvangslukkede shorts (prisen steg).</p>${['dyk','squeeze'].map(k=>`<h3>${NAME[k]}</h3>`+H.map((h,i)=>{const x=fwd(k,i);return`<div class="kv" style="padding:3px 0"><span>${h/60} min</span><span class="${x?(x.m>be?'g':x.m<0?'r':''):'dim'}">${x?(x.m>=0?'+':'')+nf(x.m)+' %':'–'}<span class="dim"> ${x?'n='+x.n:''}</span></span></div>`}).join('')).join('')}<p class="dim">Under 100 kaskader pr. strategi er tallene meget usikre.</p>`}],
- pS:['Strategier',()=>`<p><b>Dyk</b> køber, når en kaskade af tvangslukkede longs har presset prisen ned, og håber på et rebound. <b>Squeeze</b> køber, når tvangslukkede shorts presser prisen op, og håber på mere fart.</p>${strat()}<h3>Hvorfor den lod være</h3>${skips(20)||'<p class="dim">Ingen endnu.</p>'}`],
+ pM:[KAS?'Kursen efter en kaskade':'Kursen efter et signal',()=>{const H=cfg.horizons_sec,be=cfg.fee*200;return`<p>Hvad prisen i snit gjorde efter <b>hvert</b> ${EV}, uanset om botten handlede. En handel koster ca. ${nf(be,1)} % frem og tilbage i gebyr plus forskellen mellem købs- og salgspris. Ligger tallene ikke tydeligt over den grænse, kan ingen indstillinger redde strategien.</p><p>${KEYS().map(k=>DESC[k]).join(' ')}</p>${KEYS().map(k=>`<h3>${NAME[k]}</h3>`+H.map((h,i)=>{const x=fwd(k,i);return`<div class="kv" style="padding:3px 0"><span>${h/60} min</span><span class="${x?(x.m>be?'g':x.m<0?'r':''):'dim'}">${x?(x.m>=0?'+':'')+nf(x.m)+' %':'–'}<span class="dim"> ${x?'n='+x.n:''}</span></span></div>`}).join('')).join('')}<p class="dim">Under 100 ${KAS?'kaskader':'signaler'} pr. strategi er tallene meget usikre.</p>`}],
+ pS:['Strategier',()=>`<p>${KEYS().map(k=>DESC[k]).join(' ')}</p>${strat()}<h3>Hvorfor den lod være</h3>${skips(20)||'<p class="dim">Ingen endnu.</p>'}`],
  pL:['Log',()=>`<p class="dim">KØB, KASKADE og resultater kommer fra botten. LIKVID er det, din egen skærm ser live.</p>${logRows(80)}`]};
 function fill(live){const v=V[open];if(!bot&&!['pH','hero','pO','pL'].includes(open)){$('db').innerHTML='<p>Bottens tal er ikke hentet endnu.</p>';return}
   if(live&&open==='pH'&&$('lm')){v[2]();return}
@@ -208,8 +211,9 @@ feed('Gate','wss://fx-ws.gateio.ws/v4/ws/usdt',()=>({time:Math.floor(now()),chan
 
 async function load(){try{const g=async f=>{const r=await fetch(RAW+f,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()};
   const [c,b]=await Promise.all([g('config.json'),g(DIR+'/state.json')]);cfg={...cfg,...c};const ny=b.updated!==bot?.updated;bot=b;ny?drawBot():age()}
-  catch(e){console.warn(e);if(!bot)$('upd').textContent='fejl, prøver igen'}}
+  catch(e){console.warn(e);if(!bot)$('upd').textContent=KAS?'fejl, prøver igen':'starter op'}}
 fetch('https://api.frankfurter.app/latest?from=USD&to=DKK').then(r=>r.json()).then(d=>{if(d.rates?.DKK>0){DKK=d.rates.DKK;dkkNote='ECB-kurs '+d.date.split('-').reverse().join('/');bot&&drawBot()}}).catch(()=>{});
+$('fxh').textContent=KAS?'Efter kaskade':'Efter signal';
 drawLog();tick();load();setInterval(tick,1e3);setInterval(()=>document.hidden||load(),6e4);
 addEventListener('resize',()=>bot&&drawBot());
 </script>
