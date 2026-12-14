@@ -5,8 +5,10 @@
  "events": [],
  "since": 1797269462.159599,
  "liqs": {
-  "Gate": 1,
-  "Binance": 3
+  "Gate": 2,
+  "Binance": 11,
+  "Bybit": 1,
+  "OKX": 7
  },
  "skips": {},
  "mode": "folger",
@@ -14,24 +16,24 @@
   "folger": "F\u00f8lger (halter efter BTC)"
  },
  "prices": {
-  "BTC": "46767.9",
-  "ETH": "1445.45",
-  "SOL": "56.995",
-  "XRP": "0.76605",
-  "DOGE": "0.046975",
-  "HYPE": "62.1565",
-  "BNB": "444.565"
+  "BTC": "46772.6",
+  "ETH": "1444.66",
+  "SOL": "57.085",
+  "XRP": "0.76665",
+  "DOGE": "0.047045",
+  "HYPE": "62.3355",
+  "BNB": "444.835"
  },
  "mu": {
-  "BTC": 0.002,
-  "ETH": 0.002,
+  "BTC": 0.007333333333333334,
+  "ETH": 0.005333333333333334,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
  },
- "updated": 1797269552.1885746,
+ "updated": 1797269853.7044501,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
