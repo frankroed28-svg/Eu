@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 17:11. Kører. Startet 14/12 13:54.
+Opdateret 14/12 17:16. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$498.34** |
-| Resultat | $-1.66 |
+| **Værdi** | **$498.54** |
+| Resultat | $-1.46 |
 | Afsluttede handler | 23 (11 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $4.59 |
-| Kaskader set | 218 |
+| Kaskader set | 230 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | +0.01 % (n=117) | +0.12 % (n=117) | +0.14 % (n=117) | +0.30 % (n=95) | +0.46 % (n=77) |
-| Squeeze (køb under stigning) | +0.02 % (n=99) | -0.06 % (n=95) | -0.04 % (n=91) | -0.09 % (n=90) | -0.13 % (n=78) |
+| Dyk (køb efter fald) | +0.02 % (n=122) | +0.12 % (n=118) | +0.14 % (n=118) | +0.30 % (n=95) | +0.43 % (n=84) |
+| Squeeze (køb under stigning) | +0.02 % (n=102) | -0.06 % (n=99) | -0.04 % (n=91) | -0.09 % (n=91) | -0.12 % (n=83) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 740 |
-| Bybit | forbundet | 504 |
-| Gate | forbundet | 443 |
-| OKX | forbundet | 380 |
+| Binance | forbundet | 755 |
+| Bybit | forbundet | 510 |
+| Gate | forbundet | 445 |
+| OKX | forbundet | 412 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 47167.1 |
-| ETH | 1463.64 |
-| SOL | 57.645 |
-| XRP | 0.77265 |
-| DOGE | 0.047415 |
-| HYPE | 62.7195 |
-| BNB | 448.145 |
+| BTC | 47142.8 |
+| ETH | 1462.32 |
+| SOL | 57.755 |
+| XRP | 0.77315 |
+| DOGE | 0.047405 |
+| HYPE | 62.7815 |
+| BNB | 447.975 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 143 |
-| risikoloft nået | 49 |
+| har allerede mønten | 149 |
+| risikoloft nået | 55 |
