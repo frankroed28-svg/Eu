@@ -1,0 +1,43 @@
+{
+ "cash": 500.0,
+ "open": [],
+ "closed": [],
+ "events": [],
+ "since": 1797269465.2414033,
+ "liqs": {
+  "Gate": 1,
+  "Binance": 3
+ },
+ "skips": {},
+ "mode": "fald",
+ "names": {
+  "fald": "Fald (k\u00f8b efter kraftigt fald)"
+ },
+ "prices": {
+  "BTC": "46772.6",
+  "ETH": "1445.53",
+  "SOL": "57.015",
+  "XRP": "0.76615",
+  "DOGE": "0.046975",
+  "HYPE": "62.1755",
+  "BNB": "444.62"
+ },
+ "mu": {
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002,
+  "DOGE": 0.002,
+  "HYPE": 0.002,
+  "BNB": 0.002
+ },
+ "updated": 1797269555.308231,
+ "running": true,
+ "feeds": {
+  "Binance": "forbundet",
+  "Bybit": "forbundet",
+  "OKX": "forbundet",
+  "Gate": "forbundet"
+ },
+ "value": 500.0
+}
