@@ -1,6 +1,6 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 14/12 22:23. Kører. Startet 14/12 18:31.
+Opdateret 14/12 22:28. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
@@ -37,19 +37,19 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 820 |
+| Binance | forbundet | 824 |
 | Bybit | forbundet | 1004 |
 | Gate | forbundet | 1093 |
-| OKX | forbundet | 634 |
+| OKX | forbundet | 638 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46321.9 |
-| ETH | 1420.66 |
-| SOL | 56.405 |
-| XRP | 0.75565 |
-| DOGE | 0.046435 |
-| HYPE | 61.805 |
-| BNB | 439.07 |
+| BTC | 46380.9 |
+| ETH | 1423.88 |
+| SOL | 56.475 |
+| XRP | 0.75725 |
+| DOGE | 0.046515 |
+| HYPE | 61.826 |
+| BNB | 439.94 |
