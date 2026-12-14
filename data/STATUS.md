@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 20:37. Kører. Startet 14/12 13:54.
+Opdateret 14/12 20:42. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$492.46** |
-| Resultat | $-7.54 |
+| **Værdi** | **$492.79** |
+| Resultat | $-7.21 |
 | Afsluttede handler | 46 (18 med gevinst) |
 | Åbne handler | 2 |
 | Betalt i gebyr | ca. $9.14 |
-| Kaskader set | 504 |
+| Kaskader set | 507 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=350) | +0.01 % (n=350) | +0.02 % (n=351) | +0.11 % (n=351) | +0.04 % (n=345) |
-| Squeeze (køb under stigning) | +0.01 % (n=153) | -0.05 % (n=150) | -0.07 % (n=150) | -0.21 % (n=150) | -0.28 % (n=137) |
+| Dyk (køb efter fald) | -0.01 % (n=350) | +0.01 % (n=350) | +0.02 % (n=351) | +0.11 % (n=351) | +0.04 % (n=346) |
+| Squeeze (køb under stigning) | +0.01 % (n=155) | -0.05 % (n=153) | -0.07 % (n=150) | -0.21 % (n=150) | -0.27 % (n=142) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1569 |
-| Bybit | forbundet | 1042 |
-| Gate | forbundet | 983 |
-| OKX | forbundet | 1110 |
+| Binance | forbundet | 1580 |
+| Bybit | forbundet | 1043 |
+| Gate | forbundet | 985 |
+| OKX | forbundet | 1113 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46733.1 |
-| ETH | 1446.64 |
-| SOL | 56.995 |
-| XRP | 0.76715 |
-| DOGE | 0.046975 |
-| HYPE | 62.2365 |
-| BNB | 443.905 |
+| BTC | 46810.4 |
+| ETH | 1449.11 |
+| SOL | 57.045 |
+| XRP | 0.76745 |
+| DOGE | 0.046965 |
+| HYPE | 62.4845 |
+| BNB | 444.465 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 325 |
+| har allerede mønten | 328 |
 | risikoloft nået | 131 |
