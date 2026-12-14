@@ -1,0 +1,43 @@
+{
+ "cash": 500.0,
+ "open": [],
+ "closed": [],
+ "events": [],
+ "since": 1797269463.775361,
+ "liqs": {
+  "Gate": 1,
+  "Binance": 3
+ },
+ "skips": {},
+ "mode": "trend",
+ "names": {
+  "trend": "Trend (k\u00f8b ved ny top)"
+ },
+ "prices": {
+  "BTC": "46772.6",
+  "ETH": "1445.51",
+  "SOL": "57.005",
+  "XRP": "0.76605",
+  "DOGE": "0.046975",
+  "HYPE": "62.1785",
+  "BNB": "444.61"
+ },
+ "mu": {
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
+  "XRP": 0.002,
+  "DOGE": 0.002,
+  "HYPE": 0.002,
+  "BNB": 0.002
+ },
+ "updated": 1797269553.815374,
+ "running": true,
+ "feeds": {
+  "Binance": "forbundet",
+  "Bybit": "forbundet",
+  "OKX": "forbundet",
+  "Gate": "forbundet"
+ },
+ "value": 500.0
+}
