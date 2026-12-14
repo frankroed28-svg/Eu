@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 15:46. Kører. Startet 14/12 13:54.
+Opdateret 14/12 15:51. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$499.42** |
-| Resultat | $-0.58 |
+| **Værdi** | **$500.03** |
+| Resultat | $+0.03 |
 | Afsluttede handler | 8 (4 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $1.60 |
-| Kaskader set | 113 |
+| Kaskader set | 127 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | +0.01 % (n=61) | +0.04 % (n=55) | +0.10 % (n=43) | +0.33 % (n=29) | +0.43 % (n=18) |
-| Squeeze (køb under stigning) | -0.05 % (n=51) | -0.05 % (n=50) | -0.05 % (n=44) | -0.06 % (n=36) | +0.05 % (n=22) |
+| Dyk (køb efter fald) | +0.02 % (n=71) | +0.05 % (n=61) | +0.03 % (n=54) | +0.33 % (n=29) | +0.43 % (n=18) |
+| Squeeze (køb under stigning) | -0.05 % (n=55) | -0.05 % (n=51) | -0.07 % (n=48) | -0.06 % (n=36) | -0.04 % (n=31) |
 
 ## Seneste handler
 
@@ -46,26 +46,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 306 |
-| Bybit | forbundet | 162 |
-| Gate | forbundet | 207 |
-| OKX | forbundet | 138 |
+| Binance | forbundet | 342 |
+| Bybit | forbundet | 179 |
+| Gate | forbundet | 225 |
+| OKX | forbundet | 157 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46760.4 |
-| ETH | 1455.49 |
-| SOL | 57.415 |
-| XRP | 0.77425 |
-| DOGE | 0.047485 |
-| HYPE | 62.5665 |
-| BNB | 446.675 |
+| BTC | 46786.1 |
+| ETH | 1457.32 |
+| SOL | 57.665 |
+| XRP | 0.77665 |
+| DOGE | 0.047625 |
+| HYPE | 62.6755 |
+| BNB | 446.795 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 87 |
-| risikoloft nået | 15 |
+| har allerede mønten | 99 |
+| risikoloft nået | 17 |
