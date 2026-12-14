@@ -1,14 +1,14 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 15:03. Kører. Startet 14/12 13:54.
+Opdateret 14/12 15:08. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$499.22** |
-| Resultat | $-0.78 |
-| Afsluttede handler | 5 (2 med gevinst) |
-| Åbne handler | 2 |
-| Betalt i gebyr | ca. $1.00 |
+| **Værdi** | **$499.59** |
+| Resultat | $-0.41 |
+| Afsluttede handler | 6 (2 med gevinst) |
+| Åbne handler | 1 |
+| Betalt i gebyr | ca. $1.20 |
 | Kaskader set | 63 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -18,7 +18,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
 | Dyk (køb efter fald) | 3 | 2 | $+0.30 |
-| Squeeze (køb under stigning) | 2 | 0 | $-0.43 |
+| Squeeze (køb under stigning) | 3 | 0 | $-0.81 |
 
 ## Prisen efter en kaskade
 
@@ -26,13 +26,14 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | +0.02 % (n=25) | +0.09 % (n=17) | +0.12 % (n=18) | +0.38 % (n=18) | +0.20 % (n=8) |
-| Squeeze (køb under stigning) | -0.06 % (n=35) | -0.03 % (n=35) | +0.04 % (n=23) | +0.18 % (n=16) | – |
+| Dyk (køb efter fald) | +0.02 % (n=28) | +0.09 % (n=27) | +0.12 % (n=18) | +0.38 % (n=18) | +0.27 % (n=9) |
+| Squeeze (køb under stigning) | -0.06 % (n=35) | -0.03 % (n=35) | -0.02 % (n=32) | +0.10 % (n=21) | – |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 14/12 14:37 | BTC | squeeze | tid | $-0.39 |
 | 14/12 14:31 | ETH | squeeze | tid | $-0.35 |
 | 14/12 14:25 | SOL | squeeze | tid | $-0.08 |
 | 14/12 14:02 | BTC | dyk | tid | $+0.17 |
@@ -43,22 +44,22 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 186 |
+| Binance | forbundet | 188 |
 | Bybit | forbundet | 104 |
-| Gate | forbundet | 137 |
-| OKX | forbundet | 93 |
+| Gate | forbundet | 138 |
+| OKX | forbundet | 94 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46842.2 |
-| ETH | 1451.24 |
-| SOL | 57.545 |
-| XRP | 0.77545 |
-| DOGE | 0.047605 |
-| HYPE | 62.8345 |
-| BNB | 447.085 |
+| BTC | 46942.8 |
+| ETH | 1454.76 |
+| SOL | 57.645 |
+| XRP | 0.77665 |
+| DOGE | 0.047685 |
+| HYPE | 62.7615 |
+| BNB | 447.705 |
 
 ## Hvorfor den lod være
 
