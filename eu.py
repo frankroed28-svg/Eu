@@ -268,6 +268,7 @@ class EU:
     def report(self, running=True):
         t = time.time()
         self.p.s["prices"] = {k: f"{c.mid:.6g}" if self.fresh(c, t) else "ingen pris" for k, c in self.c.items()}
+        self.p.s["mu"] = {k: c.hawkes.mu(t) for k, c in self.c.items()}  # til dashboardet
         self.p.s.update(updated=t, running=running, feeds=dict(self.feeds),
                         value=self.p.value(self.c))
         self.p.save()

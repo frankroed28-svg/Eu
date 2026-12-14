@@ -6,6 +6,8 @@ Samme kaskade-signal som v3, men brugt på almindelig kryptohandel (spot), som e
 
 Se resultatet i [data/STATUS.md](data/STATUS.md). Det opdateres cirka hvert 5. minut.
 
+Dashboard: https://frankroed28-svg.github.io/Eu/ (siden ligger på branch `gh-pages`).
+
 ## Sådan virker den
 
 1. Lytter på tvangslukninger (likvidationer) i BTC, ETH, SOL, XRP, DOGE, HYPE og BNB fra OKX, Bybit, Binance og Gate.
