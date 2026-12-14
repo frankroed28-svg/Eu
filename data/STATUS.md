@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 19:07. Kører. Startet 14/12 13:54.
+Opdateret 14/12 19:12. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$493.08** |
-| Resultat | $-6.92 |
+| **Værdi** | **$492.96** |
+| Resultat | $-7.04 |
 | Afsluttede handler | 37 (14 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $7.37 |
-| Kaskader set | 427 |
+| Kaskader set | 431 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=304) | -0.01 % (n=297) | -0.02 % (n=266) | +0.05 % (n=265) | -0.08 % (n=256) |
-| Squeeze (køb under stigning) | +0.02 % (n=122) | -0.06 % (n=122) | -0.10 % (n=122) | -0.26 % (n=118) | -0.35 % (n=118) |
+| Dyk (køb efter fald) | -0.01 % (n=306) | -0.00 % (n=304) | -0.02 % (n=282) | +0.05 % (n=265) | -0.08 % (n=257) |
+| Squeeze (køb under stigning) | +0.02 % (n=123) | -0.06 % (n=122) | -0.10 % (n=122) | -0.27 % (n=120) | -0.35 % (n=118) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1472 |
-| Bybit | forbundet | 1014 |
-| Gate | forbundet | 957 |
-| OKX | forbundet | 912 |
+| Binance | forbundet | 1476 |
+| Bybit | forbundet | 1016 |
+| Gate | forbundet | 959 |
+| OKX | forbundet | 930 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46583.1 |
-| ETH | 1439.3 |
-| SOL | 56.755 |
-| XRP | 0.76305 |
-| DOGE | 0.046685 |
-| HYPE | 62.245 |
-| BNB | 443.235 |
+| BTC | 46516.1 |
+| ETH | 1439.22 |
+| SOL | 56.745 |
+| XRP | 0.76325 |
+| DOGE | 0.046765 |
+| HYPE | 62.1615 |
+| BNB | 442.925 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 260 |
+| har allerede mønten | 264 |
 | risikoloft nået | 127 |
