@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 18:07. Kører. Startet 14/12 13:54.
+Opdateret 14/12 18:12. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$494.37** |
-| Resultat | $-5.63 |
+| **Værdi** | **$494.44** |
+| Resultat | $-5.56 |
 | Afsluttede handler | 32 (13 med gevinst) |
 | Åbne handler | 2 |
 | Betalt i gebyr | ca. $6.38 |
-| Kaskader set | 374 |
+| Kaskader set | 375 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=255) | +0.00 % (n=255) | -0.02 % (n=256) | +0.03 % (n=181) | +0.06 % (n=118) |
-| Squeeze (køb under stigning) | +0.03 % (n=118) | -0.05 % (n=118) | -0.09 % (n=115) | -0.26 % (n=115) | -0.19 % (n=96) |
+| Dyk (køb efter fald) | -0.01 % (n=255) | +0.00 % (n=255) | -0.02 % (n=256) | +0.03 % (n=186) | +0.05 % (n=119) |
+| Squeeze (køb under stigning) | +0.03 % (n=118) | -0.05 % (n=118) | -0.09 % (n=116) | -0.26 % (n=115) | -0.22 % (n=99) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1267 |
-| Bybit | forbundet | 913 |
-| Gate | forbundet | 825 |
-| OKX | forbundet | 727 |
+| Binance | forbundet | 1274 |
+| Bybit | forbundet | 915 |
+| Gate | forbundet | 826 |
+| OKX | forbundet | 762 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46744.2 |
-| ETH | 1446.8 |
-| SOL | 57.025 |
-| XRP | 0.76565 |
-| DOGE | 0.046995 |
-| HYPE | 62.053 |
-| BNB | 444.68 |
+| BTC | 46733.8 |
+| ETH | 1445.99 |
+| SOL | 57.015 |
+| XRP | 0.76675 |
+| DOGE | 0.047025 |
+| HYPE | 62.12 |
+| BNB | 444.74 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 221 |
+| har allerede mønten | 222 |
 | risikoloft nået | 119 |
