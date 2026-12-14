@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 20:02. Kører. Startet 14/12 13:54.
+Opdateret 14/12 20:07. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$493.09** |
-| Resultat | $-6.91 |
+| **Værdi** | **$492.75** |
+| Resultat | $-7.25 |
 | Afsluttede handler | 43 (18 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $8.55 |
-| Kaskader set | 495 |
+| Kaskader set | 501 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=346) | +0.01 % (n=346) | +0.02 % (n=347) | +0.11 % (n=336) | -0.02 % (n=298) |
-| Squeeze (køb under stigning) | +0.02 % (n=145) | -0.05 % (n=143) | -0.07 % (n=143) | -0.23 % (n=132) | -0.34 % (n=122) |
+| Dyk (køb efter fald) | -0.01 % (n=350) | +0.01 % (n=346) | +0.02 % (n=347) | +0.11 % (n=345) | +0.00 % (n=305) |
+| Squeeze (køb under stigning) | +0.01 % (n=150) | -0.05 % (n=148) | -0.07 % (n=143) | -0.22 % (n=137) | -0.34 % (n=122) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1548 |
-| Bybit | forbundet | 1038 |
-| Gate | forbundet | 979 |
-| OKX | forbundet | 1083 |
+| Binance | forbundet | 1557 |
+| Bybit | forbundet | 1041 |
+| Gate | forbundet | 982 |
+| OKX | forbundet | 1093 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46753.1 |
-| ETH | 1448.09 |
-| SOL | 57.145 |
-| XRP | 0.76875 |
-| DOGE | 0.047105 |
-| HYPE | 62.0385 |
-| BNB | 444.76 |
+| BTC | 46707.2 |
+| ETH | 1445.82 |
+| SOL | 57.005 |
+| XRP | 0.76805 |
+| DOGE | 0.047025 |
+| HYPE | 61.8405 |
+| BNB | 443.935 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 318 |
+| har allerede mønten | 324 |
 | risikoloft nået | 131 |
