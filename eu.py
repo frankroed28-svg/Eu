@@ -266,7 +266,9 @@ class EU:
 
     # ---------- rapport ----------
     def report(self, running=True):
-        self.p.s.update(updated=time.time(), running=running, feeds=dict(self.feeds),
+        t = time.time()
+        self.p.s["prices"] = {k: f"{c.mid:.6g}" if self.fresh(c, t) else "ingen pris" for k, c in self.c.items()}
+        self.p.s.update(updated=t, running=running, feeds=dict(self.feeds),
                         value=self.p.value(self.c))
         self.p.save()
         (DATA / "STATUS.md").write_text(status(self.p.s))
@@ -328,6 +330,9 @@ def status(s):
                 for x in reversed(closed[-15:])]
     out += ["", "## Datakilder", "", "| Kilde | Status | Likvidationer |", "|---|---|---|"]
     out += [f"| {k} | {v} | {s['liqs'].get(k, 0)} |" for k, v in sorted(s.get("feeds", {}).items())]
+    if s.get("prices"):
+        out += ["", "## Mønter på OKX", "", "| Mønt | Pris |", "|---|---|"]
+        out += [f"| {k} | {v} |" for k, v in s["prices"].items()]
     if s["skips"]:
         out += ["", "## Hvorfor den lod være", "", "| Grund | Antal |", "|---|---|"]
         out += [f"| {k} | {v} |" for k, v in sorted(s["skips"].items(), key=lambda x: -x[1])]
