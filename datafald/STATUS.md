@@ -1,14 +1,14 @@
 # eu: køb efter kraftige fald (papirpenge)
 
-Opdateret 14/12 23:44. Kører. Startet 14/12 18:31.
+Opdateret 14/12 23:49. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$496.62** |
-| Resultat | $-3.38 |
-| Afsluttede handler | 1 (0 med gevinst) |
-| Åbne handler | 3 |
-| Betalt i gebyr | ca. $0.20 |
+| **Værdi** | **$494.31** |
+| Resultat | $-5.69 |
+| Afsluttede handler | 2 (0 med gevinst) |
+| Åbne handler | 2 |
+| Betalt i gebyr | ca. $0.40 |
 | Signaler set | 8 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Fald (køb efter kraftigt fald) | 1 | 0 | $-1.91 |
+| Fald (køb efter kraftigt fald) | 2 | 0 | $-3.67 |
 
 ## Prisen efter et signal
 
@@ -25,34 +25,35 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Fald (køb efter kraftigt fald) | +0.11 % (n=8) | +0.21 % (n=8) | +0.67 % (n=1) | +0.73 % (n=1) | +0.63 % (n=1) |
+| Fald (køb efter kraftigt fald) | +0.11 % (n=8) | +0.21 % (n=8) | -0.63 % (n=8) | +0.73 % (n=1) | +0.63 % (n=1) |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 14/12 23:33 | SOL | fald | stop | $-1.76 |
 | 14/12 22:01 | ETH | fald | stop | $-1.91 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1234 |
-| Bybit | forbundet | 2766 |
-| Gate | forbundet | 2495 |
-| OKX | forbundet | 916 |
+| Binance | forbundet | 1479 |
+| Bybit | forbundet | 3703 |
+| Gate | forbundet | 3295 |
+| OKX | forbundet | 1047 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45682.4 |
-| ETH | 1387.36 |
-| SOL | 55.235 |
-| XRP | 0.74665 |
-| DOGE | 0.045615 |
-| HYPE | 60.7125 |
-| BNB | 433.88 |
+| BTC | 45315.1 |
+| ETH | 1375.03 |
+| SOL | 55.005 |
+| XRP | 0.7435 |
+| DOGE | 0.045345 |
+| HYPE | 60.4135 |
+| BNB | 431.265 |
 
 ## Hvorfor den lod være
 
