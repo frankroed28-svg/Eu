@@ -1,14 +1,14 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 20:27. Kører. Startet 14/12 13:54.
+Opdateret 14/12 20:32. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$492.88** |
-| Resultat | $-7.12 |
-| Afsluttede handler | 43 (18 med gevinst) |
-| Åbne handler | 3 |
-| Betalt i gebyr | ca. $8.55 |
+| **Værdi** | **$492.97** |
+| Resultat | $-7.03 |
+| Afsluttede handler | 46 (18 med gevinst) |
+| Åbne handler | 0 |
+| Betalt i gebyr | ca. $9.14 |
 | Kaskader set | 501 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -18,7 +18,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
 | Dyk (køb efter fald) | 30 | 14 | $-3.59 |
-| Squeeze (køb under stigning) | 13 | 4 | $-2.71 |
+| Squeeze (køb under stigning) | 16 | 4 | $-3.44 |
 
 ## Prisen efter en kaskade
 
@@ -26,13 +26,16 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=350) | +0.01 % (n=350) | +0.02 % (n=351) | +0.11 % (n=347) | +0.03 % (n=326) |
-| Squeeze (køb under stigning) | +0.01 % (n=150) | -0.05 % (n=150) | -0.07 % (n=150) | -0.22 % (n=143) | -0.29 % (n=130) |
+| Dyk (køb efter fald) | -0.01 % (n=350) | +0.01 % (n=350) | +0.02 % (n=351) | +0.11 % (n=347) | +0.03 % (n=340) |
+| Squeeze (køb under stigning) | +0.01 % (n=150) | -0.05 % (n=150) | -0.07 % (n=150) | -0.21 % (n=148) | -0.29 % (n=132) |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 14/12 20:02 | BTC | squeeze | tid | $-0.16 |
+| 14/12 20:02 | ETH | squeeze | tid | $-0.26 |
+| 14/12 20:01 | XRP | squeeze | tid | $-0.31 |
 | 14/12 19:31 | DOGE | dyk | tid | $+0.08 |
 | 14/12 19:31 | ETH | squeeze | tid | $+0.10 |
 | 14/12 19:23 | BTC | squeeze | tid | $+0.03 |
@@ -45,30 +48,27 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 | 14/12 17:46 | DOGE | dyk | tid | $-0.07 |
 | 14/12 17:43 | BNB | dyk | tid | $-0.23 |
 | 14/12 17:48 | BTC | dyk | gevinst | $+0.39 |
-| 14/12 17:45 | ETH | dyk | stop | $-0.80 |
-| 14/12 17:35 | DOGE | dyk | stop | $-0.81 |
-| 14/12 17:26 | SOL | dyk | stop | $-0.80 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1565 |
+| Binance | forbundet | 1568 |
 | Bybit | forbundet | 1042 |
 | Gate | forbundet | 983 |
-| OKX | forbundet | 1096 |
+| OKX | forbundet | 1098 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46740.8 |
-| ETH | 1446.38 |
-| SOL | 57.075 |
-| XRP | 0.76825 |
-| DOGE | 0.047085 |
-| HYPE | 62.3485 |
-| BNB | 444.18 |
+| BTC | 46762.4 |
+| ETH | 1447.55 |
+| SOL | 57.125 |
+| XRP | 0.76775 |
+| DOGE | 0.047045 |
+| HYPE | 62.1925 |
+| BNB | 444.2 |
 
 ## Hvorfor den lod være
 
