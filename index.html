@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#030509">
+<title>eu Kaskader på spot</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='2' width='14' height='28' rx='3' fill='%23f2e8d0' transform='rotate(16 16 16)'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#030509;--pane:#070b12;--line:#1c2738;--ink:#e9eef7;--dim:#93a1b8;--good:#2fe39a;--bad:#ff4d6a;--warn:#ffc53d;--BTC:#d98a1f;--ETH:#3f86f0;--SOL:#e0559f;--XRP:#16a0a8;--DOGE:#b9b4e8;--HYPE:#8fae3a;--BNB:#8a6cf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:12px/1.4 "JetBrains Mono","Roboto Mono",ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+main{max-width:1500px;margin:auto;padding:6px}
+header{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding:6px 4px}
+h1{font-size:15px;margin:0;letter-spacing:-.02em}h1 i{font-style:normal;color:var(--SOL)}
+.tag{border:1px solid;border-radius:2px;padding:0 6px;font-size:11px;font-weight:700}
+.tf{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}.tf a{color:var(--dim);text-decoration:none;padding:2px 9px}.tf a[aria-current]{background:var(--ink);color:#05080e;font-weight:700}.tf a:focus-visible{outline:2px solid var(--warn)}
+#clock{margin-left:auto;font-size:14px;font-weight:700}
+.dim{color:var(--dim)}.kr{display:block;font-size:10px;line-height:1.25;color:var(--dim);font-weight:400;letter-spacing:0;text-shadow:none}.g{color:var(--good)}.r{color:var(--bad)}.w{color:var(--warn)}
+#tick{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:4px 0;margin-bottom:6px}
+#tick div{display:inline-block;animation:mv 45s linear infinite}#tick span{margin-right:26px}@keyframes mv{to{transform:translateX(-50%)}}
+#warn{border:1px solid var(--warn);padding:8px;margin-bottom:6px}#warn a{color:var(--warn)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.p{position:relative;display:flex;flex-direction:column;min-width:0;font:inherit;color:inherit;text-align:left;background:var(--pane);border:1px solid var(--line);border-radius:3px;padding:7px 8px;cursor:pointer;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.p:hover,.p:active{border-color:#3f5678}.p:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--warn);outline-offset:1px}
+.p.hot{border-color:var(--bad);box-shadow:inset 0 0 22px #ff4d6a33}
+.h{display:flex;justify-content:space-between;gap:6px;width:100%;margin-bottom:4px;font-weight:700}.h span{font-weight:400;font-size:11px;white-space:nowrap}
+.full{grid-column:1/-1}.big{font-size:27px;font-weight:800;line-height:1.15;letter-spacing:-.05em}.big.g{text-shadow:0 0 18px #2fe39a66}.big.r{text-shadow:0 0 18px #ff4d6a66}
+.kv{display:flex;justify-content:space-between;width:100%}
+.p svg{display:block;width:100%}.grow{flex:1;width:100%;min-height:54px}
+#hero{padding:0;height:384px;background:radial-gradient(circle at 50% 50%,#101a2e,#05080e 68%)}#hero canvas{position:absolute;inset:0;width:100%;height:100%}
+#hero .h{position:relative;padding:7px 8px}.c{position:absolute;line-height:1.3}.c b{display:block}.c b:before{content:"";display:inline-block;width:8px;height:8px;margin-right:5px;background:var(--k)}
+.lad{display:grid;grid-template-columns:30px 40px 66px 1fr 68px;gap:8px;align-items:center;width:100%;padding:3px 0;border-top:1px solid #111a28}.lad>:last-child{text-align:right;font-weight:700}
+.sc{border-radius:2px;text-align:center;font-weight:800;color:#05080e;padding:2px 0}.tr{height:4px;background:#1a2436;position:relative}.tr i{position:absolute;left:0;top:0;bottom:0}.tr u{position:absolute;top:-3px;width:2px;height:10px;background:var(--ink)}
+.mx{display:grid;grid-template-columns:34px 1fr 1fr;gap:2px;width:100%;align-items:center}.mx i{font-style:normal;text-align:center;padding:3px 0;background:#101827}
+.bar{display:grid;grid-template-columns:1fr auto;gap:0 6px;width:100%;margin-bottom:4px}.bar i{grid-column:1/-1;height:4px;background:var(--ETH);min-width:2px}
+.lg{display:grid;grid-template-columns:62px 66px 1fr;gap:6px;width:100%;padding:1px 0;white-space:nowrap;overflow:hidden}.lg span{overflow:hidden;text-overflow:ellipsis}
+dialog{width:min(620px,100%);max-width:none;max-height:88dvh;margin:auto auto 0;padding:14px 14px 24px;background:#0a0e16;color:var(--ink);border:1px solid #3f5678;border-radius:8px 8px 0 0;font-size:14px;overflow:auto}dialog::backdrop{background:#000b}
+dialog .lg{grid-template-columns:76px 74px 1fr}dialog h2{font-size:17px;margin:0}dialog h3{font-size:14px;margin:16px 0 4px}dialog p{margin:8px 0;line-height:1.5}.top{display:flex;justify-content:space-between;align-items:center}
+dialog button{font:inherit;color:var(--ink);background:#141d2c;border:1px solid var(--line);border-radius:3px;min-height:40px;padding:0 14px}.pick{display:flex;gap:6px;margin:10px 0}.pick button{flex:1;padding:0}.pick button[aria-pressed=true]{border:2px solid var(--k)}
+.chart{position:relative;height:170px;touch-action:pan-y}.chart svg{width:100%;height:100%;display:block}.tip{position:absolute;top:0;pointer-events:none;background:#000;border:1px solid var(--line);padding:3px 8px;font-size:12px;white-space:nowrap}
+.item{border-bottom:1px solid var(--line)}.item summary{display:grid;grid-template-columns:92px 1fr auto;gap:8px;padding:11px 0;cursor:pointer;list-style:none}.item summary::-webkit-details-marker{display:none}.item summary:after{content:none}.item div{color:var(--dim);padding-bottom:11px;line-height:1.5}
+.ob{display:grid;grid-template-columns:90px 1fr;gap:8px;align-items:center}.ob i{height:12px;min-width:1px}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr 1fr;grid-auto-rows:auto}#hero{grid-column:2/4;grid-row:1/3;height:auto;min-height:440px}.full{grid-column:span 2}#pW{grid-column:1;grid-row:1}#pH{grid-column:4;grid-row:1}#pO{grid-column:1;grid-row:2}#pM{grid-column:4;grid-row:2}#pT{grid-column:1/3;grid-row:3}#pS{grid-column:1/3;grid-row:4}#pL{grid-column:3/5;grid-row:3/5}.grid{grid-template-rows:230px 230px auto auto}.grid #pS{min-height:0}#spark svg{height:100px!important}dialog{margin:auto;border-radius:8px}}
+@media(prefers-reduced-motion:reduce){#tick div{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<header><h1><i>eu</i> // Kaskader på spot</h1><span class="tag w">PAPIRPENGE</span><span id="clock" title="Klokken nu"></span></header>
+<div id="tick"><div></div></div>
+<div id="warn" hidden></div>
+<div class="grid">
+<button class="p" id="pW"><div class="h">Saldo<span class="dim" id="upd">henter</span></div><div class="big" id="pnl">–</div><small class="kr" id="pnlKr" style="margin:-2px 0 4px"></small><div class="kv"><span class="dim">I alt</span><b id="bank" style="text-align:right">–</b></div><div class="kv"><span class="dim">Med gevinst</span><b id="won">–</b></div><div class="grow" id="spark"></div></button>
+<button class="p" id="pH"><div class="h">Tempo λ<span id="hs" class="dim">–</span></div><div class="grow" id="hk"></div><div class="dim" style="font-size:11px">Stiplet linje = kaskade</div></button>
+<button class="p full" id="hero"><canvas id="cv" aria-hidden="true"></canvas><div class="h">Likvidationer live<span id="live" class="dim">forbinder</span></div>
+<span class="c" id="cBTC" style="--k:var(--BTC);right:8px;bottom:8px;text-align:right"></span><span class="c" id="cETH" style="--k:var(--ETH);left:50%;bottom:8px;transform:translateX(-50%);text-align:center"></span><span class="c" id="cSOL" style="--k:var(--SOL);left:8px;bottom:8px"></span><span class="c" id="cXRP" style="--k:var(--XRP);left:8px;top:calc(50% - 24px)"></span><span class="c" id="cDOGE" style="--k:var(--DOGE);left:8px;top:34px"></span><span class="c" id="cHYPE" style="--k:var(--HYPE);right:8px;top:34px;text-align:right"></span><span class="c" id="cBNB" style="--k:var(--BNB);right:8px;top:calc(50% - 24px);text-align:right"></span></button>
+<button class="p" id="pO"><div class="h">Ordrebog<span id="oc"></span></div><div class="grow" id="ga"></div></button>
+<button class="p" id="pM"><div class="h">Efter kaskade<span class="dim">kurs i %</span></div><div class="dim" id="fxl" style="font-size:11px"></div><div class="grow" id="fx"></div></button>
+<button class="p full" id="pT"><div class="h">Handler<span class="dim">streg = stop til gevinst</span></div><div id="lad" style="width:100%"></div></button>
+<button class="p full" id="pS"><div class="h">Strategier<span class="dim" id="ds"></span></div><div id="sk" style="width:100%"></div></button>
+<button class="p full" id="pL"><div class="h">Log<span class="g">● live</span></div><div id="lg" style="width:100%"></div></button>
+</div>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><div class="top"><h2 id="dt"></h2><button id="dx">Luk</button></div><div id="db"></div></dialog>
+<script>
+'use strict';
+const DIR='data';
+const COINS=['BTC','ETH','SOL','XRP','DOGE','HYPE','BNB'],HEX={BTC:'#d98a1f',ETH:'#3f86f0',SOL:'#e0559f',XRP:'#16a0a8',DOGE:'#b9b4e8',HYPE:'#8fae3a',BNB:'#8a6cf0'},RAW='https://raw.githubusercontent.com/frankroed28-svg/Eu/main/';
+// Samme formler som model.py. config.json fra repoet overskriver tallene her.
+let cfg={hawkes_alpha:.06,hawkes_beta:.1,cascade_multiple:5,cascade_min_rise:.1,ofi_smooth_sec:2,ofi_min:.3,min_edge:.025,start_usd:1000},bot=null,sel='BTC',open=null;
+const $=i=>document.getElementById(i),now=()=>Date.now()/1e3;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const nf=(x,d=2)=>Number(x).toLocaleString('da-DK',{minimumFractionDigits:d,maximumFractionDigits:d});
+const usd=x=>'$'+nf(x),sgn=x=>(x<0?'−':'+')+'$'+nf(Math.abs(x));
+// Kronebeløb med småt. Kursen hentes fra ECB, når siden åbnes; 6,45 er en reserve.
+let DKK=6.45,dkkNote='fast reservekurs';
+const kr=x=>nf(x*DKK,0)+' kr.',skr=x=>(x<0?'−':'+')+kr(Math.abs(x)),small=t=>`<small class="kr">${t}</small>`;
+const tm=t=>new Date(t*1e3).toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'});
+const day=t=>new Date(t*1e3).toLocaleDateString('da-DK',{day:'numeric',month:'numeric'})+' '+tm(t);
+const arr=u=>u>0?'▲':u<0?'▼':'–',px=x=>nf(x,x>1000?1:x>10?2:4);
+const cls=x=>x<0?'r':'g',clock=t=>new Date(t*1e3).toLocaleTimeString('da-DK'),ud=s=>s==='up'?'▲ op':'▼ ned';
+const S=Object.fromEntries(COINS.map(c=>[c,{ex:0,last:now(),px:0,ofi:0,ot:0,hist:[],n:0}]));
+let tape=[],sparks=[];const feeds={},seen=new Set,openT=new Set;
+const mu=c=>bot?.mu?.[c]??.002,thr=c=>Math.max(mu(c)*cfg.cascade_multiple,mu(c)+cfg.cascade_min_rise);
+function lam(c){const s=S[c],t=now();s.ex*=Math.exp(-cfg.hawkes_beta*Math.max(0,t-s.last));s.last=t;return mu(c)+s.ex}
+const heat=c=>Math.max(0,(lam(c)-mu(c))/(thr(c)-mu(c))); // 1 = kaskade
+function liq(src,c,push,px){if(!S[c])return;lam(c);S[c].ex+=cfg.hawkes_alpha;S[c].n++;tape.unshift({t:now(),src,c,push,px});tape.length=Math.min(tape.length,40);sparks.push({c,push,t0:performance.now(),a:Math.random()});if(sparks.length>40)sparks.shift();drawLog()}
+function chart(el,pts,{y0,y1,color,step,ref,refText,fmt}){
+  const W=el.clientWidth||340,H=170,L=4,R=W-4,T=20,B=H-8,n=pts.length;
+  const X=i=>L+(R-L)*(n<2?1:i/(n-1)),Y=v=>B-(B-T)*(v-y0)/((y1-y0)||1);
+  const d=pts.map((p,i)=>(i?(step?`H${X(i)}V${Y(p.v)}`:`L${X(i)} ${Y(p.v)}`):`M${X(0)} ${Y(p.v)}`)).join('');
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(refText)}"><path d="M${L} ${Y(ref)}H${R}" stroke="#93a1b8" stroke-dasharray="5 5"/><path d="${d}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round"/>${n?`<circle cx="${X(n-1)}" cy="${Y(pts[n-1].v)}" r="4" fill="${color}"/>`:''}<text x="${L}" y="${Y(ref)-6}" fill="#93a1b8" stroke="#0a0e16" stroke-width="5" paint-order="stroke" font-size="13">${esc(refText)}</text></svg>`;
+  if(fmt){el.onpointermove=el.onpointerdown=e=>{const b=el.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((e.clientX-b.left-L)/(R-L)*(n-1))));
+    let t=el.querySelector('.tip');if(!t){t=document.createElement('div');t.className='tip';el.append(t)}
+    t.textContent=fmt(pts[i]);t.style.left=Math.max(0,Math.min(W-t.offsetWidth,X(i)-t.offsetWidth/2))+'px'};
+    el.onpointerleave=()=>el.querySelector('.tip')?.remove()}
+}
+
+
+
+// ---------- felter ----------
+function bid(x){return S[x.coin]?.bid||x.entry}
+function val(x){return x.qty*bid(x)*(1-cfg.fee)}
+const NAME={dyk:'Dyk',squeeze:'Squeeze'},WHY={gevinst:'gevinst',stop:'stop',tid:'tiden løb ud'};
+function stats(){const cl=bot.closed,op=bot.open,bank=bot.cash+op.reduce((a,x)=>a+val(x),0);
+  return{cl,op,bank,pnl:bank-cfg.start_usd,w:cl.filter(x=>x.pnl>0).length,all:[...cl,...op].sort((a,b)=>b.t-a.t)}}
+function curve(){let v=cfg.start_usd;return[{v,t:bot.since},...bot.closed.map(x=>({v:v+=x.pnl,t:x.end,x}))]}
+function fwd(k,i){const v=bot.events.filter(e=>e.strategy===k&&e.after[i]!=null).map(e=>e.after[i]*100);return v.length?{m:v.reduce((a,b)=>a+b,0)/v.length,n:v.length}:null}
+function ret(x){return 'pnl'in x?x.exit/x.entry-1:bid(x)/x.entry-1}
+function drawBot(){
+  const {cl,op,bank,pnl,w,all}=stats();
+  $('pnl').textContent=sgn(pnl);$('pnl').className='big '+cls(pnl);$('bank').innerHTML=usd(bank)+small(kr(bank));$('pnlKr').textContent=skr(pnl);$('won').textContent=`${w} af ${cl.length}`;
+  const v=[...curve().map(p=>p.v),bank],a=Math.min(...v)-2,b=Math.max(...v)+2,X=i=>v.length<2?100:i/(v.length-1)*100,Y=x=>38-(x-a)/(b-a)*36,d=v.map((x,i)=>(i?`H${X(i)}V`:`M0 `)+Y(x)).join('');
+  $('spark').innerHTML=`<svg viewBox="0 0 100 40" preserveAspectRatio="none" style="height:54px;margin-top:6px"><path d="${d}V40H0Z" fill="${pnl<0?'#ff4d6a22':'#2fe39a22'}"/><path d="M0 ${Y(cfg.start_usd)}H100" stroke="#93a1b8" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="${pnl<0?'#ff4d6a':'#2fe39a'}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+  // kurs efter kaskade: to linjer, nul og gebyrgrænse
+  const H=cfg.horizons_sec,ser=['dyk','squeeze'].map(k=>H.map((_,i)=>fwd(k,i))),vals=ser.flat().filter(Boolean).map(x=>x.m),be=cfg.fee*200;
+  const lo=Math.min(-be,...vals)-.05,hi=Math.max(be,...vals)+.05,FX=i=>8+i/(H.length-1)*84,FY=x=>70-(x-lo)/(hi-lo)*62;
+  $('fx').innerHTML=`<svg viewBox="0 0 100 84" preserveAspectRatio="none" style="height:100%;min-height:110px"><path d="M0 ${FY(0)}H100" stroke="#93a1b8" vector-effect="non-scaling-stroke"/><path d="M0 ${FY(be)}H100" stroke="#2fe39a" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>${ser.map((q,j)=>{const p=q.map((x,i)=>x?[FX(i),FY(x.m)]:null).filter(Boolean);return p.length?`<path d="${p.map((c,i)=>(i?'L':'M')+c.join(' ')).join('')}" fill="none" stroke="#e9eef7" stroke-width="2" ${j?'stroke-dasharray="5 3"':''} vector-effect="non-scaling-stroke"/>`:''}).join('')}${H.map((h,i)=>`<text x="${FX(i)}" y="82" text-anchor="middle" fill="#93a1b8" font-size="6">${h/60}m</text>`).join('')}</svg>`;$('fxl').textContent=`— dyk  - - squeeze  grøn: gebyr ${nf(be,1)} %`;
+  const span=cfg.take_profit+cfg.stop_loss;
+  $('lad').innerHTML=all.slice(0,6).map(x=>{const D='pnl'in x,r=ret(x),p=D?x.pnl:val(x)-x.cost,k=!D?'warn':p<0?'bad':'good',pos=Math.max(0,Math.min(100,(r+cfg.stop_loss)/span*100));return`<div class="lad"><span class="sc" style="background:var(--${k})">${x.strategy==='dyk'?'D':'S'}</span><b>${esc(x.coin)}</b><span>${(r*100>=0?'+':'')+nf(r*100)} %</span><span class="tr"><i style="width:${pos}%;background:var(--${k})"></i><u style="left:${cfg.stop_loss/span*100}%"></u></span><span class="${cls(p)}">${sgn(p)+small(D?esc(x.why):'åben')}</span></div>`}).join('')||'<span class="dim">Ingen handler endnu</span>';
+  $('ds').textContent=`${bot.events.length} kaskader`;$('sk').innerHTML=strat();
+  $('tick').firstChild.innerHTML=[0,1].map(i=>`<span ${i?'aria-hidden="true"':''}>${all.slice(0,10).map(x=>{const p='pnl'in x?x.pnl:val(x)-x.cost;return`<span><b style="color:var(--${esc(x.coin)})">${esc(x.coin)}</b> ${NAME[x.strategy]} <b class="${'pnl'in x?cls(p):'w'}">${sgn(p)}</b></span>`}).join('')}</span>`).join('');
+  drawLog();age();if(open)fill();
+}
+function strat(){return['dyk','squeeze'].map(k=>{const q=bot.closed.filter(x=>x.strategy===k),p=q.reduce((a,x)=>a+x.pnl,0),o=bot.open.filter(x=>x.strategy===k).length;return`<div class="lg" style="grid-template-columns:78px 1fr auto"><b>${NAME[k]}</b><span class="dim">${q.filter(x=>x.pnl>0).length} af ${q.length} med gevinst${o?`, ${o} åben`:''}</span><b class="${cls(p)}" style="text-align:right">${sgn(p)}${small(skr(p))}</b></div>`}).join('')}
+function skips(n){if(!bot.skips)return'';const k=Object.entries(bot.skips).sort((a,b)=>b[1]-a[1]),m=k[0]?.[1]||1;return k.slice(0,n).map(([t,c])=>`<div class="bar"><span>${esc(t)}</span><b>${c}</b><i style="width:${c/m*100}%"></i></div>`).join('')||'<span class="dim">Ingen endnu</span>'}
+function age(){if(!bot?.updated)return;const old=now()-bot.updated>1500||bot.running===false;$('upd').textContent='kl. '+tm(bot.updated);$('warn').hidden=!old;
+  if(old)$('warn').innerHTML=`Botten har ikke skrevet siden ${day(bot.updated)}. Den burde genstarte af sig selv inden for en halv time. Ellers <a href="https://github.com/frankroed28-svg/Eu/actions">se Actions</a>.`}
+function logRows(n){const r=tape.map(x=>[x.t,'LIKVID','dim',`${x.c} ${x.push>0?'▲ short':x.push<0?'▼ long':'ukendt'} ${x.src}`]);
+  if(bot){for(const x of[...bot.closed,...bot.open]){r.push([x.t,'KØB','w',`${x.coin} ${NAME[x.strategy]} ${usd(x.cost)}`]);if('pnl'in x)r.push([x.end,'SALG',cls(x.pnl),`${x.coin} ${WHY[x.why]||x.why} ${sgn(x.pnl)}`])}
+    for(const x of bot.events.slice(-60))r.push([x.t,'KASKADE','r',`${x.coin} ${NAME[x.strategy]}`])}
+  return r.sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>`<div class="lg"><span class="dim">${clock(x[0])}</span><b class="${x[2]}">${x[1]}</b><span>${esc(x[3])}</span></div>`).join('')||'<span class="dim">Venter på data</span>'}
+function drawLog(){$('lg').innerHTML=logRows(innerWidth<900?8:17);if(open==='pL')fill()}
+function tick(){
+  let top='BTC',m=0;
+  for(const c of COINS){const s=S[c],h=heat(c);s.hist.push(h);if(s.hist.length>180)s.hist.shift();if(h>m+.001){m=h;top=c}
+    $('c'+c).innerHTML=`<b>${c}</b>${s.px?nf(s.px,s.px>1000?1:s.px>10?2:s.px>.5?4:5):'–'}<br><span class="${h>=1?'r':'dim'}">${h>=1?'KASKADE':Math.round(h*100)+' %'}</span>`}
+  const ymax=Math.max(1.3,...COINS.flatMap(c=>S[c].hist)),Y=v=>76-v/ymax*72;
+  $('hk').innerHTML=`<svg viewBox="0 0 100 80" preserveAspectRatio="none" style="height:100%;min-height:90px"><path d="M0 ${Y(1)}H100" stroke="#ff4d6a" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>${COINS.map(c=>`<path d="${S[c].hist.map((v,i,a)=>(i?'L':'M')+(a.length<2?0:i/(a.length-1)*100)+' '+Y(v)).join('')}" fill="none" stroke="${HEX[c]}" stroke-width="2" vector-effect="non-scaling-stroke"/>`).join('')}</svg>`;
+  $('hs').textContent=m>=1?top+' KASKADE':m>.02?`${top} ${Math.round(m*100)} %`:'roligt';$('hs').className=m>=1?'r':'dim';$('pH').classList.toggle('hot',m>=1);
+  const o=S[top].ofi,an=Math.PI*(1-(o+1)/2),q=(r,a)=>`${60+r*Math.cos(a)} ${58-r*Math.sin(a)}`,ok=S[top].ot;
+  $('oc').innerHTML=`<b style="color:var(--${top})">${top}</b>`;
+  $('ga').innerHTML=`<svg viewBox="0 0 120 92" style="height:118px"><path d="M${q(46,Math.PI)}A46 46 0 0 1 ${q(46,Math.PI/2+.03)}" stroke="#ff4d6a" stroke-width="9" fill="none"/><path d="M${q(46,Math.PI/2-.03)}A46 46 0 0 1 ${q(46,0)}" stroke="#2fe39a" stroke-width="9" fill="none"/>${ok?`<path d="M60 58L${q(38,an)}" stroke="#e9eef7" stroke-width="2.5"/>`:''}<circle cx="60" cy="58" r="4" fill="#e9eef7"/><text x="60" y="76" text-anchor="middle" fill="#e9eef7" font-size="14" font-weight="700">${ok?(o>0?'+':'')+nf(o):'–'}</text><text x="60" y="89" text-anchor="middle" fill="#93a1b8" font-size="10">${!ok?'venter':Math.abs(o)<cfg.ofi_min?'uklar':o>0?'flest købere':'flest sælgere'}</text></svg>`;
+  $('clock').textContent=clock(now());
+  const up=Object.keys(feeds).filter(k=>feeds[k]).length;$('live').textContent=up?`${up} af 4 børser`:'ingen forbindelse';$('live').className=up?'g':'r';
+  if(open==='pH'||open==='hero'||open==='pO')fill(true);
+}
+
+// ---------- detaljer ----------
+const pick=()=>`<div class="pick">${COINS.map(c=>`<button data-c="${c}" style="--k:var(--${c})" aria-pressed="${c===sel}">${c}</button>`).join('')}</div>`;
+const V={
+ pW:['Værdi',()=>{const{cl,op,bank,w}=stats();return`<div class="chart" id="eq"></div><p>${usd(bank)} i alt, ca. ${kr(bank)} Åbne handler er regnet med til den pris, de kan sælges til lige nu. ${cl.length} handler er afsluttet, ${w} med gevinst, og ${op.length} er åbne.</p><p>Hver handel betaler ${nf(cfg.fee*100,1)} % i gebyr ved køb og igen ved salg.</p>${cl.length<300?'<p class="dim">Før 300 handler kan resultatet være held eller uheld.</p>':''}<p class="dim">Kroner er omregnet med 1 $ = ${nf(DKK)} kr. (${dkkNote}).</p>`},()=>{const p=curve(),v=p.map(x=>x.v),d=Math.max(5,(Math.max(...v)-Math.min(...v))*.1);chart($('eq'),p,{y0:Math.min(...v)-d,y1:Math.max(...v)+d,color:'#e9eef7',step:true,ref:cfg.start_usd,refText:'Start '+usd(cfg.start_usd),fmt:p=>p.x?`${day(p.t)} ${p.x.coin} ${sgn(p.x.pnl)}, i alt ${usd(p.v)} (${kr(p.v)})`:'Start '+usd(p.v)+' ('+kr(p.v)+')'})}],
+ pH:['Tempo λ',()=>`<p>Hver likvidation gør den næste mere sandsynlig. Når kurven når 100 %, er det en kaskade, og botten går på jagt.</p>${pick()}<div class="chart" id="lm"></div>`,()=>{const h=S[sel].hist;if(h.length)chart($('lm'),h.map(v=>({v:v*100})),{y0:0,y1:Math.max(130,...h.map(v=>v*100)),color:HEX[sel],ref:100,refText:`Kaskade i ${sel}`})}],
+ hero:['Likvidationer live',()=>`<p>Ringen har en farve til hver mønt. Den lyser op og bliver urolig, når der kommer likvidationer. Grønne streger er shorts, der lukkes og presser prisen op. Røde er longs, der presser den ned.</p><p class="dim">Forbundet til ${Object.keys(feeds).filter(k=>feeds[k]).join(', ')||'ingen børser'}. Set, siden du åbnede siden: ${COINS.map(c=>c+' '+S[c].n).join(', ')}.</p>${tape.slice(0,15).map(x=>`<div class="lg" style="padding:5px 0"><span class="dim">${clock(x.t)}</span><b style="color:var(--${x.c})">${x.c}</b><span>${x.push>0?'▲ short':x.push<0?'▼ long':'ukendt'} ${x.src} ${nf(x.px,x.px>1000?1:x.px>.5?4:5)}</span></div>`).join('')||'<p class="dim">Venter på den næste.</p>'}`],
+ pO:['Ordrebog',()=>{const s=S[sel],b=s.book;let o='<p class="dim">Venter på OKX.</p>';if(b){const m=Math.max(...b.flat().map(x=>+x[1])),r=(x,c)=>`<div class="ob"><span>${nf(x[0],x[0]>1000?1:x[0]>10?2:x[0]>.5?4:5)}</span><i style="width:${x[1]/m*100}%;background:var(--${c})"></i></div>`;o=b[1].slice().reverse().map(x=>r(x,'bad')).join('')+'<div style="height:6px"></div>'+b[0].map(x=>r(x,'good')).join('')}return`<p>Røde er sælgere, grønne er købere. Botten kræver mindst ${nf(cfg.ofi_min)} til en af siderne.</p>${pick()}${o}<h3>Balance nu</h3>${COINS.map(c=>`<div class="kv" style="padding:4px 0"><b style="color:var(--${c})">${c}</b><span class="${cls(S[c].ofi)}">${S[c].ot?(S[c].ofi<0?'▼ ':'▲ ')+nf(Math.abs(S[c].ofi)):'–'}</span></div>`).join('')}`}],
+ pT:['Handler',()=>`<p class="dim">Botten sælger ved +${nf(cfg.take_profit*100,1)} %, ved −${nf(cfg.stop_loss*100,1)} % eller efter ${cfg.max_hold_sec/60} minutter. Tryk på en handel for at se mere.</p>${stats().all.slice(0,60).map(x=>{const D='pnl'in x,p=D?x.pnl:val(x)-x.cost,k=x.coin+x.t;return`<details class="item" data-k="${k}" ${openT.has(k)?'open':''}><summary><span class="dim">${day(x.t)}</span><span><b style="color:var(--${esc(x.coin)})">${esc(x.coin)}</b> ${NAME[x.strategy]}</span><b class="${cls(p)}">${sgn(p)+small(D?skr(p):'åben')}</b></summary><div>Købte for ${usd(x.cost)} (${kr(x.cost)}) til ${px(x.entry)}. ${D?`Solgt til ${px(x.exit)} efter ${Math.round((x.end-x.t)/60)} min: ${WHY[x.why]||x.why}.`:`Kan sælges til ${px(bid(x))} lige nu.`} Bedste pris undervejs ${px(x.best)}, værste ${px(x.worst)}.</div></details>`}).join('')||'Ingen endnu.'}`,()=>$('db').querySelectorAll('.item').forEach(e=>e.ontoggle=()=>openT[e.open?'add':'delete'](e.dataset.k))],
+ pM:['Kursen efter en kaskade',()=>{const H=cfg.horizons_sec,be=cfg.fee*200;return`<p>Hvad prisen i snit gjorde efter <b>hver</b> kaskade, uanset om botten handlede. En handel koster ca. ${nf(be,1)} % frem og tilbage i gebyr plus forskellen mellem købs- og salgspris. Ligger tallene ikke tydeligt over den grænse, kan ingen indstillinger redde strategien.</p><p><b>Dyk</b> er efter tvangslukkede longs (prisen faldt). <b>Squeeze</b> er efter tvangslukkede shorts (prisen steg).</p>${['dyk','squeeze'].map(k=>`<h3>${NAME[k]}</h3>`+H.map((h,i)=>{const x=fwd(k,i);return`<div class="kv" style="padding:3px 0"><span>${h/60} min</span><span class="${x?(x.m>be?'g':x.m<0?'r':''):'dim'}">${x?(x.m>=0?'+':'')+nf(x.m)+' %':'–'}<span class="dim"> ${x?'n='+x.n:''}</span></span></div>`}).join('')).join('')}<p class="dim">Under 100 kaskader pr. strategi er tallene meget usikre.</p>`}],
+ pS:['Strategier',()=>`<p><b>Dyk</b> køber, når en kaskade af tvangslukkede longs har presset prisen ned, og håber på et rebound. <b>Squeeze</b> køber, når tvangslukkede shorts presser prisen op, og håber på mere fart.</p>${strat()}<h3>Hvorfor den lod være</h3>${skips(20)||'<p class="dim">Ingen endnu.</p>'}`],
+ pL:['Log',()=>`<p class="dim">KØB, KASKADE og resultater kommer fra botten. LIKVID er det, din egen skærm ser live.</p>${logRows(80)}`]};
+function fill(live){const v=V[open];if(!bot&&!['pH','hero','pO','pL'].includes(open)){$('db').innerHTML='<p>Bottens tal er ikke hentet endnu.</p>';return}
+  if(live&&open==='pH'&&$('lm')){v[2]();return}
+  $('db').innerHTML=v[1]();v[2]?.()}
+// Lyt på selve dialogen, så et tryk ikke går tabt, når indholdet tegnes om hvert sekund
+$('db').addEventListener('pointerup',e=>{const c=e.target.closest('[data-c]')?.dataset.c;if(c){sel=c;fill()}});
+$('db').addEventListener('keydown',e=>{const c=e.target.dataset?.c;if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sel=c;fill()}});
+document.querySelectorAll('.p').forEach(p=>p.onclick=()=>{open=p.id;$('dt').textContent=V[open][0];$('dlg').showModal();fill();$('dlg').scrollTop=0});
+$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>open=null;$('dlg').onclick=e=>{if(e.target===$('dlg')&&e.clientY<$('dlg').getBoundingClientRect().top)$('dlg').close()};
+
+// ---------- ringen ----------
+const cv=$('cv'),cx=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,K=210,M=36,TAU=Math.PI*2,OFF=.2244;let vis=true,lastF=0;
+const strands=Array.from({length:K},(_,k)=>({u:k/K*TAU+OFF,c:COINS[Math.floor(k/K*COINS.length)],j:Math.random()*TAU,r:.88+Math.random()*.2}));
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+function frame(ts){requestAnimationFrame(frame);if(document.hidden||!vis||open||ts-lastF<(still?1000:33))return;lastF=ts;
+  const dpr=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight;if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+  cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);cx.globalCompositeOperation='lighter';
+  // Ringen vugger i stedet for at dreje helt rundt, så farverne bliver ved deres mønt.
+  const t=still?0:ts/1e3,R=Math.min(W*.255,H*.275),sp=Math.sin(t*.25)*.3,ti=.62+Math.sin(t*.4)*.16,ct=Math.cos(ti),st=Math.sin(ti),ht=Object.fromEntries(COINS.map(c=>[c,Math.min(1.4,heat(c))]));
+  const P=(u,v,r)=>{const q=R*(1+.46*r*Math.cos(v)),x=q*Math.cos(u+sp),y=q*Math.sin(u+sp),z=R*.46*r*Math.sin(v);const Y=y*ct-z*st,Z=y*st+z*ct,f=900/(900-Z);return[W/2+x*f,H/2+Y*f+2,Z/R]};
+  const B={},D=[];
+  for(const s of strands){const h=ht[s.c];let a=null;for(let i=0;i<=M;i++){const v=i/M*TAU,r=s.r*(1+(.03+.1*h)*Math.sin(v*3+s.j+t*(1+3*h))),p=P(s.u+Math.sin(v+s.j)*.07+v*.02,v+t*.12,r);
+    if(a){const k=s.c+(p[2]<-.35?0:p[2]<.25?1:2);(B[k]??=new Path2D).moveTo(a[0],a[1]);B[k].lineTo(p[0],p[1])}a=p;if(i%12===5&&p[2]>-.2)D.push([p,s.c])}}
+  for(const k in B){const c=k.slice(0,-1),l=+k.slice(-1);cx.strokeStyle=HEX[c];cx.globalAlpha=Math.min(1,[.26,.42,.62][l]+ht[c]*.3);cx.lineWidth=.7+ht[c]*.3;cx.stroke(B[k])}
+  cx.globalAlpha=.75;cx.fillStyle='#dfe9ff';for(const[p]of D)cx.fillRect(p[0]-.7,p[1]-.7,1.4,1.4);
+  sparks=sparks.filter(s=>ts-s.t0<2600);
+  for(const s of sparks){const g=(ts-s.t0)/2600,i=COINS.indexOf(s.c),u=(i+.2+s.a*.6)/COINS.length*TAU+OFF,e=P(u,0,1),A=u+sp,x0=W/2+Math.cos(A)*W*.75,y0=H/2+Math.sin(A)*H*.75,mx=(x0+e[0])/2+60*(s.a-.5),my=(y0+e[1])/2-50;
+    const f=Math.min(1,g*2.6);cx.strokeStyle=cx.fillStyle=s.push>0?'#2fe39a':s.push<0?'#ff4d6a':'#93a1b8';cx.globalAlpha=1-g;cx.lineWidth=2;cx.beginPath();let x,y;for(let j=0;j<=20;j++){const q=j/20*f;x=(1-q)**2*x0+2*q*(1-q)*mx+q*q*e[0];y=(1-q)**2*y0+2*q*(1-q)*my+q*q*e[1];j?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke();cx.beginPath();cx.arc(x,y,f<1?3:3+(g-.38)*34,0,TAU);f<1?cx.fill():cx.stroke()}
+  cx.globalAlpha=1}
+requestAnimationFrame(frame);
+
+const socks={};
+function feed(name,url,sub,on,ping){feeds[name]=false;let wait=3e3;
+  const go=()=>{if(document.hidden){socks[name]=null;return}
+    let w,iv;try{w=new WebSocket(url)}catch{return}socks[name]=w;
+    w.onopen=()=>{feeds[name]=true;wait=3e3;if(sub)w.send(JSON.stringify(sub()));if(ping)iv=setInterval(()=>w.readyState===1&&w.send(ping),15e3)};
+    w.onmessage=e=>{if(e.data==='pong')return;try{on(JSON.parse(e.data))}catch(x){console.warn(name,x)}};
+    w.onclose=()=>{clearInterval(iv);feeds[name]=false;if(socks[name]===w){socks[name]=null;setTimeout(()=>socks[name]||go(),wait);wait=Math.min(6e4,wait*2)}}};
+  go();document.addEventListener('visibilitychange',()=>{if(document.hidden)socks[name]?.close();else if(!socks[name])go()});
+}
+feed('OKX','wss://ws.okx.com:8443/ws/v5/public',()=>({op:'subscribe',args:[{channel:'liquidation-orders',instType:'SWAP'},...COINS.map(c=>({channel:'books5',instId:c+'-USDT'}))]}),d=>{
+  for(const r of d.data||[]){const id=r.instId||d.arg.instId||'',c=id.split('-')[0],s=S[c];if(!s)continue;
+    if(d.arg.channel==='books5'){s.bid=+r.bids[0]?.[0]||s.bid;s.px=(s.bid+(+r.asks[0]?.[0]||s.bid))/2;const q=a=>a.reduce((x,y)=>x+ +y[1],0),b=q(r.bids),a=q(r.asks),t=now();s.book=[r.bids,r.asks];if(a+b){s.ofi+=Math.min(1,(t-s.ot)/cfg.ofi_smooth_sec)*((b-a)/(b+a)-s.ofi);s.ot=t}}
+    else if(id.endsWith('-USDT-SWAP'))for(const x of r.details){const k=id+x.ts+x.bkPx+x.sz+x.side;if(!seen.has(k)){seen.add(k);liq('OKX',c,x.side==='buy'?1:-1,+x.bkPx)}}}
+},'ping');
+feed('Bybit','wss://stream.bybit.com/v5/public/linear',()=>({op:'subscribe',args:COINS.map(c=>`allLiquidation.${c}USDT`)}),d=>{if(d.topic)d.data.forEach(x=>liq('Bybit',x.s.replace(/USDT$/,''),x.S==='Buy'?-1:1,+x.p))},'{"op":"ping"}');
+feed('Binance','wss://fstream.binance.com/market/ws/!forceOrder@arr',null,d=>{if(d.e==='forceOrder'&&d.o.s.endsWith('USDT'))liq('Binance',d.o.s.replace(/USDT$/,''),d.o.S==='BUY'?1:-1,+d.o.p)});
+feed('Gate','wss://fx-ws.gateio.ws/v4/ws/usdt',()=>({time:Math.floor(now()),channel:'futures.public_liquidates',event:'subscribe',payload:COINS.map(c=>c+'_USDT')}),d=>{if(d.event==='update')d.result.forEach(x=>liq('Gate',x.contract.split('_')[0],0,+x.price))});
+
+async function load(){try{const g=async f=>{const r=await fetch(RAW+f,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()};
+  const [c,b]=await Promise.all([g('config.json'),g(DIR+'/state.json')]);cfg={...cfg,...c};const ny=b.updated!==bot?.updated;bot=b;ny?drawBot():age()}
+  catch(e){console.warn(e);if(!bot)$('upd').textContent='fejl, prøver igen'}}
+fetch('https://api.frankfurter.app/latest?from=USD&to=DKK').then(r=>r.json()).then(d=>{if(d.rates?.DKK>0){DKK=d.rates.DKK;dkkNote='ECB-kurs '+d.date.split('-').reverse().join('/');bot&&drawBot()}}).catch(()=>{});
+drawLog();tick();load();setInterval(tick,1e3);setInterval(()=>document.hidden||load(),6e4);
+addEventListener('resize',()=>bot&&drawBot());
+</script>
+</body>
+</html>
