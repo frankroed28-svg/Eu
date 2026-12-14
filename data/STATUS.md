@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 17:06. Kører. Startet 14/12 13:54.
+Opdateret 14/12 17:11. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$498.67** |
-| Resultat | $-1.33 |
+| **Værdi** | **$498.34** |
+| Resultat | $-1.66 |
 | Afsluttede handler | 23 (11 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $4.59 |
-| Kaskader set | 213 |
+| Kaskader set | 218 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | +0.01 % (n=117) | +0.12 % (n=117) | +0.08 % (n=103) | +0.32 % (n=86) | +0.46 % (n=77) |
-| Squeeze (køb under stigning) | +0.02 % (n=94) | -0.07 % (n=91) | -0.04 % (n=91) | -0.09 % (n=90) | -0.13 % (n=78) |
+| Dyk (køb efter fald) | +0.01 % (n=117) | +0.12 % (n=117) | +0.14 % (n=117) | +0.30 % (n=95) | +0.46 % (n=77) |
+| Squeeze (køb under stigning) | +0.02 % (n=99) | -0.06 % (n=95) | -0.04 % (n=91) | -0.09 % (n=90) | -0.13 % (n=78) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 729 |
-| Bybit | forbundet | 495 |
-| Gate | forbundet | 441 |
-| OKX | forbundet | 371 |
+| Binance | forbundet | 740 |
+| Bybit | forbundet | 504 |
+| Gate | forbundet | 443 |
+| OKX | forbundet | 380 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 47167.4 |
-| ETH | 1462.68 |
-| SOL | 57.725 |
-| XRP | 0.77415 |
-| DOGE | 0.047465 |
-| HYPE | 62.6915 |
-| BNB | 448.355 |
+| BTC | 47167.1 |
+| ETH | 1463.64 |
+| SOL | 57.645 |
+| XRP | 0.77265 |
+| DOGE | 0.047415 |
+| HYPE | 62.7195 |
+| BNB | 448.145 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 140 |
-| risikoloft nået | 47 |
+| har allerede mønten | 143 |
+| risikoloft nået | 49 |
