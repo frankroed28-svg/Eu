@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 21:19. Session slut. Startet 14/12 13:54.
+Opdateret 14/12 21:21. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$491.35** |
-| Resultat | $-8.65 |
+| **Værdi** | **$491.15** |
+| Resultat | $-8.85 |
 | Afsluttede handler | 48 (18 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $9.54 |
-| Kaskader set | 557 |
+| Signaler set | 560 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,13 +20,13 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Dyk (køb efter fald) | 30 | 14 | $-3.59 |
 | Squeeze (køb under stigning) | 18 | 4 | $-3.74 |
 
-## Prisen efter en kaskade
+## Prisen efter et signal
 
-Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En handel koster ca. 0,2 % i gebyr frem og tilbage plus spread.
+Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En handel koster ca. 0,2 % i gebyr frem og tilbage plus spread.
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=394) | +0.00 % (n=369) | +0.02 % (n=355) | +0.11 % (n=351) | +0.04 % (n=351) |
+| Dyk (køb efter fald) | -0.01 % (n=394) | +0.00 % (n=375) | +0.02 % (n=355) | +0.11 % (n=351) | +0.04 % (n=351) |
 | Squeeze (køb under stigning) | +0.01 % (n=162) | -0.06 % (n=161) | -0.08 % (n=161) | -0.21 % (n=159) | -0.25 % (n=150) |
 
 ## Seneste handler
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1704 |
+| Binance | forbundet | 1708 |
 | Bybit | forbundet | 1123 |
-| Gate | forbundet | 1037 |
+| Gate | forbundet | 1041 |
 | OKX | forbundet | 1187 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | ingen pris |
-| ETH | ingen pris |
-| SOL | ingen pris |
-| XRP | ingen pris |
-| DOGE | ingen pris |
-| HYPE | ingen pris |
-| BNB | ingen pris |
+| BTC | 46560.8 |
+| ETH | 1437.05 |
+| SOL | 56.625 |
+| XRP | 0.76365 |
+| DOGE | 0.046695 |
+| HYPE | 62.0195 |
+| BNB | 441.885 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 358 |
-| risikoloft nået | 148 |
+| har allerede mønten | 360 |
+| risikoloft nået | 149 |
