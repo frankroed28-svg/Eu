@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 15:41. Kører. Startet 14/12 13:54.
+Opdateret 14/12 15:46. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$499.81** |
-| Resultat | $-0.19 |
+| **Værdi** | **$499.42** |
+| Resultat | $-0.58 |
 | Afsluttede handler | 8 (4 med gevinst) |
-| Åbne handler | 2 |
+| Åbne handler | 3 |
 | Betalt i gebyr | ca. $1.60 |
-| Kaskader set | 106 |
+| Kaskader set | 113 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | +0.01 % (n=54) | +0.05 % (n=53) | +0.14 % (n=33) | +0.32 % (n=28) | +0.43 % (n=18) |
-| Squeeze (køb under stigning) | -0.05 % (n=50) | -0.04 % (n=48) | -0.01 % (n=39) | -0.07 % (n=35) | +0.07 % (n=21) |
+| Dyk (køb efter fald) | +0.01 % (n=61) | +0.04 % (n=55) | +0.10 % (n=43) | +0.33 % (n=29) | +0.43 % (n=18) |
+| Squeeze (køb under stigning) | -0.05 % (n=51) | -0.05 % (n=50) | -0.05 % (n=44) | -0.06 % (n=36) | +0.05 % (n=22) |
 
 ## Seneste handler
 
@@ -46,26 +46,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 279 |
-| Bybit | forbundet | 145 |
-| Gate | forbundet | 185 |
-| OKX | forbundet | 130 |
+| Binance | forbundet | 306 |
+| Bybit | forbundet | 162 |
+| Gate | forbundet | 207 |
+| OKX | forbundet | 138 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46841.1 |
-| ETH | 1457.12 |
-| SOL | 57.495 |
-| XRP | 0.77455 |
-| DOGE | 0.047525 |
-| HYPE | 62.5835 |
-| BNB | 447.045 |
+| BTC | 46760.4 |
+| ETH | 1455.49 |
+| SOL | 57.415 |
+| XRP | 0.77425 |
+| DOGE | 0.047485 |
+| HYPE | 62.5665 |
+| BNB | 446.675 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 81 |
+| har allerede mønten | 87 |
 | risikoloft nået | 15 |
