@@ -1,6 +1,6 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 14/12 20:08. Kører. Startet 14/12 18:31.
+Opdateret 14/12 20:13. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
@@ -25,7 +25,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Trend (køb ved ny top) | +0.00 % (n=1) | -0.13 % (n=1) | +0.02 % (n=1) | – | – |
+| Trend (køb ved ny top) | +0.00 % (n=1) | -0.13 % (n=1) | +0.02 % (n=1) | -0.17 % (n=1) | – |
 
 ## Datakilder
 
@@ -40,10 +40,10 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46708.2 |
-| ETH | 1445.99 |
-| SOL | 57.015 |
-| XRP | 0.76815 |
+| BTC | 46674.8 |
+| ETH | 1445.84 |
+| SOL | 57.005 |
+| XRP | 0.76845 |
 | DOGE | 0.047025 |
-| HYPE | 61.8625 |
-| BNB | 443.98 |
+| HYPE | 61.983 |
+| BNB | 443.775 |
