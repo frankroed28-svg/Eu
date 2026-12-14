@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 14/12 21:07. Kører. Startet 14/12 13:54.
+Opdateret 14/12 21:13. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$492.67** |
-| Resultat | $-7.33 |
+| **Værdi** | **$491.90** |
+| Resultat | $-8.10 |
 | Afsluttede handler | 48 (18 med gevinst) |
-| Åbne handler | 0 |
+| Åbne handler | 3 |
 | Betalt i gebyr | ca. $9.54 |
-| Kaskader set | 516 |
+| Kaskader set | 527 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=354) | +0.01 % (n=354) | +0.02 % (n=352) | +0.11 % (n=351) | +0.04 % (n=351) |
-| Squeeze (køb under stigning) | +0.01 % (n=161) | -0.06 % (n=161) | -0.07 % (n=159) | -0.21 % (n=153) | -0.25 % (n=150) |
+| Dyk (køb efter fald) | -0.01 % (n=361) | +0.01 % (n=354) | +0.02 % (n=354) | +0.11 % (n=351) | +0.04 % (n=351) |
+| Squeeze (køb under stigning) | +0.01 % (n=161) | -0.06 % (n=161) | -0.07 % (n=159) | -0.21 % (n=156) | -0.25 % (n=150) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hver kaskade, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1597 |
-| Bybit | forbundet | 1049 |
-| Gate | forbundet | 998 |
-| OKX | forbundet | 1140 |
+| Binance | forbundet | 1624 |
+| Bybit | forbundet | 1064 |
+| Gate | forbundet | 1012 |
+| OKX | forbundet | 1143 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46705.1 |
-| ETH | 1444.59 |
-| SOL | 57.055 |
-| XRP | 0.76695 |
-| DOGE | 0.046935 |
-| HYPE | 62.3545 |
-| BNB | 443.49 |
+| BTC | 46631.8 |
+| ETH | 1442.22 |
+| SOL | 56.905 |
+| XRP | 0.76555 |
+| DOGE | 0.046815 |
+| HYPE | 62.1135 |
+| BNB | 442.705 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 337 |
+| har allerede mønten | 345 |
 | risikoloft nået | 131 |
