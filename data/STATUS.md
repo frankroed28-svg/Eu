@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 17:34. Kører. Startet 14/12 13:54.
+Opdateret 15/12 17:39. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$453.57** |
-| Resultat | $-46.43 |
+| **Værdi** | **$453.37** |
+| Resultat | $-46.63 |
 | Afsluttede handler | 191 (63 med gevinst) |
 | Åbne handler | 4 |
 | Betalt i gebyr | ca. $36.07 |
-| Signaler set | 1938 |
+| Signaler set | 1943 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1375) | -0.02 % (n=1354) | -0.05 % (n=1357) | -0.10 % (n=1356) | -0.15 % (n=1347) |
-| Squeeze (køb under stigning) | +0.00 % (n=558) | -0.05 % (n=558) | -0.03 % (n=540) | -0.06 % (n=537) | -0.05 % (n=520) |
+| Dyk (køb efter fald) | -0.02 % (n=1378) | -0.02 % (n=1364) | -0.05 % (n=1357) | -0.10 % (n=1356) | -0.15 % (n=1347) |
+| Squeeze (køb under stigning) | +0.00 % (n=560) | -0.05 % (n=560) | -0.05 % (n=558) | -0.06 % (n=537) | -0.05 % (n=522) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7062 |
-| Bybit | forbundet | 8858 |
-| Gate | forbundet | 8704 |
-| OKX | forbundet | 5379 |
+| Binance | forbundet | 7072 |
+| Bybit | forbundet | 8864 |
+| Gate | forbundet | 8710 |
+| OKX | forbundet | 5389 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44895.9 |
-| ETH | 1384.05 |
-| SOL | 55.295 |
-| XRP | 0.74235 |
+| BTC | 44895.6 |
+| ETH | 1382.12 |
+| SOL | 55.235 |
+| XRP | 0.74305 |
 | DOGE | 0.044495 |
-| HYPE | 61.4235 |
-| BNB | 431.095 |
+| HYPE | 61.3835 |
+| BNB | 431.08 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1197 |
+| har allerede mønten | 1202 |
 | risikoloft nået | 546 |
