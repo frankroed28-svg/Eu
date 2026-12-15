@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 19:30. Kører. Startet 14/12 13:54.
+Opdateret 15/12 19:35. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$452.74** |
-| Resultat | $-47.26 |
+| **Værdi** | **$452.31** |
+| Resultat | $-47.69 |
 | Afsluttede handler | 214 (75 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $39.70 |
-| Signaler set | 2111 |
+| Signaler set | 2116 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1426) | -0.02 % (n=1413) | -0.04 % (n=1426) | -0.08 % (n=1425) | -0.12 % (n=1414) |
-| Squeeze (køb under stigning) | +0.01 % (n=677) | -0.00 % (n=679) | +0.01 % (n=670) | +0.01 % (n=615) | -0.05 % (n=581) |
+| Dyk (køb efter fald) | -0.02 % (n=1433) | -0.02 % (n=1418) | -0.04 % (n=1426) | -0.08 % (n=1425) | -0.12 % (n=1415) |
+| Squeeze (køb under stigning) | +0.01 % (n=677) | -0.00 % (n=679) | +0.01 % (n=672) | +0.04 % (n=636) | -0.04 % (n=584) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7541 |
-| Bybit | forbundet | 9350 |
-| Gate | forbundet | 9140 |
-| OKX | forbundet | 5829 |
+| Binance | forbundet | 7557 |
+| Bybit | forbundet | 9359 |
+| Gate | forbundet | 9143 |
+| OKX | forbundet | 5846 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45459.4 |
-| ETH | 1405.84 |
-| SOL | 55.965 |
-| XRP | 0.75305 |
-| DOGE | 0.045075 |
-| HYPE | 63.9195 |
-| BNB | 436.43 |
+| BTC | 45372.8 |
+| ETH | 1404.01 |
+| SOL | 55.875 |
+| XRP | 0.75165 |
+| DOGE | 0.045035 |
+| HYPE | 64.01 |
+| BNB | 435.945 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1314 |
+| har allerede mønten | 1319 |
 | risikoloft nået | 580 |
