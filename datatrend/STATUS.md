@@ -1,11 +1,11 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 15/12 11:40. Kører. Startet 14/12 18:31.
+Opdateret 15/12 11:45. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$494.36** |
-| Resultat | $-5.64 |
+| **Værdi** | **$494.43** |
+| Resultat | $-5.57 |
 | Afsluttede handler | 10 (2 med gevinst) |
 | Åbne handler | 4 |
 | Betalt i gebyr | ca. $1.82 |
@@ -46,22 +46,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 4097 |
-| Bybit | forbundet | 6501 |
-| Gate | forbundet | 6366 |
-| OKX | forbundet | 3208 |
+| Binance | forbundet | 4103 |
+| Bybit | forbundet | 6504 |
+| Gate | forbundet | 6383 |
+| OKX | forbundet | 3212 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45340.2 |
-| ETH | 1387.39 |
-| SOL | 55.645 |
-| XRP | 0.74535 |
-| DOGE | 0.044885 |
-| HYPE | 60.2095 |
-| BNB | 428.265 |
+| BTC | 45349.4 |
+| ETH | 1387.05 |
+| SOL | 55.685 |
+| XRP | 0.74555 |
+| DOGE | 0.044925 |
+| HYPE | 60.301 |
+| BNB | 428.545 |
 
 ## Hvorfor den lod være
 
