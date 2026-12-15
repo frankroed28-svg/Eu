@@ -1,14 +1,14 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 15/12 17:30. Kører. Startet 14/12 18:31.
+Opdateret 15/12 17:32. Session slut. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$495.74** |
-| Resultat | $-4.26 |
-| Afsluttede handler | 15 (6 med gevinst) |
-| Åbne handler | 2 |
-| Betalt i gebyr | ca. $2.61 |
+| **Værdi** | **$495.53** |
+| Resultat | $-4.47 |
+| Afsluttede handler | 16 (6 med gevinst) |
+| Åbne handler | 1 |
+| Betalt i gebyr | ca. $2.81 |
 | Signaler set | 33 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Trend (køb ved ny top) | 15 | 6 | $-2.74 |
+| Trend (køb ved ny top) | 16 | 6 | $-3.59 |
 
 ## Prisen efter et signal
 
@@ -31,6 +31,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 15/12 17:22 | ETH | trend | stop | $-0.85 |
 | 15/12 14:35 | BNB | trend | stop | $-0.96 |
 | 15/12 09:49 | XRP | trend | tid | $+1.93 |
 | 15/12 09:49 | SOL | trend | tid | $+1.40 |
@@ -45,28 +46,27 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 15/12 01:31 | ETH | trend | stop | $-0.74 |
 | 15/12 02:31 | HYPE | trend | gevinst | $+0.28 |
 | 14/12 22:30 | HYPE | trend | stop | $-0.91 |
-| 14/12 19:41 | DOGE | trend | stop | $-0.92 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5708 |
-| Bybit | forbundet | 7927 |
-| Gate | forbundet | 7851 |
-| OKX | forbundet | 4532 |
+| Binance | forbundet | 5716 |
+| Bybit | forbundet | 7931 |
+| Gate | forbundet | 7853 |
+| OKX | forbundet | 4544 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44886.2 |
-| ETH | 1384.8 |
-| SOL | 55.355 |
-| XRP | 0.74325 |
-| DOGE | 0.044585 |
-| HYPE | 61.542 |
-| BNB | 431.305 |
+| BTC | ingen pris |
+| ETH | ingen pris |
+| SOL | ingen pris |
+| XRP | ingen pris |
+| DOGE | ingen pris |
+| HYPE | ingen pris |
+| BNB | ingen pris |
 
 ## Hvorfor den lod være
 
