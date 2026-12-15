@@ -384,10 +384,10 @@
  ],
  "since": 1797269465.2414033,
  "liqs": {
-  "Gate": 7852,
-  "Binance": 5719,
-  "Bybit": 7932,
-  "OKX": 4542
+  "Gate": 7858,
+  "Binance": 5729,
+  "Bybit": 7938,
+  "OKX": 4552
  },
  "skips": {
   "har allerede m\u00f8nten": 2,
@@ -398,24 +398,24 @@
   "fald": "Fald (k\u00f8b efter kraftigt fald)"
  },
  "prices": {
-  "BTC": "44915.4",
-  "ETH": "1384.76",
-  "SOL": "55.315",
-  "XRP": "0.74265",
-  "DOGE": "0.044515",
-  "HYPE": "61.407",
-  "BNB": "431.28"
+  "BTC": "44891.1",
+  "ETH": "1381.7",
+  "SOL": "55.235",
+  "XRP": "0.74285",
+  "DOGE": "0.044485",
+  "HYPE": "61.3735",
+  "BNB": "430.98"
  },
  "mu": {
-  "BTC": 0.002,
-  "ETH": 0.002,
+  "BTC": 0.012666666666666668,
+  "ETH": 0.007333333333333334,
   "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
  },
- "updated": 1797352450.9486644,
+ "updated": 1797352753.5185795,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
@@ -423,5 +423,5 @@
   "OKX": "forbundet",
   "Gate": "forbundet"
  },
- "value": 494.79050864853554
+ "value": 494.58169294262535
 }
