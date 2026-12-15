@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 13:04. Kører. Startet 14/12 13:54.
+Opdateret 15/12 13:09. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$464.70** |
-| Resultat | $-35.30 |
+| **Værdi** | **$464.88** |
+| Resultat | $-35.12 |
 | Afsluttede handler | 152 (49 med gevinst) |
 | Åbne handler | 2 |
 | Betalt i gebyr | ca. $28.94 |
-| Signaler set | 1570 |
+| Signaler set | 1572 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.03 % (n=1147) | -0.03 % (n=1130) | -0.05 % (n=1139) | -0.10 % (n=1137) | -0.12 % (n=1126) |
-| Squeeze (køb under stigning) | +0.00 % (n=420) | -0.05 % (n=412) | -0.04 % (n=407) | -0.07 % (n=388) | -0.11 % (n=376) |
+| Dyk (køb efter fald) | -0.03 % (n=1148) | -0.03 % (n=1137) | -0.05 % (n=1143) | -0.10 % (n=1137) | -0.12 % (n=1126) |
+| Squeeze (køb under stigning) | +0.00 % (n=420) | -0.05 % (n=419) | -0.04 % (n=407) | -0.07 % (n=395) | -0.11 % (n=376) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5624 |
-| Bybit | forbundet | 7564 |
-| Gate | forbundet | 7348 |
-| OKX | forbundet | 4199 |
+| Binance | forbundet | 5629 |
+| Bybit | forbundet | 7565 |
+| Gate | forbundet | 7350 |
+| OKX | forbundet | 4200 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45460.6 |
-| ETH | 1389.53 |
-| SOL | 55.795 |
-| XRP | 0.75105 |
+| BTC | 45495.4 |
+| ETH | 1391.18 |
+| SOL | 55.905 |
+| XRP | 0.75175 |
 | DOGE | 0.045115 |
-| HYPE | 61.0285 |
-| BNB | 430.48 |
+| HYPE | 61.258 |
+| BNB | 431.115 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 983 |
+| har allerede mønten | 985 |
 | risikoloft nået | 433 |
