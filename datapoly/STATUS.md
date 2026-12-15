@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 15/12 21:59. Kører. Startet 15/12 18:01.
+Opdateret 15/12 22:04. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$491.97** |
-| Resultat | $-8.03 |
+| **Værdi** | **$491.35** |
+| Resultat | $-8.65 |
 | Afsluttede handler | 49 (18 med gevinst) |
-| Åbne handler | 0 |
+| Åbne handler | 3 |
 | Betalt i gebyr | ca. $9.33 |
-| Signaler set | 335 |
+| Signaler set | 341 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | -0.00 % (n=167) | +0.06 % (n=167) | +0.15 % (n=161) | +0.28 % (n=141) | +0.56 % (n=116) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=168) | +0.01 % (n=161) | +0.04 % (n=153) | +0.20 % (n=152) | +0.54 % (n=136) |
+| Op (Polymarket tror på stigning) | -0.01 % (n=173) | +0.06 % (n=167) | +0.13 % (n=167) | +0.27 % (n=147) | +0.51 % (n=123) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=168) | +0.01 % (n=168) | +0.04 % (n=154) | +0.20 % (n=153) | +0.54 % (n=136) |
 
 ## Seneste handler
 
@@ -54,27 +54,27 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | Kilde | Status | Likvidationer |
 |---|---|---|
 | Binance | forbundet | 710 |
-| Bybit | forbundet | 592 |
+| Bybit | forbundet | 594 |
 | Gate | forbundet | 533 |
 | OKX | forbundet | 741 |
-| Polymarket | ingen pris | 0 |
+| Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45417.1 |
-| ETH | 1403.99 |
-| SOL | 55.835 |
-| XRP | 0.75565 |
-| DOGE | 0.045015 |
-| HYPE | 63.6005 |
-| BNB | 437.88 |
+| BTC | 45432.8 |
+| ETH | 1405.55 |
+| SOL | 55.905 |
+| XRP | 0.75705 |
+| DOGE | 0.045045 |
+| HYPE | 63.6315 |
+| BNB | 438.2 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
 | kun logget | 168 |
-| risikoloft nået | 74 |
+| risikoloft nået | 77 |
 | har allerede mønten | 44 |
