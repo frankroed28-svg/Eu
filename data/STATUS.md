@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 01:13. Kører. Startet 14/12 13:54.
+Opdateret 15/12 01:18. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$480.07** |
-| Resultat | $-19.93 |
+| **Værdi** | **$479.39** |
+| Resultat | $-20.61 |
 | Afsluttede handler | 74 (24 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $14.59 |
-| Signaler set | 777 |
+| Signaler set | 785 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.05 % (n=595) | -0.05 % (n=585) | -0.13 % (n=593) | -0.15 % (n=587) | -0.16 % (n=587) |
-| Squeeze (køb under stigning) | +0.01 % (n=181) | -0.06 % (n=179) | -0.08 % (n=174) | -0.23 % (n=170) | -0.29 % (n=166) |
+| Dyk (køb efter fald) | -0.05 % (n=603) | -0.05 % (n=585) | -0.13 % (n=596) | -0.15 % (n=587) | -0.16 % (n=587) |
+| Squeeze (køb under stigning) | +0.01 % (n=181) | -0.06 % (n=180) | -0.08 % (n=175) | -0.23 % (n=170) | -0.29 % (n=166) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3062 |
-| Bybit | forbundet | 4743 |
-| Gate | forbundet | 4284 |
-| OKX | forbundet | 2105 |
+| Binance | forbundet | 3083 |
+| Bybit | forbundet | 4753 |
+| Gate | forbundet | 4293 |
+| OKX | forbundet | 2106 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45789.1 |
-| ETH | 1387.76 |
-| SOL | 55.885 |
-| XRP | 0.74595 |
-| DOGE | 0.045815 |
-| HYPE | 60.7305 |
-| BNB | 435.88 |
+| BTC | 45622.6 |
+| ETH | 1382.64 |
+| SOL | 55.735 |
+| XRP | 0.74455 |
+| DOGE | 0.045715 |
+| HYPE | 60.334 |
+| BNB | 434.72 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 465 |
+| har allerede mønten | 473 |
 | risikoloft nået | 235 |
