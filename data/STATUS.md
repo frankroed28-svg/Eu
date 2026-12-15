@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 06:38. Kører. Startet 14/12 13:54.
+Opdateret 15/12 06:43. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$471.80** |
-| Resultat | $-28.20 |
+| **Værdi** | **$471.74** |
+| Resultat | $-28.26 |
 | Afsluttede handler | 107 (31 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $20.55 |
-| Signaler set | 1101 |
+| Signaler set | 1124 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.03 % (n=856) | -0.04 % (n=835) | -0.07 % (n=833) | -0.11 % (n=822) | -0.16 % (n=801) |
-| Squeeze (køb under stigning) | +0.00 % (n=244) | -0.08 % (n=243) | -0.11 % (n=243) | -0.23 % (n=242) | -0.31 % (n=235) |
+| Dyk (køb efter fald) | -0.03 % (n=879) | -0.04 % (n=844) | -0.08 % (n=844) | -0.11 % (n=825) | -0.16 % (n=801) |
+| Squeeze (køb under stigning) | +0.00 % (n=244) | -0.08 % (n=243) | -0.11 % (n=243) | -0.23 % (n=242) | -0.32 % (n=236) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3994 |
-| Bybit | forbundet | 5804 |
-| Gate | forbundet | 5323 |
-| OKX | forbundet | 2883 |
+| Binance | forbundet | 4007 |
+| Bybit | forbundet | 5805 |
+| Gate | forbundet | 5331 |
+| OKX | forbundet | 2959 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44425.9 |
-| ETH | 1374.51 |
-| SOL | 55.115 |
+| BTC | 44424.8 |
+| ETH | 1373.8 |
+| SOL | 55.105 |
 | XRP | 0.73975 |
 | DOGE | 0.044845 |
-| HYPE | 60.197 |
-| BNB | 427.09 |
+| HYPE | 60.272 |
+| BNB | 427.115 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 695 |
-| risikoloft nået | 296 |
+| har allerede mønten | 715 |
+| risikoloft nået | 299 |
