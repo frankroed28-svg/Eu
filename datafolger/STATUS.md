@@ -1,6 +1,6 @@
 # eu: altcoins, der halter efter BTC (papirpenge)
 
-Opdateret 15/12 18:49. Kører. Startet 14/12 18:31.
+Opdateret 15/12 18:54. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
@@ -51,22 +51,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5903 |
-| Bybit | forbundet | 8020 |
-| Gate | forbundet | 7916 |
-| OKX | forbundet | 4769 |
+| Binance | forbundet | 5916 |
+| Bybit | forbundet | 8026 |
+| Gate | forbundet | 7918 |
+| OKX | forbundet | 4777 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45168.2 |
-| ETH | 1395.14 |
-| SOL | 55.645 |
-| XRP | 0.74885 |
-| DOGE | 0.044765 |
-| HYPE | 62.257 |
-| BNB | 434.18 |
+| BTC | 45039.6 |
+| ETH | 1391.59 |
+| SOL | 55.295 |
+| XRP | 0.74735 |
+| DOGE | 0.044615 |
+| HYPE | 62.1235 |
+| BNB | 432.915 |
 
 ## Hvorfor den lod være
 
