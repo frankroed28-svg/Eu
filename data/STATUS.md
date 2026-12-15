@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 11:33. Kører. Startet 14/12 13:54.
+Opdateret 15/12 11:38. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$466.11** |
-| Resultat | $-33.89 |
+| **Værdi** | **$466.14** |
+| Resultat | $-33.86 |
 | Afsluttede handler | 144 (46 med gevinst) |
 | Åbne handler | 2 |
 | Betalt i gebyr | ca. $27.45 |
-| Signaler set | 1481 |
+| Signaler set | 1484 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.03 % (n=1124) | -0.03 % (n=1106) | -0.06 % (n=1113) | -0.10 % (n=1113) | -0.12 % (n=1109) |
-| Squeeze (køb under stigning) | +0.00 % (n=354) | -0.06 % (n=353) | -0.05 % (n=338) | -0.11 % (n=330) | -0.19 % (n=320) |
+| Dyk (køb efter fald) | -0.03 % (n=1124) | -0.03 % (n=1113) | -0.06 % (n=1113) | -0.10 % (n=1113) | -0.12 % (n=1109) |
+| Squeeze (køb under stigning) | +0.00 % (n=356) | -0.06 % (n=354) | -0.04 % (n=343) | -0.10 % (n=337) | -0.18 % (n=321) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5427 |
+| Binance | forbundet | 5435 |
 | Bybit | forbundet | 7430 |
-| Gate | forbundet | 7210 |
-| OKX | forbundet | 4010 |
+| Gate | forbundet | 7216 |
+| OKX | forbundet | 4032 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45340.2 |
-| ETH | 1387.09 |
-| SOL | 55.655 |
-| XRP | 0.74585 |
-| DOGE | 0.044825 |
-| HYPE | 60.315 |
-| BNB | 428.18 |
+| BTC | 45340.8 |
+| ETH | 1387.64 |
+| SOL | 55.645 |
+| XRP | 0.74565 |
+| DOGE | 0.044915 |
+| HYPE | 60.232 |
+| BNB | 428.375 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 924 |
+| har allerede mønten | 927 |
 | risikoloft nået | 411 |
