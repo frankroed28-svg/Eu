@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 03:22. Kører. Startet 14/12 13:54.
+Opdateret 15/12 03:27. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$479.01** |
-| Resultat | $-20.99 |
+| **Værdi** | **$479.64** |
+| Resultat | $-20.36 |
 | Afsluttede handler | 86 (27 med gevinst) |
-| Åbne handler | 2 |
+| Åbne handler | 3 |
 | Betalt i gebyr | ca. $16.55 |
-| Signaler set | 892 |
+| Signaler set | 898 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=680) | -0.04 % (n=665) | -0.10 % (n=674) | -0.11 % (n=671) | -0.14 % (n=663) |
-| Squeeze (køb under stigning) | +0.00 % (n=211) | -0.07 % (n=210) | -0.10 % (n=211) | -0.20 % (n=208) | -0.28 % (n=204) |
+| Dyk (køb efter fald) | -0.04 % (n=683) | -0.04 % (n=668) | -0.10 % (n=676) | -0.11 % (n=672) | -0.14 % (n=663) |
+| Squeeze (køb under stigning) | +0.00 % (n=213) | -0.07 % (n=210) | -0.10 % (n=211) | -0.20 % (n=208) | -0.28 % (n=206) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3241 |
-| Bybit | forbundet | 4833 |
-| Gate | forbundet | 4388 |
+| Binance | forbundet | 3259 |
+| Bybit | forbundet | 4835 |
+| Gate | forbundet | 4393 |
 | OKX | forbundet | 2356 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45509.2 |
-| ETH | 1390.01 |
-| SOL | 55.545 |
-| XRP | 0.74865 |
-| DOGE | 0.045635 |
-| HYPE | 60.7715 |
-| BNB | 433.07 |
+| BTC | 45653.6 |
+| ETH | 1393.22 |
+| SOL | 55.625 |
+| XRP | 0.74805 |
+| DOGE | 0.045735 |
+| HYPE | 61.1525 |
+| BNB | 435.61 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 555 |
+| har allerede mønten | 560 |
 | risikoloft nået | 249 |
