@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 15/12 18:43. Kører. Startet 15/12 18:01.
+Opdateret 15/12 18:48. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$497.44** |
-| Resultat | $-2.56 |
-| Afsluttede handler | 8 (1 med gevinst) |
-| Åbne handler | 2 |
-| Betalt i gebyr | ca. $1.60 |
-| Signaler set | 62 |
+| **Værdi** | **$497.68** |
+| Resultat | $-2.32 |
+| Afsluttede handler | 9 (2 med gevinst) |
+| Åbne handler | 4 |
+| Betalt i gebyr | ca. $1.79 |
+| Signaler set | 70 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Op (Polymarket tror på stigning) | 8 | 1 | $-2.48 |
+| Op (Polymarket tror på stigning) | 9 | 2 | $-2.27 |
 | Ned (kun logget, kan ikke handles) | 0 | 0 | $+0.00 |
 
 ## Prisen efter et signal
@@ -26,13 +26,14 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=29) | -0.11 % (n=26) | -0.08 % (n=18) | -0.05 % (n=14) | – |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=33) | +0.07 % (n=30) | -0.02 % (n=24) | -0.02 % (n=7) | – |
+| Op (Polymarket tror på stigning) | +0.00 % (n=36) | -0.04 % (n=30) | +0.02 % (n=25) | -0.05 % (n=14) | – |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=34) | +0.10 % (n=33) | -0.02 % (n=24) | +0.16 % (n=14) | – |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 15/12 18:43 | HYPE | op | gevinst | $+0.21 |
 | 15/12 18:37 | BTC | op | gevinst | $+0.20 |
 | 15/12 18:25 | SOL | op | tid | $-0.22 |
 | 15/12 18:25 | HYPE | op | stop | $-0.61 |
@@ -46,28 +47,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 79 |
-| Bybit | forbundet | 28 |
-| Gate | forbundet | 21 |
-| OKX | forbundet | 84 |
+| Binance | forbundet | 106 |
+| Bybit | forbundet | 46 |
+| Gate | forbundet | 35 |
+| OKX | forbundet | 100 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45072.6 |
-| ETH | 1392.22 |
-| SOL | 55.555 |
-| XRP | 0.74605 |
-| DOGE | 0.044705 |
-| HYPE | 61.746 |
-| BNB | 433.325 |
+| BTC | 45165.6 |
+| ETH | 1395.18 |
+| SOL | 55.625 |
+| XRP | 0.74875 |
+| DOGE | 0.044825 |
+| HYPE | 62.26 |
+| BNB | 434.335 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 33 |
-| risikoloft nået | 13 |
-| har allerede mønten | 6 |
+| kun logget | 34 |
+| risikoloft nået | 15 |
+| har allerede mønten | 8 |
