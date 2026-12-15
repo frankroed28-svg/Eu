@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 03:17. Kører. Startet 14/12 13:54.
+Opdateret 15/12 03:22. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$479.16** |
-| Resultat | $-20.84 |
+| **Værdi** | **$479.01** |
+| Resultat | $-20.99 |
 | Afsluttede handler | 86 (27 med gevinst) |
-| Åbne handler | 1 |
+| Åbne handler | 2 |
 | Betalt i gebyr | ca. $16.55 |
-| Signaler set | 889 |
+| Signaler set | 892 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=677) | -0.04 % (n=663) | -0.10 % (n=674) | -0.11 % (n=671) | -0.14 % (n=662) |
-| Squeeze (køb under stigning) | +0.00 % (n=211) | -0.07 % (n=210) | -0.09 % (n=208) | -0.20 % (n=208) | -0.28 % (n=200) |
+| Dyk (køb efter fald) | -0.04 % (n=680) | -0.04 % (n=665) | -0.10 % (n=674) | -0.11 % (n=671) | -0.14 % (n=663) |
+| Squeeze (køb under stigning) | +0.00 % (n=211) | -0.07 % (n=210) | -0.10 % (n=211) | -0.20 % (n=208) | -0.28 % (n=204) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3230 |
-| Bybit | forbundet | 4827 |
-| Gate | forbundet | 4382 |
-| OKX | forbundet | 2348 |
+| Binance | forbundet | 3241 |
+| Bybit | forbundet | 4833 |
+| Gate | forbundet | 4388 |
+| OKX | forbundet | 2356 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45536.1 |
-| ETH | 1389.97 |
-| SOL | 55.495 |
-| XRP | 0.74875 |
+| BTC | 45509.2 |
+| ETH | 1390.01 |
+| SOL | 55.545 |
+| XRP | 0.74865 |
 | DOGE | 0.045635 |
-| HYPE | 60.7735 |
-| BNB | 433.145 |
+| HYPE | 60.7715 |
+| BNB | 433.07 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 553 |
+| har allerede mønten | 555 |
 | risikoloft nået | 249 |
