@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 15:38. Kører. Startet 14/12 13:54.
+Opdateret 15/12 15:43. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$460.97** |
-| Resultat | $-39.03 |
+| **Værdi** | **$460.93** |
+| Resultat | $-39.07 |
 | Afsluttede handler | 170 (55 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $32.29 |
-| Signaler set | 1742 |
+| Signaler set | 1743 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1248) | -0.02 % (n=1229) | -0.05 % (n=1224) | -0.10 % (n=1188) | -0.10 % (n=1165) |
-| Squeeze (køb under stigning) | +0.00 % (n=486) | -0.04 % (n=488) | +0.00 % (n=486) | -0.03 % (n=480) | -0.01 % (n=472) |
+| Dyk (køb efter fald) | -0.02 % (n=1249) | -0.01 % (n=1237) | -0.05 % (n=1227) | -0.11 % (n=1208) | -0.11 % (n=1169) |
+| Squeeze (køb under stigning) | +0.00 % (n=489) | -0.04 % (n=491) | +0.00 % (n=486) | -0.03 % (n=480) | -0.02 % (n=477) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6243 |
-| Bybit | forbundet | 8362 |
-| Gate | forbundet | 8229 |
-| OKX | forbundet | 4674 |
+| Binance | forbundet | 6256 |
+| Bybit | forbundet | 8364 |
+| Gate | forbundet | 8233 |
+| OKX | forbundet | 4677 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45055.1 |
-| ETH | 1388.07 |
-| SOL | 55.805 |
-| XRP | 0.74905 |
+| BTC | 45014.2 |
+| ETH | 1386.72 |
+| SOL | 55.775 |
+| XRP | 0.74985 |
 | DOGE | 0.045215 |
-| HYPE | 61.644 |
-| BNB | 431.525 |
+| HYPE | 61.5065 |
+| BNB | 431.58 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
 | har allerede mønten | 1083 |
-| risikoloft nået | 486 |
+| risikoloft nået | 487 |
