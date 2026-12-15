@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 23:49. Kører. Startet 14/12 13:54.
+Opdateret 15/12 23:54. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$447.19** |
-| Resultat | $-52.81 |
+| **Værdi** | **$447.10** |
+| Resultat | $-52.90 |
 | Afsluttede handler | 244 (84 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $45.11 |
-| Signaler set | 2346 |
+| Signaler set | 2349 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1554) | -0.01 % (n=1542) | -0.04 % (n=1550) | -0.07 % (n=1545) | -0.11 % (n=1520) |
-| Squeeze (køb under stigning) | +0.01 % (n=787) | +0.00 % (n=788) | -0.00 % (n=790) | -0.02 % (n=784) | -0.04 % (n=776) |
+| Dyk (køb efter fald) | -0.02 % (n=1556) | -0.01 % (n=1543) | -0.04 % (n=1554) | -0.07 % (n=1545) | -0.11 % (n=1522) |
+| Squeeze (køb under stigning) | +0.01 % (n=788) | +0.00 % (n=788) | -0.00 % (n=790) | -0.02 % (n=790) | -0.04 % (n=776) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 8058 |
-| Bybit | forbundet | 9656 |
+| Binance | forbundet | 8063 |
+| Bybit | forbundet | 9657 |
 | Gate | forbundet | 9336 |
-| OKX | forbundet | 6410 |
+| OKX | forbundet | 6417 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45022.8 |
-| ETH | 1402.55 |
-| SOL | 55.765 |
-| XRP | 0.75255 |
-| DOGE | 0.044855 |
-| HYPE | 62.5135 |
-| BNB | 436.265 |
+| BTC | 45061.4 |
+| ETH | 1402.47 |
+| SOL | 55.725 |
+| XRP | 0.75275 |
+| DOGE | 0.044865 |
+| HYPE | 62.3985 |
+| BNB | 436.535 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1474 |
+| har allerede mønten | 1477 |
 | risikoloft nået | 625 |
