@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 15/12 23:10. Kører. Startet 15/12 18:01.
+Opdateret 15/12 23:15. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$487.53** |
-| Resultat | $-12.47 |
+| **Værdi** | **$487.65** |
+| Resultat | $-12.35 |
 | Afsluttede handler | 59 (19 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $11.29 |
-| Signaler set | 433 |
+| Signaler set | 440 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | -0.01 % (n=209) | +0.03 % (n=203) | +0.08 % (n=203) | +0.11 % (n=198) | +0.25 % (n=175) |
-| Ned (kun logget, kan ikke handles) | -0.02 % (n=223) | +0.01 % (n=222) | +0.01 % (n=210) | +0.12 % (n=196) | +0.32 % (n=180) |
+| Op (Polymarket tror på stigning) | -0.01 % (n=210) | +0.03 % (n=209) | +0.08 % (n=203) | +0.11 % (n=201) | +0.24 % (n=176) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=229) | +0.01 % (n=224) | +0.00 % (n=218) | +0.11 % (n=199) | +0.32 % (n=180) |
 
 ## Seneste handler
 
@@ -53,7 +53,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 857 |
+| Binance | forbundet | 858 |
 | Bybit | forbundet | 712 |
 | Gate | forbundet | 580 |
 | OKX | forbundet | 881 |
@@ -63,18 +63,18 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45171.6 |
-| ETH | 1399.53 |
-| SOL | 55.455 |
-| XRP | 0.75235 |
-| DOGE | 0.044855 |
-| HYPE | 62.861 |
-| BNB | 435.985 |
+| BTC | 45183.4 |
+| ETH | 1401.07 |
+| SOL | 55.545 |
+| XRP | 0.75275 |
+| DOGE | 0.044875 |
+| HYPE | 62.7995 |
+| BNB | 436.505 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 224 |
+| kun logget | 230 |
 | risikoloft nået | 94 |
-| har allerede mønten | 53 |
+| har allerede mønten | 54 |
