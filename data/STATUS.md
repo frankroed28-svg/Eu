@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 07:03. Kører. Startet 14/12 13:54.
+Opdateret 15/12 07:08. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$470.01** |
-| Resultat | $-29.99 |
+| **Værdi** | **$469.79** |
+| Resultat | $-30.21 |
 | Afsluttede handler | 111 (31 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $21.30 |
-| Signaler set | 1156 |
+| Signaler set | 1187 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.03 % (n=907) | -0.04 % (n=882) | -0.07 % (n=890) | -0.12 % (n=848) | -0.16 % (n=818) |
-| Squeeze (køb under stigning) | +0.00 % (n=245) | -0.08 % (n=244) | -0.11 % (n=244) | -0.23 % (n=244) | -0.32 % (n=241) |
+| Dyk (køb efter fald) | -0.03 % (n=927) | -0.04 % (n=898) | -0.07 % (n=893) | -0.12 % (n=857) | -0.16 % (n=821) |
+| Squeeze (køb under stigning) | +0.00 % (n=245) | -0.08 % (n=244) | -0.11 % (n=245) | -0.23 % (n=244) | -0.32 % (n=241) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 4119 |
-| Bybit | forbundet | 5866 |
-| Gate | forbundet | 5397 |
-| OKX | forbundet | 3012 |
+| Binance | forbundet | 4178 |
+| Bybit | forbundet | 5907 |
+| Gate | forbundet | 5436 |
+| OKX | forbundet | 3094 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44352.8 |
-| ETH | 1371.8 |
-| SOL | 55.035 |
-| XRP | 0.73685 |
-| DOGE | 0.044765 |
-| HYPE | 60.7305 |
-| BNB | 424.09 |
+| BTC | 44308.1 |
+| ETH | 1371.18 |
+| SOL | 54.985 |
+| XRP | 0.73615 |
+| DOGE | 0.044715 |
+| HYPE | 60.814 |
+| BNB | 423.635 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 734 |
-| risikoloft nået | 308 |
+| har allerede mønten | 756 |
+| risikoloft nået | 317 |
