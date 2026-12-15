@@ -1,14 +1,14 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 15/12 03:54. Kører. Startet 14/12 18:31.
+Opdateret 15/12 03:59. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$497.05** |
-| Resultat | $-2.95 |
-| Afsluttede handler | 2 (0 med gevinst) |
-| Åbne handler | 3 |
-| Betalt i gebyr | ca. $0.40 |
+| **Værdi** | **$496.84** |
+| Resultat | $-3.16 |
+| Afsluttede handler | 4 (1 med gevinst) |
+| Åbne handler | 1 |
+| Betalt i gebyr | ca. $0.80 |
 | Signaler set | 6 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Trend (køb ved ny top) | 2 | 0 | $-1.83 |
+| Trend (køb ved ny top) | 4 | 1 | $-2.29 |
 
 ## Prisen efter et signal
 
@@ -31,6 +31,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 15/12 01:31 | ETH | trend | stop | $-0.74 |
+| 15/12 02:31 | HYPE | trend | gevinst | $+0.28 |
 | 14/12 22:30 | HYPE | trend | stop | $-0.91 |
 | 14/12 19:41 | DOGE | trend | stop | $-0.92 |
 
@@ -38,22 +40,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1984 |
-| Bybit | forbundet | 3941 |
-| Gate | forbundet | 3614 |
-| OKX | forbundet | 1574 |
+| Binance | forbundet | 2000 |
+| Bybit | forbundet | 3946 |
+| Gate | forbundet | 3638 |
+| OKX | forbundet | 1601 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45285.8 |
-| ETH | 1384.12 |
-| SOL | 55.435 |
-| XRP | 0.74925 |
-| DOGE | 0.045615 |
-| HYPE | 60.9445 |
-| BNB | 434.275 |
+| BTC | 45310.4 |
+| ETH | 1383.57 |
+| SOL | 55.395 |
+| XRP | 0.74945 |
+| DOGE | 0.045575 |
+| HYPE | 60.904 |
+| BNB | 433.985 |
 
 ## Hvorfor den lod være
 
