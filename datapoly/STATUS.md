@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 15/12 19:08. Kører. Startet 15/12 18:01.
+Opdateret 15/12 19:13. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$498.65** |
-| Resultat | $-1.35 |
+| **Værdi** | **$498.60** |
+| Resultat | $-1.40 |
 | Afsluttede handler | 20 (9 med gevinst) |
-| Åbne handler | 0 |
+| Åbne handler | 1 |
 | Betalt i gebyr | ca. $3.58 |
-| Signaler set | 98 |
+| Signaler set | 105 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.04 % (n=58) | +0.09 % (n=51) | +0.06 % (n=37) | +0.14 % (n=26) | +0.61 % (n=7) |
-| Ned (kun logget, kan ikke handles) | -0.03 % (n=40) | +0.07 % (n=40) | +0.22 % (n=40) | +0.52 % (n=30) | +1.46 % (n=7) |
+| Op (Polymarket tror på stigning) | +0.04 % (n=59) | +0.16 % (n=58) | +0.28 % (n=44) | +0.37 % (n=30) | +1.14 % (n=14) |
+| Ned (kun logget, kan ikke handles) | -0.03 % (n=46) | +0.07 % (n=40) | +0.22 % (n=40) | +0.63 % (n=33) | +1.46 % (n=7) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 334 |
-| Bybit | forbundet | 408 |
-| Gate | forbundet | 398 |
-| OKX | forbundet | 285 |
-| Polymarket | ingen pris | 0 |
+| Binance | forbundet | 348 |
+| Bybit | forbundet | 412 |
+| Gate | forbundet | 405 |
+| OKX | forbundet | 295 |
+| Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45648.4 |
-| ETH | 1417.32 |
-| SOL | 56.365 |
-| XRP | 0.75835 |
-| DOGE | 0.045375 |
-| HYPE | 63.4615 |
-| BNB | 438.17 |
+| BTC | 45585.4 |
+| ETH | 1412.97 |
+| SOL | 56.415 |
+| XRP | 0.75715 |
+| DOGE | 0.045365 |
+| HYPE | 63.817 |
+| BNB | 437.345 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 40 |
+| kun logget | 46 |
 | risikoloft nået | 25 |
 | har allerede mønten | 13 |
