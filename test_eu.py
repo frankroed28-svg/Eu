@@ -148,3 +148,27 @@ def test_trailing_stop_sells(tmp_path, monkeypatch):
     b.manage(t + 120)
     x = b.p.s["closed"][0]
     assert x["why"] == "gevinst" and x["pnl"] > 0
+
+
+def test_polymarket_helpers():
+    raw = {"outcomes": '["Up","Down"]', "clobTokenIds": '["u1","d1"]'}
+    assert eu.up_token(raw) == "u1"
+    book = {"bids": [{"price": ".70"}, {"price": ".68"}], "asks": [{"price": ".74"}]}
+    assert eu.book_mid(book, .05) == pytest.approx(.72)
+    assert eu.book_mid(book, .03) is None
+    assert eu.book_mid({"bids": [], "asks": []}, .05) is None
+
+
+def test_poly_signal():
+    out = run_mode("poly", PRELUDE + """
+t = 3000 + 100
+c = b.c['ETH']; book(c, 100.0, t)
+c.poly_up, c.poly_t, c.poly_round = .75, t - 2, 3000
+print(b.signal('ETH', c, t, False))
+c.poly_up = .25; print(b.signal('ETH', c, t, False))
+c.poly_up = .55; print(b.signal('ETH', c, t, False))
+c.poly_up, c.last_signal = .75, 3010; print(b.signal('ETH', c, t, False))
+c.last_signal, c.poly_round = 0, 2700; print(b.signal('ETH', c, t, False))
+print(eu.CFG['log_only'])
+""")
+    assert out.split("\n") == ["op", "ned", "None", "None", "None", "['ned']"]

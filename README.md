@@ -45,3 +45,7 @@ Kører ved siden af, hver med egne $500, egen mappe og egen kørsel. Samme gebyr
 | **Følger** | BTC er steget 0,25 % på et minut, og en altcoin er steget under halvt så meget | +0,5 %, −0,5 % eller efter 15 minutter | [datafolger](datafolger/STATUS.md) |
 
 Alle tal er startgæt. Hvert forsøg logger kursen efter hvert signal, så de kan justeres ud fra data. Hvert forsøg venter efter et signal (30, 30 og 10 minutter), før samme mønt kan give et nyt.
+
+## Polymarket som signal
+
+Kører ved siden af med egne $500 i `datapoly`. Botten **læser** kun Polymarkets offentlige priser og handler aldrig derinde. Når Polymarkets 5-minutters marked giver "op" mindst 70 % i den igangværende runde, køber botten selve mønten på almindelig vis og sælger ved +0,4 %, −0,4 % eller efter 15 minutter. Er Polymarket mindst 70 % sikker på "ned", logges det kun, for man kan ikke satse på fald uden gearing. Ét signal pr. mønt pr. runde. Se [datapoly/STATUS.md](datapoly/STATUS.md).

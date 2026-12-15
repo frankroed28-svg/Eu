@@ -1,0 +1,13 @@
+{
+  "_note": "Kun forskellen fra config.json. Køb mønten, når Polymarket giver 'op' mindst 70 % i den igangværende 5-minutters runde. 'Ned' logges kun, fordi man ikke kan satse på fald uden gearing.",
+  "poly_min": 0.70,
+  "poly_min_left": 30,
+  "poly_max_age": 20,
+  "poly_max_spread": 0.05,
+  "poll_sec": 5,
+  "cooldown_sec": 0,
+  "log_only": ["ned"],
+  "take_profit": 0.004,
+  "stop_loss": 0.004,
+  "max_hold_sec": 900
+}

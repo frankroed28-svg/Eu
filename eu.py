@@ -27,6 +27,8 @@ ROOT = Path(__file__).parent
 #   fald    = køb efter et kraftigt fald på 15 minutter (datafald)
 #   trend   = køb, når prisen slår sin højeste pris den sidste time (datatrend)
 #   folger  = køb en altcoin, der halter efter et hurtigt BTC-hop (datafolger)
+#   poly    = køb, når Polymarkets 5-minutters marked er sikker på "op" (datapoly).
+#             Botten LÆSER kun Polymarkets offentlige priser og handler aldrig derinde.
 MODE = os.environ.get("EU_MODE", "kaskade")
 DATA = ROOT / ("data" if MODE == "kaskade" else "data" + MODE)
 CFG = json.loads((ROOT / "config.json").read_text())
@@ -36,9 +38,10 @@ DK = ZoneInfo("Europe/Copenhagen")
 NAMES = {"kaskade": {"dyk": "Dyk (køb efter fald)", "squeeze": "Squeeze (køb under stigning)"},
          "fald": {"fald": "Fald (køb efter kraftigt fald)"},
          "trend": {"trend": "Trend (køb ved ny top)"},
-         "folger": {"folger": "Følger (halter efter BTC)"}}[MODE]
+         "folger": {"folger": "Følger (halter efter BTC)"},
+         "poly": {"op": "Op (Polymarket tror på stigning)", "ned": "Ned (kun logget, kan ikke handles)"}}[MODE]
 TITLE = {"kaskade": "kaskader på almindelig kryptohandel", "fald": "køb efter kraftige fald", "trend": "køb ved ny top",
-         "folger": "altcoins, der halter efter BTC"}[MODE]
+         "folger": "altcoins, der halter efter BTC", "poly": "Polymarket som signal"}[MODE]
 
 
 def walk_book(levels, usd=None, qty=None):
@@ -55,6 +58,30 @@ def walk_book(levels, usd=None, qty=None):
     return got, paid
 
 
+GAMMA = "https://gamma-api.polymarket.com/markets"
+CLOB = "https://clob.polymarket.com/book"
+
+
+def fetch(url, **params):
+    import requests
+    r = requests.get(url, params=params, timeout=6, headers={"User-Agent": "eu-paper-bot (read-only)"})
+    r.raise_for_status()
+    return r.json()
+
+
+def up_token(raw):
+    return dict(zip(json.loads(raw["outcomes"]), json.loads(raw["clobTokenIds"]))).get("Up")
+
+
+def book_mid(book, max_spread):
+    """Midten mellem bedste bud og udbud, eller None hvis bogen er tom eller for bred."""
+    bids = [float(x["price"]) for x in book.get("bids", [])]
+    asks = [float(x["price"]) for x in book.get("asks", [])]
+    if not bids or not asks or min(asks) - max(bids) > max_spread:
+        return None
+    return (min(asks) + max(bids)) / 2
+
+
 class Coin:
     def __init__(self, t):
         self.hawkes = m.Hawkes(CFG["hawkes_alpha"], CFG["hawkes_beta"], t)
@@ -63,6 +90,8 @@ class Coin:
         self.hot = False
         self.prices = m.Prices(keep=4000)
         self.last_signal = 0.0
+        self.poly_up = self.poly_t = 0.0
+        self.poly_round = 0
 
     @property
     def mid(self):
@@ -279,6 +308,17 @@ class EU:
         if MODE == "trend":
             top = c.prices.high(t - CFG["trend_window_sec"], t - 60)
             return "trend" if top and c.mid > top * (1 + CFG["breakout"]) and c.ofi > CFG["ofi_min"] else None
+        if MODE == "poly":
+            start = int(t) // 300 * 300
+            if c.poly_round != start or t - c.poly_t > CFG["poly_max_age"] or c.last_signal >= start:
+                return None
+            if start + 300 - t < CFG["poly_min_left"]:
+                return None
+            if c.poly_up >= CFG["poly_min"]:
+                return "op"
+            if c.poly_up <= 1 - CFG["poly_min"]:
+                return "ned"
+            return None
         if MODE == "folger" and coin != "BTC":
             b = self.c["BTC"]
             b0, a0 = b.prices.at(t - CFG["lead_sec"]), c.prices.at(t - CFG["lead_sec"])
@@ -287,6 +327,28 @@ class EU:
                 if rb >= CFG["btc_jump"] and ra < rb * CFG["lag_share"]:
                     return "folger"
         return None
+
+    async def poller(self):
+        """Læser Polymarkets pris på "op" i den igangværende 5-minutters runde."""
+        tokens = {}
+        while True:
+            start = int(time.time()) // 300 * 300
+            for coin, c in self.c.items():
+                slug = f"{coin.lower()}-updown-5m-{start}"
+                try:
+                    if slug not in tokens:
+                        if len(tokens) > 100:
+                            tokens.clear()
+                        rows = await asyncio.to_thread(fetch, GAMMA, slug=slug)
+                        tokens[slug] = up_token(rows[0]) if rows else None
+                    if tokens[slug]:
+                        mid = book_mid(await asyncio.to_thread(fetch, CLOB, token_id=tokens[slug]), CFG["poly_max_spread"])
+                        if mid is not None:
+                            c.poly_up, c.poly_t, c.poly_round = mid, time.time(), start
+                except Exception as e:
+                    self.log("Polymarket", coin, repr(e)[:150])
+            self.feeds["Polymarket"] = "forbundet" if any(time.time() - c.poly_t < 30 for c in self.c.values()) else "ingen pris"
+            await asyncio.sleep(CFG["poll_sec"])
 
     async def ticker(self):
         while True:
@@ -304,7 +366,7 @@ class EU:
                     self.p.s["events"].append({"t": t, "coin": coin, "strategy": strategy, "mid": c.mid,
                                                "ofi": c.ofi, "net": c.hawkes.net, "lam": lam, "after": []})
                     self.log("SIGNAL", coin, strategy, f"OFI {c.ofi:+.2f}")
-                    why = self.buy(coin, strategy, t)
+                    why = "kun logget" if strategy in CFG.get("log_only", []) else self.buy(coin, strategy, t)
                     if why:
                         self.p.skip(why)
             self.manage(t)
@@ -331,7 +393,8 @@ class EU:
             await asyncio.sleep(every)
 
     async def run(self, seconds, commit):
-        tasks = [asyncio.create_task(x) for x in self.feed_tasks() + [self.ticker(), self.reporter(300, commit)]]
+        jobs = self.feed_tasks() + [self.ticker(), self.reporter(300, commit)] + ([self.poller()] if MODE == "poly" else [])
+        tasks = [asyncio.create_task(x) for x in jobs]
         done, _ = await asyncio.wait(tasks, timeout=seconds, return_when=asyncio.FIRST_COMPLETED)
         for x in tasks:
             x.cancel()
