@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 05:58. Kører. Startet 14/12 13:54.
+Opdateret 15/12 06:03. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$473.70** |
-| Resultat | $-26.30 |
+| **Værdi** | **$474.12** |
+| Resultat | $-25.88 |
 | Afsluttede handler | 103 (29 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $19.79 |
-| Signaler set | 1055 |
+| Signaler set | 1061 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=817) | -0.04 % (n=805) | -0.08 % (n=802) | -0.12 % (n=798) | -0.17 % (n=761) |
-| Squeeze (køb under stigning) | +0.00 % (n=237) | -0.08 % (n=236) | -0.11 % (n=237) | -0.22 % (n=236) | -0.33 % (n=224) |
+| Dyk (køb efter fald) | -0.04 % (n=818) | -0.04 % (n=805) | -0.08 % (n=808) | -0.12 % (n=802) | -0.17 % (n=768) |
+| Squeeze (køb under stigning) | +0.00 % (n=242) | -0.08 % (n=236) | -0.11 % (n=237) | -0.22 % (n=236) | -0.33 % (n=227) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3878 |
-| Bybit | forbundet | 5695 |
-| Gate | forbundet | 5184 |
-| OKX | forbundet | 2792 |
+| Binance | forbundet | 3899 |
+| Bybit | forbundet | 5698 |
+| Gate | forbundet | 5187 |
+| OKX | forbundet | 2801 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44776.6 |
-| ETH | 1380.14 |
-| SOL | 55.435 |
-| XRP | 0.74175 |
-| DOGE | 0.045115 |
-| HYPE | 60.31 |
-| BNB | 429.465 |
+| BTC | 44819.4 |
+| ETH | 1382.09 |
+| SOL | 55.545 |
+| XRP | 0.74295 |
+| DOGE | 0.045175 |
+| HYPE | 60.472 |
+| BNB | 429.94 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 661 |
+| har allerede mønten | 667 |
 | risikoloft nået | 288 |
