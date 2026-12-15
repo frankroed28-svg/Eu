@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 03:42. Kører. Startet 14/12 13:54.
+Opdateret 15/12 03:47. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$478.56** |
-| Resultat | $-21.44 |
+| **Værdi** | **$478.94** |
+| Resultat | $-21.06 |
 | Afsluttede handler | 87 (28 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $16.74 |
-| Signaler set | 913 |
+| Signaler set | 917 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=691) | -0.04 % (n=673) | -0.09 % (n=684) | -0.11 % (n=676) | -0.13 % (n=670) |
-| Squeeze (køb under stigning) | +0.00 % (n=216) | -0.07 % (n=215) | -0.10 % (n=214) | -0.20 % (n=211) | -0.28 % (n=206) |
+| Dyk (køb efter fald) | -0.04 % (n=700) | -0.04 % (n=684) | -0.09 % (n=684) | -0.11 % (n=678) | -0.13 % (n=670) |
+| Squeeze (køb under stigning) | +0.00 % (n=216) | -0.07 % (n=215) | -0.10 % (n=216) | -0.20 % (n=211) | -0.28 % (n=207) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3287 |
-| Bybit | forbundet | 4843 |
-| Gate | forbundet | 4415 |
-| OKX | forbundet | 2375 |
+| Binance | forbundet | 3298 |
+| Bybit | forbundet | 4846 |
+| Gate | forbundet | 4422 |
+| OKX | forbundet | 2385 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45458.4 |
-| ETH | 1386.88 |
-| SOL | 55.425 |
-| XRP | 0.74905 |
-| DOGE | 0.045605 |
-| HYPE | 61.0725 |
-| BNB | 435.21 |
+| BTC | 45493.1 |
+| ETH | 1388.34 |
+| SOL | 55.545 |
+| XRP | 0.74955 |
+| DOGE | 0.045725 |
+| HYPE | 61.2625 |
+| BNB | 435.44 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 573 |
+| har allerede mønten | 577 |
 | risikoloft nået | 250 |
