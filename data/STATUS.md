@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 01:33. Kører. Startet 14/12 13:54.
+Opdateret 15/12 01:38. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$479.69** |
-| Resultat | $-20.31 |
+| **Værdi** | **$478.94** |
+| Resultat | $-21.06 |
 | Afsluttede handler | 78 (25 med gevinst) |
 | Åbne handler | 4 |
 | Betalt i gebyr | ca. $15.21 |
-| Signaler set | 825 |
+| Signaler set | 837 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=633) | -0.05 % (n=620) | -0.12 % (n=604) | -0.14 % (n=596) | -0.16 % (n=587) |
-| Squeeze (køb under stigning) | +0.01 % (n=191) | -0.06 % (n=181) | -0.09 % (n=181) | -0.22 % (n=175) | -0.29 % (n=170) |
+| Dyk (køb efter fald) | -0.04 % (n=639) | -0.05 % (n=623) | -0.11 % (n=631) | -0.14 % (n=596) | -0.16 % (n=587) |
+| Squeeze (køb under stigning) | +0.00 % (n=193) | -0.06 % (n=190) | -0.09 % (n=181) | -0.22 % (n=180) | -0.29 % (n=170) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3115 |
-| Bybit | forbundet | 4767 |
+| Binance | forbundet | 3117 |
+| Bybit | forbundet | 4769 |
 | Gate | forbundet | 4312 |
-| OKX | forbundet | 2205 |
+| OKX | forbundet | 2248 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45778.1 |
-| ETH | 1389.72 |
-| SOL | 55.915 |
-| XRP | 0.74775 |
-| DOGE | 0.045845 |
-| HYPE | 60.345 |
-| BNB | 435.92 |
+| BTC | 45730.1 |
+| ETH | 1388.22 |
+| SOL | 55.795 |
+| XRP | 0.74705 |
+| DOGE | 0.045675 |
+| HYPE | 60.1295 |
+| BNB | 435.425 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 500 |
-| risikoloft nået | 243 |
+| har allerede mønten | 509 |
+| risikoloft nået | 246 |
