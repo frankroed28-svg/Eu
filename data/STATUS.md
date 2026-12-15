@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 03:05. Session slut. Startet 14/12 13:54.
+Opdateret 15/12 03:07. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$479.65** |
-| Resultat | $-20.35 |
+| **Værdi** | **$479.88** |
+| Resultat | $-20.12 |
 | Afsluttede handler | 85 (27 med gevinst) |
 | Åbne handler | 2 |
 | Betalt i gebyr | ca. $16.36 |
-| Signaler set | 882 |
+| Signaler set | 885 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=673) | -0.04 % (n=661) | -0.10 % (n=671) | -0.11 % (n=671) | -0.14 % (n=660) |
-| Squeeze (køb under stigning) | +0.00 % (n=208) | -0.07 % (n=207) | -0.09 % (n=208) | -0.20 % (n=207) | -0.28 % (n=196) |
+| Dyk (køb efter fald) | -0.04 % (n=673) | -0.04 % (n=661) | -0.10 % (n=671) | -0.11 % (n=671) | -0.14 % (n=661) |
+| Squeeze (køb under stigning) | +0.00 % (n=210) | -0.07 % (n=207) | -0.09 % (n=208) | -0.20 % (n=207) | -0.28 % (n=196) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3214 |
-| Bybit | forbundet | 4822 |
-| Gate | forbundet | 4374 |
-| OKX | forbundet | 2345 |
+| Binance | forbundet | 3222 |
+| Bybit | forbundet | 4825 |
+| Gate | forbundet | 4376 |
+| OKX | forbundet | 2348 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | ingen pris |
-| ETH | ingen pris |
-| SOL | ingen pris |
-| XRP | ingen pris |
-| DOGE | ingen pris |
-| HYPE | ingen pris |
-| BNB | ingen pris |
+| BTC | 45742.6 |
+| ETH | 1393.95 |
+| SOL | 55.735 |
+| XRP | 0.75035 |
+| DOGE | 0.045875 |
+| HYPE | 60.78 |
+| BNB | 435.02 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 546 |
+| har allerede mønten | 549 |
 | risikoloft nået | 249 |
