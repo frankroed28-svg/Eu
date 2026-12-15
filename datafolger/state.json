@@ -2773,25 +2773,25 @@
   "folger": "F\u00f8lger (halter efter BTC)"
  },
  "prices": {
-  "BTC": "45196.6",
-  "ETH": "1401.18",
-  "SOL": "55.555",
-  "XRP": "0.75315",
-  "DOGE": "0.044895",
-  "HYPE": "62.8425",
-  "BNB": "436.715"
+  "BTC": "ingen pris",
+  "ETH": "ingen pris",
+  "SOL": "ingen pris",
+  "XRP": "ingen pris",
+  "DOGE": "ingen pris",
+  "HYPE": "ingen pris",
+  "BNB": "ingen pris"
  },
  "mu": {
-  "BTC": 0.01977777777777778,
-  "ETH": 0.014444444444444444,
+  "BTC": 0.01888888888888889,
+  "ETH": 0.014333333333333335,
   "SOL": 0.006222222222222223,
   "XRP": 0.0021111111111111113,
   "DOGE": 0.002,
   "HYPE": 0.002777777777777778,
   "BNB": 0.002
  },
- "updated": 1797372989.7017963,
- "running": true,
+ "updated": 1797373065.484674,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "OKX": "forbundet",
