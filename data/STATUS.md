@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 15/12 04:27. Kører. Startet 14/12 13:54.
+Opdateret 15/12 04:32. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$477.80** |
-| Resultat | $-22.20 |
-| Afsluttede handler | 91 (28 med gevinst) |
+| **Værdi** | **$476.66** |
+| Resultat | $-23.34 |
+| Afsluttede handler | 93 (28 med gevinst) |
 | Åbne handler | 3 |
-| Betalt i gebyr | ca. $17.51 |
-| Signaler set | 954 |
+| Betalt i gebyr | ca. $17.89 |
+| Signaler set | 962 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Dyk (køb efter fald) | 64 | 23 | $-16.13 |
+| Dyk (køb efter fald) | 66 | 23 | $-16.39 |
 | Squeeze (køb under stigning) | 27 | 5 | $-5.81 |
 
 ## Prisen efter et signal
@@ -26,13 +26,15 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.04 % (n=728) | -0.03 % (n=716) | -0.09 % (n=727) | -0.11 % (n=707) | -0.14 % (n=683) |
-| Squeeze (køb under stigning) | +0.00 % (n=225) | -0.07 % (n=220) | -0.10 % (n=221) | -0.21 % (n=216) | -0.29 % (n=213) |
+| Dyk (køb efter fald) | -0.04 % (n=735) | -0.03 % (n=716) | -0.09 % (n=729) | -0.11 % (n=723) | -0.14 % (n=683) |
+| Squeeze (køb under stigning) | +0.00 % (n=225) | -0.07 % (n=224) | -0.10 % (n=221) | -0.21 % (n=216) | -0.30 % (n=215) |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 15/12 04:00 | ETH | dyk | tid | $-0.14 |
+| 15/12 03:59 | SOL | dyk | tid | $-0.12 |
 | 15/12 03:52 | BTC | dyk | tid | $-0.22 |
 | 15/12 03:37 | ETH | dyk | stop | $-0.80 |
 | 15/12 03:22 | SOL | dyk | tid | $-0.14 |
@@ -46,33 +48,31 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 15/12 01:24 | BTC | squeeze | tid | $-0.06 |
 | 15/12 01:20 | HYPE | dyk | gevinst | $+0.40 |
 | 15/12 01:19 | DOGE | dyk | tid | $-0.10 |
-| 15/12 01:22 | SOL | dyk | gevinst | $+0.39 |
-| 15/12 00:54 | BTC | squeeze | tid | $-0.11 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3457 |
-| Bybit | forbundet | 4917 |
-| Gate | forbundet | 4587 |
-| OKX | forbundet | 2509 |
+| Binance | forbundet | 3480 |
+| Bybit | forbundet | 4928 |
+| Gate | forbundet | 4600 |
+| OKX | forbundet | 2516 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45379.1 |
-| ETH | 1384.72 |
-| SOL | 55.455 |
-| XRP | 0.74585 |
-| DOGE | 0.045655 |
-| HYPE | 60.6435 |
-| BNB | 435.26 |
+| BTC | 45232.4 |
+| ETH | 1380.99 |
+| SOL | 55.305 |
+| XRP | 0.74275 |
+| DOGE | 0.045575 |
+| HYPE | 60.5935 |
+| BNB | 433.94 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 606 |
+| har allerede mønten | 612 |
 | risikoloft nået | 254 |
