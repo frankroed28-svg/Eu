@@ -1189,16 +1189,16 @@
   "trend": "Trend (k\u00f8b ved ny top)"
  },
  "prices": {
-  "BTC": "45192.1",
-  "ETH": "1401.03",
-  "SOL": "55.555",
-  "XRP": "0.75315",
-  "DOGE": "0.044885",
-  "HYPE": "62.8375",
-  "BNB": "436.68"
+  "BTC": "ingen pris",
+  "ETH": "ingen pris",
+  "SOL": "ingen pris",
+  "XRP": "ingen pris",
+  "DOGE": "ingen pris",
+  "HYPE": "ingen pris",
+  "BNB": "ingen pris"
  },
  "mu": {
-  "BTC": 0.01977777777777778,
+  "BTC": 0.019222222222222224,
   "ETH": 0.014444444444444444,
   "SOL": 0.006222222222222223,
   "XRP": 0.0021111111111111113,
@@ -1206,8 +1206,8 @@
   "HYPE": 0.002777777777777778,
   "BNB": 0.002
  },
- "updated": 1797372985.561042,
- "running": true,
+ "updated": 1797373063.6151333,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "OKX": "forbundet",
