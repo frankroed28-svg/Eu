@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 04:04. Kører. Startet 14/12 13:54.
+Opdateret 16/12 04:09. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$442.08** |
-| Resultat | $-57.92 |
+| **Værdi** | **$441.84** |
+| Resultat | $-58.16 |
 | Afsluttede handler | 274 (96 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $50.43 |
-| Signaler set | 2630 |
+| Signaler set | 2631 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1749) | -0.01 % (n=1738) | -0.04 % (n=1749) | -0.05 % (n=1749) | -0.11 % (n=1738) |
-| Squeeze (køb under stigning) | +0.01 % (n=876) | +0.01 % (n=877) | +0.00 % (n=878) | -0.03 % (n=838) | -0.04 % (n=837) |
+| Dyk (køb efter fald) | -0.02 % (n=1750) | -0.01 % (n=1738) | -0.04 % (n=1749) | -0.05 % (n=1749) | -0.11 % (n=1738) |
+| Squeeze (køb under stigning) | +0.01 % (n=876) | +0.01 % (n=877) | +0.00 % (n=879) | -0.02 % (n=855) | -0.04 % (n=837) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 8984 |
-| Bybit | forbundet | 10252 |
-| Gate | forbundet | 9867 |
+| Binance | forbundet | 8989 |
+| Bybit | forbundet | 10259 |
+| Gate | forbundet | 9871 |
 | OKX | forbundet | 7117 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44824.9 |
-| ETH | 1398.97 |
-| SOL | 55.705 |
-| XRP | 0.74615 |
-| DOGE | 0.044835 |
-| HYPE | 62.6125 |
-| BNB | 434.745 |
+| BTC | 44762.8 |
+| ETH | 1397.61 |
+| SOL | 55.655 |
+| XRP | 0.74555 |
+| DOGE | 0.044815 |
+| HYPE | 62.6625 |
+| BNB | 434.105 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1645 |
+| har allerede mønten | 1646 |
 | risikoloft nået | 708 |
