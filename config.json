@@ -12,5 +12,6 @@
   "max_hold_sec": 1800,
   "max_bet": 0.20,
   "max_exposure": 0.60,
+  "log_only": ["dyk", "squeeze"],
   "horizons_sec": [60, 300, 900, 1800, 3600]
 }

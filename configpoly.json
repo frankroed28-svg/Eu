@@ -6,7 +6,7 @@
   "poly_max_spread": 0.05,
   "poll_sec": 5,
   "cooldown_sec": 0,
-  "log_only": ["ned"],
+  "log_only": ["ned", "op"],
   "take_profit": 0.004,
   "stop_loss": 0.004,
   "max_hold_sec": 900

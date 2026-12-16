@@ -1,5 +1,6 @@
 {
   "_note": "Kun forskellen fra config.json. BTC stiger 0,25 % på et minut, og en altcoin er steget under halvt så meget: køb altcoinen.",
+  "log_only": ["folger"],
   "lead_sec": 60,
   "btc_jump": 0.0025,
   "lag_share": 0.5,

@@ -171,4 +171,4 @@ c.poly_up, c.last_signal = .75, 3010; print(b.signal('ETH', c, t, False))
 c.last_signal, c.poly_round = 0, 2700; print(b.signal('ETH', c, t, False))
 print(eu.CFG['log_only'])
 """)
-    assert out.split("\n") == ["op", "ned", "None", "None", "None", "['ned']"]
+    assert out.split("\n") == ["op", "ned", "None", "None", "None", "['ned', 'op']"]

@@ -49,3 +49,7 @@ Alle tal er startgæt. Hvert forsøg logger kursen efter hvert signal, så de ka
 ## Polymarket som signal
 
 Kører ved siden af med egne $500 i `datapoly`. Botten **læser** kun Polymarkets offentlige priser og handler aldrig derinde. Når Polymarkets 5-minutters marked giver "op" mindst 70 % i den igangværende runde, køber botten selve mønten på almindelig vis og sælger ved +0,4 %, −0,4 % eller efter 15 minutter. Er Polymarket mindst 70 % sikker på "ned", logges det kun, for man kan ikke satse på fald uden gearing. Ét signal pr. mønt pr. runde. Se [datapoly/STATUS.md](datapoly/STATUS.md).
+
+## Ændring 16/12: kun logning for Kaskade, Følger og Polymarket
+
+Efter 2 dage flyttede prisen sig i snit under ±0,1 % efter signalerne i Kaskade, Følger og Polymarket, mens hver handel koster ca. 0,2 % plus spread. Tabene svarede derfor stort set til gebyrerne. De tre handler ikke længere, men logger stadig hvert signal og kursen bagefter. Fald og Trend handler videre, fordi prisen i snit steg efter deres signaler, men der er endnu for få handler til at stole på.
