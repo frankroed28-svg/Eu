@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 20:28. Kører. Startet 15/12 18:01.
+Opdateret 16/12 20:33. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 20:28. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2240 |
+| Signaler set | 2247 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=994) | +0.00 % (n=986) | +0.00 % (n=984) | -0.01 % (n=970) | -0.07 % (n=939) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1240) | +0.00 % (n=1241) | -0.03 % (n=1230) | -0.04 % (n=1226) | -0.10 % (n=1208) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=997) | +0.00 % (n=989) | +0.00 % (n=986) | -0.01 % (n=976) | -0.06 % (n=940) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1244) | +0.00 % (n=1245) | -0.03 % (n=1235) | -0.04 % (n=1227) | -0.09 % (n=1214) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6095 |
+| Binance | forbundet | 6097 |
 | Bybit | forbundet | 6754 |
 | Gate | forbundet | 6574 |
-| OKX | forbundet | 4729 |
+| OKX | forbundet | 4732 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43616.6 |
-| ETH | 1346.22 |
-| SOL | 53.925 |
-| XRP | 0.73035 |
-| DOGE | 0.043585 |
-| HYPE | 63.3765 |
-| BNB | 425.135 |
+| BTC | 43581.1 |
+| ETH | 1345.89 |
+| SOL | 53.865 |
+| XRP | 0.72965 |
+| DOGE | 0.043545 |
+| HYPE | 63.171 |
+| BNB | 424.66 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1519 |
+| kun logget | 1526 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
