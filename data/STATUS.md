@@ -1,14 +1,14 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 05:45. Kører. Startet 14/12 13:54.
+Opdateret 16/12 05:50. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$440.27** |
-| Resultat | $-59.73 |
-| Afsluttede handler | 285 (98 med gevinst) |
-| Åbne handler | 1 |
-| Betalt i gebyr | ca. $52.37 |
+| **Værdi** | **$440.30** |
+| Resultat | $-59.70 |
+| Afsluttede handler | 286 (98 med gevinst) |
+| Åbne handler | 0 |
+| Betalt i gebyr | ca. $52.55 |
 | Signaler set | 2682 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -18,7 +18,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
 | Dyk (køb efter fald) | 171 | 61 | $-40.53 |
-| Squeeze (køb under stigning) | 114 | 37 | $-18.66 |
+| Squeeze (køb under stigning) | 115 | 37 | $-19.16 |
 
 ## Prisen efter et signal
 
@@ -26,13 +26,14 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1763) | -0.01 % (n=1751) | -0.03 % (n=1760) | -0.05 % (n=1760) | -0.11 % (n=1755) |
-| Squeeze (køb under stigning) | +0.01 % (n=913) | +0.00 % (n=914) | -0.00 % (n=916) | -0.02 % (n=912) | -0.02 % (n=894) |
+| Dyk (køb efter fald) | -0.02 % (n=1764) | -0.01 % (n=1753) | -0.03 % (n=1762) | -0.05 % (n=1760) | -0.11 % (n=1757) |
+| Squeeze (køb under stigning) | +0.01 % (n=913) | +0.00 % (n=914) | -0.00 % (n=916) | -0.02 % (n=916) | -0.02 % (n=894) |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 16/12 05:16 | BTC | squeeze | tid | $-0.51 |
 | 16/12 05:02 | ETH | squeeze | tid | $-0.38 |
 | 16/12 05:00 | SOL | squeeze | tid | $-0.30 |
 | 16/12 05:02 | HYPE | squeeze | stop | $-0.73 |
@@ -47,7 +48,6 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 16/12 03:37 | ETH | squeeze | gevinst | $+0.35 |
 | 16/12 03:36 | DOGE | squeeze | gevinst | $+0.38 |
 | 16/12 03:30 | BTC | dyk | gevinst | $+0.36 |
-| 16/12 03:33 | ETH | dyk | gevinst | $+0.36 |
 
 ## Datakilder
 
@@ -62,13 +62,13 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44937.8 |
-| ETH | 1405.45 |
-| SOL | 55.865 |
-| XRP | 0.74545 |
-| DOGE | 0.044815 |
-| HYPE | 63.2415 |
-| BNB | 433.675 |
+| BTC | 44992.4 |
+| ETH | 1407.12 |
+| SOL | 55.905 |
+| XRP | 0.74615 |
+| DOGE | 0.044865 |
+| HYPE | 63.367 |
+| BNB | 434.445 |
 
 ## Hvorfor den lod være
 
