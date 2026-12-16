@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 09:14. Kører. Startet 14/12 13:54.
+Opdateret 16/12 09:19. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$433.30** |
-| Resultat | $-66.70 |
+| **Værdi** | **$433.44** |
+| Resultat | $-66.56 |
 | Afsluttede handler | 308 (102 med gevinst) |
-| Åbne handler | 1 |
+| Åbne handler | 2 |
 | Betalt i gebyr | ca. $56.04 |
-| Signaler set | 2912 |
+| Signaler set | 2915 |
 
 ## Pr. strategi
 
@@ -24,8 +24,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1929) | -0.01 % (n=1910) | -0.04 % (n=1916) | -0.05 % (n=1917) | -0.11 % (n=1913) |
-| Squeeze (køb under stigning) | +0.01 % (n=978) | -0.00 % (n=979) | -0.00 % (n=980) | -0.02 % (n=972) | -0.04 % (n=936) |
+| Dyk (køb efter fald) | -0.02 % (n=1932) | -0.01 % (n=1917) | -0.04 % (n=1916) | -0.05 % (n=1917) | -0.11 % (n=1913) |
+| Squeeze (køb under stigning) | +0.01 % (n=978) | -0.00 % (n=979) | -0.00 % (n=981) | -0.02 % (n=974) | -0.04 % (n=936) |
 
 ## Seneste handler
 
@@ -51,26 +51,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 9799 |
-| Bybit | forbundet | 10847 |
-| Gate | forbundet | 10434 |
-| OKX | forbundet | 7749 |
+| Binance | forbundet | 9811 |
+| Bybit | forbundet | 10848 |
+| Gate | forbundet | 10438 |
+| OKX | forbundet | 7751 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44408.6 |
-| ETH | 1388.07 |
-| SOL | 55.685 |
-| XRP | 0.74405 |
-| DOGE | 0.044385 |
-| HYPE | 64.0085 |
-| BNB | 430.16 |
+| BTC | 44506.6 |
+| ETH | 1388.89 |
+| SOL | 55.755 |
+| XRP | 0.74485 |
+| DOGE | 0.044465 |
+| HYPE | 64.3255 |
+| BNB | 430.57 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1835 |
+| har allerede mønten | 1837 |
 | risikoloft nået | 768 |
