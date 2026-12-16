@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 17:29. Kører. Startet 15/12 18:01.
+Opdateret 16/12 17:34. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 17:29. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 1982 |
+| Signaler set | 1989 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=876) | -0.00 % (n=870) | -0.01 % (n=865) | -0.06 % (n=859) | -0.11 % (n=832) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=1101) | -0.01 % (n=1099) | -0.06 % (n=1092) | -0.08 % (n=1081) | -0.17 % (n=1057) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=878) | -0.00 % (n=870) | -0.01 % (n=865) | -0.06 % (n=862) | -0.11 % (n=833) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=1106) | -0.01 % (n=1106) | -0.06 % (n=1099) | -0.08 % (n=1085) | -0.17 % (n=1063) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5157 |
-| Bybit | forbundet | 5829 |
-| Gate | forbundet | 5792 |
-| OKX | forbundet | 3860 |
+| Binance | forbundet | 5247 |
+| Bybit | forbundet | 5976 |
+| Gate | forbundet | 5993 |
+| OKX | forbundet | 3922 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 42681.8 |
-| ETH | 1312.55 |
-| SOL | 53.575 |
-| XRP | 0.72045 |
-| DOGE | 0.042815 |
-| HYPE | 61.1005 |
-| BNB | 417.675 |
+| BTC | 42619.4 |
+| ETH | 1306.47 |
+| SOL | 53.425 |
+| XRP | 0.72015 |
+| DOGE | 0.042735 |
+| HYPE | 61.1415 |
+| BNB | 416.58 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1261 |
+| kun logget | 1268 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
