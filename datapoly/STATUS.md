@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 18:17. Kører. Startet 15/12 18:01.
+Opdateret 16/12 18:22. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 18:17. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2058 |
+| Signaler set | 2065 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=904) | -0.00 % (n=899) | -0.01 % (n=889) | -0.06 % (n=880) | -0.12 % (n=860) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=1148) | -0.00 % (n=1146) | -0.05 % (n=1137) | -0.07 % (n=1128) | -0.16 % (n=1099) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=911) | -0.00 % (n=899) | -0.01 % (n=889) | -0.05 % (n=885) | -0.11 % (n=867) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=1148) | -0.00 % (n=1153) | -0.05 % (n=1144) | -0.07 % (n=1130) | -0.16 % (n=1099) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 5470 |
-| Bybit | forbundet | 6181 |
-| Gate | forbundet | 6162 |
-| OKX | forbundet | 4151 |
+| Binance | forbundet | 5474 |
+| Bybit | forbundet | 6183 |
+| Gate | forbundet | 6165 |
+| OKX | forbundet | 4155 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 42959.9 |
-| ETH | 1316.47 |
+| BTC | 42992.9 |
+| ETH | 1316.14 |
 | SOL | 53.685 |
-| XRP | 0.72075 |
+| XRP | 0.72215 |
 | DOGE | 0.042905 |
-| HYPE | 62.168 |
-| BNB | 419.395 |
+| HYPE | 62.3405 |
+| BNB | 419.455 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1337 |
+| kun logget | 1344 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
