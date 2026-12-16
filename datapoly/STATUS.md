@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 20:53. Kører. Startet 15/12 18:01.
+Opdateret 16/12 20:58. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 20:53. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2275 |
+| Signaler set | 2282 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1014) | +0.00 % (n=1003) | -0.00 % (n=994) | -0.02 % (n=991) | -0.04 % (n=962) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1254) | +0.00 % (n=1259) | -0.03 % (n=1255) | -0.04 % (n=1240) | -0.08 % (n=1220) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1016) | -0.00 % (n=1010) | -0.00 % (n=1000) | -0.02 % (n=994) | -0.04 % (n=962) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1258) | +0.00 % (n=1259) | -0.03 % (n=1256) | -0.04 % (n=1244) | -0.08 % (n=1227) |
 
 ## Seneste handler
 
@@ -55,7 +55,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 |---|---|---|
 | Binance | forbundet | 6163 |
 | Bybit | forbundet | 6838 |
-| Gate | forbundet | 6622 |
+| Gate | forbundet | 6623 |
 | OKX | forbundet | 4803 |
 | Polymarket | forbundet | 0 |
 
@@ -63,18 +63,18 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43764.1 |
-| ETH | 1349.62 |
-| SOL | 53.725 |
-| XRP | 0.73095 |
-| DOGE | 0.043575 |
-| HYPE | 63.2235 |
-| BNB | 426.21 |
+| BTC | 43780.6 |
+| ETH | 1351.51 |
+| SOL | 53.785 |
+| XRP | 0.73175 |
+| DOGE | 0.043635 |
+| HYPE | 63.281 |
+| BNB | 426.635 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1554 |
+| kun logget | 1561 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
