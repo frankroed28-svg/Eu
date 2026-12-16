@@ -1,11 +1,11 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 12:18. Kører. Startet 14/12 13:54.
+Opdateret 16/12 12:23. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$426.53** |
-| Resultat | $-73.47 |
+| **Værdi** | **$427.23** |
+| Resultat | $-72.77 |
 | Afsluttede handler | 324 (106 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $58.73 |
@@ -24,8 +24,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1997) | -0.01 % (n=1985) | -0.05 % (n=1997) | -0.07 % (n=1997) | -0.14 % (n=1970) |
-| Squeeze (køb under stigning) | +0.01 % (n=997) | -0.00 % (n=995) | -0.01 % (n=987) | -0.03 % (n=983) | -0.05 % (n=980) |
+| Dyk (køb efter fald) | -0.02 % (n=1998) | -0.01 % (n=1986) | -0.05 % (n=1996) | -0.07 % (n=1996) | -0.14 % (n=1978) |
+| Squeeze (køb under stigning) | +0.02 % (n=986) | -0.00 % (n=974) | -0.01 % (n=966) | -0.02 % (n=962) | -0.04 % (n=959) |
 
 ## Seneste handler
 
@@ -51,22 +51,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 10423 |
-| Bybit | forbundet | 11905 |
-| Gate | forbundet | 11559 |
-| OKX | forbundet | 8131 |
+| Binance | forbundet | 10429 |
+| Bybit | forbundet | 11907 |
+| Gate | forbundet | 11563 |
+| OKX | forbundet | 8164 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43757.8 |
-| ETH | 1371.32 |
-| SOL | 55.225 |
-| XRP | 0.73485 |
-| DOGE | 0.043505 |
-| HYPE | 64.1515 |
-| BNB | 426.71 |
+| BTC | 43932.1 |
+| ETH | 1374.57 |
+| SOL | 55.325 |
+| XRP | 0.73735 |
+| DOGE | 0.043645 |
+| HYPE | 64.2365 |
+| BNB | 427.895 |
 
 ## Hvorfor den lod være
 
@@ -74,4 +74,4 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 |---|---|
 | har allerede mønten | 1915 |
 | risikoloft nået | 789 |
-| kun logget | 1 |
+| kun logget | 23 |
