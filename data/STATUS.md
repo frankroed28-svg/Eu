@@ -1,11 +1,11 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 12:23. Kører. Startet 14/12 13:54.
+Opdateret 16/12 12:28. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$427.23** |
-| Resultat | $-72.77 |
+| **Værdi** | **$427.90** |
+| Resultat | $-72.10 |
 | Afsluttede handler | 324 (106 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $58.73 |
@@ -24,8 +24,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1998) | -0.01 % (n=1986) | -0.05 % (n=1996) | -0.07 % (n=1996) | -0.14 % (n=1978) |
-| Squeeze (køb under stigning) | +0.02 % (n=986) | -0.00 % (n=974) | -0.01 % (n=966) | -0.02 % (n=962) | -0.04 % (n=959) |
+| Dyk (køb efter fald) | -0.02 % (n=1989) | -0.01 % (n=1978) | -0.05 % (n=1987) | -0.07 % (n=1987) | -0.14 % (n=1974) |
+| Squeeze (køb under stigning) | +0.01 % (n=1004) | +0.00 % (n=995) | -0.00 % (n=979) | -0.02 % (n=966) | -0.04 % (n=960) |
 
 ## Seneste handler
 
@@ -51,22 +51,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 10429 |
-| Bybit | forbundet | 11907 |
-| Gate | forbundet | 11563 |
-| OKX | forbundet | 8164 |
+| Binance | forbundet | 10449 |
+| Bybit | forbundet | 11915 |
+| Gate | forbundet | 11577 |
+| OKX | forbundet | 8189 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43932.1 |
-| ETH | 1374.57 |
-| SOL | 55.325 |
-| XRP | 0.73735 |
-| DOGE | 0.043645 |
-| HYPE | 64.2365 |
-| BNB | 427.895 |
+| BTC | 44042.4 |
+| ETH | 1378.51 |
+| SOL | 55.465 |
+| XRP | 0.73855 |
+| DOGE | 0.043745 |
+| HYPE | 64.4495 |
+| BNB | 428.925 |
 
 ## Hvorfor den lod være
 
@@ -74,4 +74,4 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 |---|---|
 | har allerede mønten | 1915 |
 | risikoloft nået | 789 |
-| kun logget | 23 |
+| kun logget | 32 |
