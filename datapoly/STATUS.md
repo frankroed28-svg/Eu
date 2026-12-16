@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 05:49. Kører. Startet 15/12 18:01.
+Opdateret 16/12 05:54. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$473.20** |
-| Resultat | $-26.80 |
+| **Værdi** | **$473.23** |
+| Resultat | $-26.77 |
 | Afsluttede handler | 136 (39 med gevinst) |
 | Åbne handler | 1 |
 | Betalt i gebyr | ca. $25.72 |
-| Signaler set | 1002 |
+| Signaler set | 1009 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=493) | +0.03 % (n=487) | +0.05 % (n=481) | +0.05 % (n=475) | +0.08 % (n=445) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=504) | -0.01 % (n=508) | -0.01 % (n=501) | +0.04 % (n=480) | +0.09 % (n=465) |
+| Op (Polymarket tror på stigning) | +0.01 % (n=493) | +0.03 % (n=493) | +0.05 % (n=484) | +0.05 % (n=477) | +0.08 % (n=452) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=511) | -0.01 % (n=509) | -0.01 % (n=504) | +0.04 % (n=484) | +0.09 % (n=465) |
 
 ## Seneste handler
 
@@ -53,7 +53,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 2004 |
+| Binance | forbundet | 2005 |
 | Bybit | forbundet | 1477 |
 | Gate | forbundet | 1292 |
 | OKX | forbundet | 1750 |
@@ -63,18 +63,18 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44999.9 |
-| ETH | 1407.49 |
+| BTC | 45008.9 |
+| ETH | 1407.99 |
 | SOL | 55.925 |
-| XRP | 0.74645 |
-| DOGE | 0.044885 |
-| HYPE | 63.4285 |
-| BNB | 434.475 |
+| XRP | 0.74675 |
+| DOGE | 0.044855 |
+| HYPE | 63.5585 |
+| BNB | 434.805 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 509 |
+| kun logget | 516 |
 | risikoloft nået | 233 |
 | har allerede mønten | 123 |
