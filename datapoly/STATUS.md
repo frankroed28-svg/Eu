@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 01:39. Kører. Startet 15/12 18:01.
+Opdateret 16/12 01:44. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 01:39. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 92 (27 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $17.67 |
-| Signaler set | 649 |
+| Signaler set | 656 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=318) | +0.02 % (n=318) | +0.04 % (n=304) | -0.03 % (n=284) | -0.10 % (n=267) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=326) | -0.01 % (n=324) | -0.05 % (n=324) | -0.02 % (n=323) | -0.06 % (n=296) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=318) | +0.02 % (n=318) | +0.05 % (n=311) | -0.02 % (n=290) | -0.10 % (n=273) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=333) | -0.01 % (n=331) | -0.05 % (n=324) | -0.02 % (n=324) | -0.06 % (n=297) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1548 |
+| Binance | forbundet | 1551 |
 | Bybit | forbundet | 1238 |
-| Gate | forbundet | 998 |
-| OKX | forbundet | 1381 |
+| Gate | forbundet | 1000 |
+| OKX | forbundet | 1387 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44635.4 |
-| ETH | 1393.28 |
-| SOL | 55.345 |
-| XRP | 0.74205 |
-| DOGE | 0.044515 |
-| HYPE | 62.038 |
-| BNB | 432.315 |
+| BTC | 44651.1 |
+| ETH | 1393.64 |
+| SOL | 55.295 |
+| XRP | 0.74055 |
+| DOGE | 0.044495 |
+| HYPE | 61.94 |
+| BNB | 432.385 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 331 |
+| kun logget | 338 |
 | risikoloft nået | 150 |
 | har allerede mønten | 76 |
