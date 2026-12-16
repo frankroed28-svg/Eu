@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 09:05. Kører. Startet 15/12 18:01.
+Opdateret 16/12 09:10. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$465.11** |
-| Resultat | $-34.89 |
-| Afsluttede handler | 170 (49 med gevinst) |
-| Åbne handler | 2 |
-| Betalt i gebyr | ca. $31.86 |
-| Signaler set | 1274 |
+| **Værdi** | **$465.10** |
+| Resultat | $-34.90 |
+| Afsluttede handler | 171 (49 med gevinst) |
+| Åbne handler | 1 |
+| Betalt i gebyr | ca. $32.05 |
+| Signaler set | 1278 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Op (Polymarket tror på stigning) | 170 | 49 | $-34.59 |
+| Op (Polymarket tror på stigning) | 171 | 49 | $-34.75 |
 | Ned (kun logget, kan ikke handles) | 0 | 0 | $+0.00 |
 
 ## Prisen efter et signal
@@ -26,13 +26,14 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=609) | +0.03 % (n=607) | +0.04 % (n=595) | +0.02 % (n=580) | -0.01 % (n=562) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=657) | -0.01 % (n=659) | -0.02 % (n=655) | +0.01 % (n=649) | -0.01 % (n=622) |
+| Op (Polymarket tror på stigning) | +0.01 % (n=610) | +0.03 % (n=609) | +0.04 % (n=601) | +0.03 % (n=588) | +0.00 % (n=567) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=663) | -0.01 % (n=665) | -0.02 % (n=657) | +0.01 % (n=649) | +0.00 % (n=629) |
 
 ## Seneste handler
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 16/12 08:50 | XRP | op | tid | $-0.16 |
 | 16/12 08:46 | DOGE | op | tid | $-0.31 |
 | 16/12 08:36 | ETH | op | tid | $-0.01 |
 | 16/12 08:45 | HYPE | op | stop | $-0.58 |
@@ -47,34 +48,33 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 16/12 07:50 | SOL | op | tid | $-0.45 |
 | 16/12 07:52 | BTC | op | stop | $-0.57 |
 | 16/12 07:46 | DOGE | op | tid | $-0.23 |
-| 16/12 07:35 | BTC | op | tid | $-0.17 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 2641 |
-| Bybit | forbundet | 1948 |
-| Gate | forbundet | 1700 |
-| OKX | forbundet | 2247 |
+| Binance | forbundet | 2651 |
+| Bybit | forbundet | 1950 |
+| Gate | forbundet | 1706 |
+| OKX | forbundet | 2251 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44459.8 |
-| ETH | 1392.18 |
-| SOL | 55.725 |
-| XRP | 0.74495 |
-| DOGE | 0.044475 |
-| HYPE | 64.3175 |
-| BNB | 430.955 |
+| BTC | 44465.2 |
+| ETH | 1389.64 |
+| SOL | 55.705 |
+| XRP | 0.74455 |
+| DOGE | 0.044455 |
+| HYPE | 64.0165 |
+| BNB | 430.64 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 665 |
+| kun logget | 668 |
 | risikoloft nået | 290 |
-| har allerede mønten | 147 |
+| har allerede mønten | 148 |
