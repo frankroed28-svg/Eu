@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 06:20. Kører. Startet 14/12 13:54.
+Opdateret 16/12 06:25. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$439.32** |
-| Resultat | $-60.68 |
+| **Værdi** | **$439.67** |
+| Resultat | $-60.33 |
 | Afsluttede handler | 286 (98 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $52.55 |
-| Signaler set | 2703 |
+| Signaler set | 2704 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1769) | -0.01 % (n=1756) | -0.03 % (n=1765) | -0.05 % (n=1766) | -0.11 % (n=1758) |
-| Squeeze (køb under stigning) | +0.01 % (n=929) | +0.00 % (n=924) | -0.00 % (n=923) | -0.02 % (n=916) | -0.02 % (n=915) |
+| Dyk (køb efter fald) | -0.02 % (n=1769) | -0.01 % (n=1758) | -0.03 % (n=1765) | -0.05 % (n=1766) | -0.11 % (n=1758) |
+| Squeeze (køb under stigning) | +0.01 % (n=930) | +0.00 % (n=930) | -0.00 % (n=925) | -0.02 % (n=916) | -0.02 % (n=915) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 9186 |
+| Binance | forbundet | 9189 |
 | Bybit | forbundet | 10396 |
-| Gate | forbundet | 10062 |
-| OKX | forbundet | 7275 |
+| Gate | forbundet | 10063 |
+| OKX | forbundet | 7277 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45024.9 |
-| ETH | 1409.82 |
-| SOL | 56.025 |
-| XRP | 0.74795 |
-| DOGE | 0.044865 |
-| HYPE | 63.852 |
-| BNB | 436.025 |
+| BTC | 45098.1 |
+| ETH | 1411.91 |
+| SOL | 56.075 |
+| XRP | 0.74885 |
+| DOGE | 0.044955 |
+| HYPE | 63.9235 |
+| BNB | 436.55 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1696 |
+| har allerede mønten | 1697 |
 | risikoloft nået | 718 |
