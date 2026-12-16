@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 17/12 00:23. Kører. Startet 15/12 18:01.
+Opdateret 17/12 00:28. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 17/12 00:23. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2576 |
+| Signaler set | 2583 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1159) | -0.00 % (n=1149) | -0.00 % (n=1148) | -0.01 % (n=1131) | -0.02 % (n=1107) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1410) | +0.00 % (n=1414) | -0.02 % (n=1398) | -0.02 % (n=1391) | -0.04 % (n=1368) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1162) | -0.00 % (n=1155) | -0.00 % (n=1151) | -0.01 % (n=1145) | -0.02 % (n=1110) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1415) | +0.01 % (n=1415) | -0.02 % (n=1402) | -0.02 % (n=1391) | -0.04 % (n=1372) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6547 |
-| Bybit | forbundet | 7219 |
-| Gate | forbundet | 6785 |
-| OKX | forbundet | 5153 |
+| Binance | forbundet | 6559 |
+| Bybit | forbundet | 7230 |
+| Gate | forbundet | 6796 |
+| OKX | forbundet | 5163 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44106.6 |
-| ETH | 1359.55 |
-| SOL | 54.415 |
-| XRP | 0.73415 |
+| BTC | 44073.9 |
+| ETH | 1357.97 |
+| SOL | 54.315 |
+| XRP | 0.73385 |
 | DOGE | 0.044035 |
-| HYPE | 62.836 |
-| BNB | 430.12 |
+| HYPE | 63.1015 |
+| BNB | 429.655 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1855 |
+| kun logget | 1862 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
