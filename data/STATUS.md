@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 05:25. Kører. Startet 14/12 13:54.
+Opdateret 16/12 05:30. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$440.71** |
-| Resultat | $-59.29 |
+| **Værdi** | **$440.30** |
+| Resultat | $-59.70 |
 | Afsluttede handler | 283 (98 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $52.02 |
-| Signaler set | 2676 |
+| Signaler set | 2677 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1758) | -0.01 % (n=1747) | -0.03 % (n=1759) | -0.05 % (n=1760) | -0.11 % (n=1751) |
-| Squeeze (køb under stigning) | +0.01 % (n=913) | +0.00 % (n=914) | -0.00 % (n=912) | -0.02 % (n=895) | -0.02 % (n=886) |
+| Dyk (køb efter fald) | -0.02 % (n=1759) | -0.01 % (n=1747) | -0.03 % (n=1759) | -0.05 % (n=1760) | -0.11 % (n=1753) |
+| Squeeze (køb under stigning) | +0.01 % (n=913) | +0.00 % (n=914) | -0.00 % (n=912) | -0.02 % (n=896) | -0.02 % (n=886) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 9122 |
+| Binance | forbundet | 9124 |
 | Bybit | forbundet | 10368 |
-| Gate | forbundet | 10006 |
-| OKX | forbundet | 7221 |
+| Gate | forbundet | 10007 |
+| OKX | forbundet | 7230 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45109.9 |
-| ETH | 1408.66 |
-| SOL | 56.015 |
-| XRP | 0.74795 |
-| DOGE | 0.044935 |
-| HYPE | 63.5585 |
-| BNB | 435.095 |
+| BTC | 45024.9 |
+| ETH | 1406.86 |
+| SOL | 55.925 |
+| XRP | 0.74615 |
+| DOGE | 0.044845 |
+| HYPE | 63.2645 |
+| BNB | 434.33 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1673 |
+| har allerede mønten | 1674 |
 | risikoloft nået | 717 |
