@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 21:48. Kører. Startet 15/12 18:01.
+Opdateret 16/12 21:54. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 21:48. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2352 |
+| Signaler set | 2359 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1058) | -0.00 % (n=1047) | -0.00 % (n=1042) | -0.01 % (n=1032) | -0.03 % (n=1000) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1288) | +0.00 % (n=1292) | -0.03 % (n=1284) | -0.03 % (n=1276) | -0.07 % (n=1259) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1065) | -0.00 % (n=1053) | -0.00 % (n=1049) | -0.01 % (n=1033) | -0.03 % (n=1007) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1288) | +0.00 % (n=1293) | -0.03 % (n=1284) | -0.03 % (n=1282) | -0.07 % (n=1259) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6274 |
+| Binance | forbundet | 6275 |
 | Bybit | forbundet | 6949 |
 | Gate | forbundet | 6679 |
-| OKX | forbundet | 4942 |
+| OKX | forbundet | 4943 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43811.2 |
-| ETH | 1353.26 |
-| SOL | 53.985 |
-| XRP | 0.72975 |
-| DOGE | 0.043635 |
-| HYPE | 62.991 |
-| BNB | 426.625 |
+| BTC | 43849.9 |
+| ETH | 1354.62 |
+| SOL | 53.995 |
+| XRP | 0.73145 |
+| DOGE | 0.043735 |
+| HYPE | 63.097 |
+| BNB | 427.27 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1631 |
+| kun logget | 1638 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
