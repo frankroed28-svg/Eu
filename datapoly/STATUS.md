@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 17/12 00:38. Kører. Startet 15/12 18:01.
+Opdateret 17/12 00:43. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 17/12 00:38. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2597 |
+| Signaler set | 2604 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1164) | -0.00 % (n=1157) | -0.00 % (n=1157) | -0.01 % (n=1151) | -0.02 % (n=1120) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1426) | +0.00 % (n=1427) | -0.02 % (n=1410) | -0.02 % (n=1399) | -0.04 % (n=1376) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1172) | -0.00 % (n=1160) | -0.00 % (n=1159) | -0.01 % (n=1154) | -0.02 % (n=1120) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1426) | +0.00 % (n=1431) | -0.02 % (n=1415) | -0.02 % (n=1403) | -0.04 % (n=1383) |
 
 ## Seneste handler
 
@@ -63,18 +63,18 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43928.6 |
-| ETH | 1353.49 |
-| SOL | 54.045 |
-| XRP | 0.73185 |
-| DOGE | 0.043975 |
-| HYPE | 63.181 |
-| BNB | 428.765 |
+| BTC | 43991.9 |
+| ETH | 1355.99 |
+| SOL | 54.225 |
+| XRP | 0.73325 |
+| DOGE | 0.044065 |
+| HYPE | 63.39 |
+| BNB | 429.625 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1876 |
+| kun logget | 1883 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
