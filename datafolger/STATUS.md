@@ -1,15 +1,15 @@
 # eu: altcoins, der halter efter BTC (papirpenge)
 
-Opdateret 16/12 01:25. Kører. Startet 14/12 18:31.
+Opdateret 16/12 01:30. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$489.75** |
-| Resultat | $-10.25 |
-| Afsluttede handler | 74 (27 med gevinst) |
-| Åbne handler | 3 |
-| Betalt i gebyr | ca. $14.65 |
-| Signaler set | 109 |
+| **Værdi** | **$490.67** |
+| Resultat | $-9.33 |
+| Afsluttede handler | 76 (29 med gevinst) |
+| Åbne handler | 1 |
+| Betalt i gebyr | ca. $15.04 |
+| Signaler set | 110 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Følger (halter efter BTC) | 74 | 27 | $-10.12 |
+| Følger (halter efter BTC) | 76 | 29 | $-9.52 |
 
 ## Prisen efter et signal
 
@@ -31,6 +31,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 16/12 01:20 | HYPE | folger | gevinst | $+0.30 |
+| 16/12 01:20 | DOGE | folger | gevinst | $+0.31 |
 | 16/12 00:35 | SOL | folger | tid | $-0.36 |
 | 16/12 00:41 | XRP | folger | stop | $-0.69 |
 | 16/12 00:33 | HYPE | folger | tid | $-0.08 |
@@ -44,33 +46,31 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 15/12 17:36 | SOL | folger | gevinst | $+0.30 |
 | 15/12 17:36 | DOGE | folger | gevinst | $+0.31 |
 | 15/12 17:19 | HYPE | folger | tid | $-0.17 |
-| 15/12 16:51 | DOGE | folger | stop | $-0.70 |
-| 15/12 16:49 | HYPE | folger | stop | $-0.69 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7281 |
-| Bybit | forbundet | 9181 |
-| Gate | forbundet | 8842 |
-| OKX | forbundet | 5975 |
+| Binance | forbundet | 7317 |
+| Bybit | forbundet | 9197 |
+| Gate | forbundet | 8858 |
+| OKX | forbundet | 6009 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44361.9 |
-| ETH | 1384.39 |
-| SOL | 55.075 |
-| XRP | 0.74105 |
-| DOGE | 0.044265 |
-| HYPE | 61.887 |
-| BNB | 430.865 |
+| BTC | 44585.1 |
+| ETH | 1392.07 |
+| SOL | 55.375 |
+| XRP | 0.74265 |
+| DOGE | 0.044535 |
+| HYPE | 62.171 |
+| BNB | 432.6 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
 | risikoloft nået | 30 |
-| har allerede mønten | 2 |
+| har allerede mønten | 3 |
