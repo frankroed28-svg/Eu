@@ -1,15 +1,15 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 04:50. Kører. Startet 15/12 18:01.
+Opdateret 16/12 04:55. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
-| **Værdi** | **$474.53** |
-| Resultat | $-25.47 |
+| **Værdi** | **$474.11** |
+| Resultat | $-25.89 |
 | Afsluttede handler | 126 (37 med gevinst) |
-| Åbne handler | 1 |
+| Åbne handler | 3 |
 | Betalt i gebyr | ca. $23.83 |
-| Signaler set | 913 |
+| Signaler set | 921 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=448) | +0.02 % (n=447) | +0.06 % (n=434) | +0.04 % (n=424) | +0.06 % (n=405) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=460) | -0.00 % (n=465) | -0.01 % (n=458) | +0.04 % (n=453) | +0.07 % (n=429) |
+| Op (Polymarket tror på stigning) | +0.01 % (n=455) | +0.02 % (n=448) | +0.05 % (n=441) | +0.04 % (n=426) | +0.06 % (n=405) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=460) | -0.00 % (n=465) | -0.01 % (n=460) | +0.04 % (n=454) | +0.07 % (n=435) |
 
 ## Seneste handler
 
@@ -56,25 +56,25 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | Binance | forbundet | 1908 |
 | Bybit | forbundet | 1383 |
 | Gate | forbundet | 1177 |
-| OKX | forbundet | 1667 |
+| OKX | forbundet | 1672 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44799.6 |
-| ETH | 1401.95 |
-| SOL | 55.865 |
-| XRP | 0.74455 |
-| DOGE | 0.044835 |
-| HYPE | 63.149 |
-| BNB | 434.205 |
+| BTC | 44806.1 |
+| ETH | 1402.22 |
+| SOL | 55.855 |
+| XRP | 0.74475 |
+| DOGE | 0.044875 |
+| HYPE | 63.3315 |
+| BNB | 434.43 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 465 |
-| risikoloft nået | 210 |
-| har allerede mønten | 111 |
+| kun logget | 466 |
+| risikoloft nået | 214 |
+| har allerede mønten | 112 |
