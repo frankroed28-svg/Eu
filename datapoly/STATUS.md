@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 20:23. Kører. Startet 15/12 18:01.
+Opdateret 16/12 20:28. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 20:23. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2233 |
+| Signaler set | 2240 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=991) | +0.00 % (n=984) | +0.00 % (n=978) | -0.01 % (n=970) | -0.08 % (n=934) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1236) | +0.00 % (n=1236) | -0.03 % (n=1229) | -0.04 % (n=1219) | -0.10 % (n=1206) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=994) | +0.00 % (n=986) | +0.00 % (n=984) | -0.01 % (n=970) | -0.07 % (n=939) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1240) | +0.00 % (n=1241) | -0.03 % (n=1230) | -0.04 % (n=1226) | -0.10 % (n=1208) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6093 |
+| Binance | forbundet | 6095 |
 | Bybit | forbundet | 6754 |
-| Gate | forbundet | 6573 |
-| OKX | forbundet | 4722 |
+| Gate | forbundet | 6574 |
+| OKX | forbundet | 4729 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43588.6 |
-| ETH | 1345.84 |
-| SOL | 53.825 |
-| XRP | 0.72985 |
-| DOGE | 0.043575 |
-| HYPE | 63.2105 |
-| BNB | 425.1 |
+| BTC | 43616.6 |
+| ETH | 1346.22 |
+| SOL | 53.925 |
+| XRP | 0.73035 |
+| DOGE | 0.043585 |
+| HYPE | 63.3765 |
+| BNB | 425.135 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1512 |
+| kun logget | 1519 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
