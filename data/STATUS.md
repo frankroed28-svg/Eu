@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 03:49. Kører. Startet 14/12 13:54.
+Opdateret 16/12 03:54. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$442.42** |
-| Resultat | $-57.58 |
+| **Værdi** | **$442.13** |
+| Resultat | $-57.87 |
 | Afsluttede handler | 274 (96 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $50.43 |
-| Signaler set | 2628 |
+| Signaler set | 2629 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1748) | -0.01 % (n=1736) | -0.04 % (n=1748) | -0.05 % (n=1744) | -0.11 % (n=1736) |
-| Squeeze (køb under stigning) | +0.01 % (n=874) | +0.01 % (n=864) | -0.00 % (n=838) | -0.03 % (n=838) | -0.05 % (n=830) |
+| Dyk (køb efter fald) | -0.02 % (n=1748) | -0.01 % (n=1737) | -0.04 % (n=1748) | -0.05 % (n=1744) | -0.11 % (n=1736) |
+| Squeeze (køb under stigning) | +0.01 % (n=876) | +0.01 % (n=876) | +0.01 % (n=855) | -0.03 % (n=838) | -0.05 % (n=832) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 8975 |
+| Binance | forbundet | 8978 |
 | Bybit | forbundet | 10250 |
-| Gate | forbundet | 9865 |
-| OKX | forbundet | 7107 |
+| Gate | forbundet | 9866 |
+| OKX | forbundet | 7111 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44923.6 |
-| ETH | 1400.61 |
-| SOL | 55.755 |
-| XRP | 0.74595 |
-| DOGE | 0.044865 |
-| HYPE | 62.5865 |
-| BNB | 435.415 |
+| BTC | 44920.9 |
+| ETH | 1399.95 |
+| SOL | 55.665 |
+| XRP | 0.74535 |
+| DOGE | 0.044795 |
+| HYPE | 62.4845 |
+| BNB | 435.025 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1644 |
+| har allerede mønten | 1645 |
 | risikoloft nået | 707 |
