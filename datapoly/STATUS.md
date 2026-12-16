@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 17/12 00:13. Kører. Startet 15/12 18:01.
+Opdateret 17/12 00:18. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 17/12 00:13. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2562 |
+| Signaler set | 2569 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1154) | -0.00 % (n=1146) | -0.00 % (n=1142) | -0.01 % (n=1129) | -0.02 % (n=1103) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1401) | +0.01 % (n=1403) | -0.02 % (n=1390) | -0.02 % (n=1379) | -0.04 % (n=1358) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1154) | -0.00 % (n=1149) | -0.00 % (n=1143) | -0.01 % (n=1131) | -0.02 % (n=1105) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1409) | +0.00 % (n=1407) | -0.02 % (n=1396) | -0.02 % (n=1384) | -0.04 % (n=1363) |
 
 ## Seneste handler
 
@@ -55,7 +55,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 |---|---|---|
 | Binance | forbundet | 6535 |
 | Bybit | forbundet | 7213 |
-| Gate | forbundet | 6779 |
+| Gate | forbundet | 6781 |
 | OKX | forbundet | 5151 |
 | Polymarket | forbundet | 0 |
 
@@ -63,18 +63,18 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43954.4 |
-| ETH | 1355.59 |
-| SOL | 54.385 |
+| BTC | 43985.9 |
+| ETH | 1357.24 |
+| SOL | 54.345 |
 | XRP | 0.73325 |
-| DOGE | 0.043995 |
-| HYPE | 63.0565 |
-| BNB | 429.555 |
+| DOGE | 0.044025 |
+| HYPE | 62.83 |
+| BNB | 429.64 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1841 |
+| kun logget | 1848 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
