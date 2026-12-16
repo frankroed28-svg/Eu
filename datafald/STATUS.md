@@ -1,6 +1,6 @@
 # eu: køb efter kraftige fald (papirpenge)
 
-Opdateret 16/12 08:26. Kører. Startet 14/12 18:31.
+Opdateret 16/12 08:31. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
@@ -45,22 +45,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 8321 |
-| Bybit | forbundet | 9857 |
-| Gate | forbundet | 9544 |
-| OKX | forbundet | 6837 |
+| Binance | forbundet | 8336 |
+| Bybit | forbundet | 9860 |
+| Gate | forbundet | 9545 |
+| OKX | forbundet | 6841 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44223.1 |
-| ETH | 1392.76 |
-| SOL | 55.315 |
-| XRP | 0.73935 |
-| DOGE | 0.044155 |
-| HYPE | 63.1645 |
-| BNB | 431.065 |
+| BTC | 44196.8 |
+| ETH | 1391.61 |
+| SOL | 55.335 |
+| XRP | 0.73995 |
+| DOGE | 0.044195 |
+| HYPE | 63.237 |
+| BNB | 430.755 |
 
 ## Hvorfor den lod være
 
