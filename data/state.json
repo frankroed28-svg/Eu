@@ -52921,7 +52921,8 @@
    "after": [
     0.0,
     -0.0012883040397534407,
-    0.001104260605502727
+    0.001104260605502727,
+    0.0022085212110056762
    ]
   },
   {
@@ -53178,8 +53179,8 @@
   "risikoloft n\u00e5et": 789,
   "kun logget": 770
  },
- "updated": 1797461165.566242,
- "running": true,
+ "updated": 1797461230.565252,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "OKX": "forbundet",
@@ -53188,13 +53189,13 @@
  },
  "value": 428.1686739754299,
  "prices": {
-  "BTC": "44094.2",
-  "ETH": "1358.84",
-  "SOL": "54.485",
-  "XRP": "0.73445",
-  "DOGE": "0.043985",
-  "HYPE": "63.054",
-  "BNB": "430.275"
+  "BTC": "ingen pris",
+  "ETH": "ingen pris",
+  "SOL": "ingen pris",
+  "XRP": "ingen pris",
+  "DOGE": "ingen pris",
+  "HYPE": "ingen pris",
+  "BNB": "ingen pris"
  },
  "mu": {
   "BTC": 0.019000000000000003,
