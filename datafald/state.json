@@ -661,25 +661,25 @@
   "fald": "Fald (k\u00f8b efter kraftigt fald)"
  },
  "prices": {
-  "BTC": "43820.9",
-  "ETH": "1348.11",
-  "SOL": "53.795",
-  "XRP": "0.72665",
-  "DOGE": "0.043445",
-  "HYPE": "62.584",
-  "BNB": "425.905"
+  "BTC": "ingen pris",
+  "ETH": "ingen pris",
+  "SOL": "ingen pris",
+  "XRP": "ingen pris",
+  "DOGE": "ingen pris",
+  "HYPE": "ingen pris",
+  "BNB": "ingen pris"
  },
  "mu": {
-  "BTC": 0.023000000000000003,
+  "BTC": 0.02288888888888889,
   "ETH": 0.010888888888888889,
-  "SOL": 0.0022222222222222222,
-  "XRP": 0.002444444444444445,
+  "SOL": 0.0021111111111111113,
+  "XRP": 0.0023333333333333335,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
  },
- "updated": 1797455875.1864033,
- "running": true,
+ "updated": 1797455984.0012429,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
