@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 14:53. Kører. Startet 15/12 18:01.
+Opdateret 16/12 14:58. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 14:53. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 1765 |
+| Signaler set | 1772 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=786) | +0.02 % (n=780) | +0.02 % (n=776) | +0.00 % (n=776) | -0.03 % (n=755) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=973) | -0.01 % (n=972) | -0.05 % (n=964) | -0.05 % (n=947) | -0.07 % (n=917) |
+| Op (Polymarket tror på stigning) | +0.01 % (n=794) | +0.02 % (n=781) | +0.02 % (n=776) | +0.00 % (n=776) | -0.03 % (n=760) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=973) | -0.01 % (n=978) | -0.05 % (n=971) | -0.05 % (n=954) | -0.07 % (n=919) |
 
 ## Seneste handler
 
@@ -53,8 +53,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3657 |
-| Bybit | forbundet | 3265 |
+| Binance | forbundet | 3660 |
+| Bybit | forbundet | 3268 |
 | Gate | forbundet | 3065 |
 | OKX | forbundet | 2893 |
 | Polymarket | forbundet | 0 |
@@ -63,18 +63,18 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43799.6 |
-| ETH | 1368.53 |
-| SOL | 55.085 |
-| XRP | 0.73235 |
+| BTC | 43802.6 |
+| ETH | 1370.28 |
+| SOL | 55.075 |
+| XRP | 0.73295 |
 | DOGE | 0.043715 |
-| HYPE | 62.1055 |
-| BNB | 426.44 |
+| HYPE | 62.2405 |
+| BNB | 426.805 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1044 |
+| kun logget | 1051 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
