@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 01:20. Kører. Startet 14/12 13:54.
+Opdateret 16/12 01:25. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$442.69** |
-| Resultat | $-57.31 |
+| **Værdi** | **$442.34** |
+| Resultat | $-57.66 |
 | Afsluttede handler | 256 (86 med gevinst) |
-| Åbne handler | 1 |
+| Åbne handler | 3 |
 | Betalt i gebyr | ca. $47.25 |
-| Signaler set | 2482 |
+| Signaler set | 2485 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1686) | -0.02 % (n=1675) | -0.05 % (n=1658) | -0.09 % (n=1634) | -0.15 % (n=1603) |
-| Squeeze (køb under stigning) | +0.01 % (n=791) | -0.00 % (n=792) | -0.01 % (n=794) | -0.02 % (n=794) | -0.06 % (n=791) |
+| Dyk (køb efter fald) | -0.02 % (n=1686) | -0.02 % (n=1675) | -0.05 % (n=1681) | -0.09 % (n=1637) | -0.15 % (n=1610) |
+| Squeeze (køb under stigning) | +0.01 % (n=794) | -0.00 % (n=792) | -0.01 % (n=794) | -0.02 % (n=794) | -0.06 % (n=791) |
 
 ## Seneste handler
 
@@ -53,26 +53,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 8609 |
-| Bybit | forbundet | 10103 |
-| Gate | forbundet | 9688 |
-| OKX | forbundet | 6800 |
+| Binance | forbundet | 8623 |
+| Bybit | forbundet | 10105 |
+| Gate | forbundet | 9692 |
+| OKX | forbundet | 6809 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44319.1 |
-| ETH | 1381.05 |
-| SOL | 54.945 |
-| XRP | 0.73955 |
-| DOGE | 0.044175 |
-| HYPE | 61.8145 |
-| BNB | 430.33 |
+| BTC | 44356.2 |
+| ETH | 1384.01 |
+| SOL | 55.065 |
+| XRP | 0.74095 |
+| DOGE | 0.044265 |
+| HYPE | 61.878 |
+| BNB | 430.845 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1539 |
+| har allerede mønten | 1540 |
 | risikoloft nået | 686 |
