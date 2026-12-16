@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 16/12 15:03. Kører. Startet 15/12 18:01.
+Opdateret 16/12 15:08. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 16/12 15:03. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 1779 |
+| Signaler set | 1786 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=801) | +0.02 % (n=788) | +0.02 % (n=782) | +0.00 % (n=777) | -0.03 % (n=763) |
-| Ned (kun logget, kan ikke handles) | -0.01 % (n=973) | -0.01 % (n=978) | -0.05 % (n=972) | -0.05 % (n=960) | -0.08 % (n=923) |
+| Op (Polymarket tror på stigning) | +0.01 % (n=801) | +0.02 % (n=795) | +0.02 % (n=783) | -0.00 % (n=780) | -0.03 % (n=763) |
+| Ned (kun logget, kan ikke handles) | -0.01 % (n=980) | -0.01 % (n=978) | -0.05 % (n=978) | -0.05 % (n=964) | -0.08 % (n=930) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3663 |
+| Binance | forbundet | 3674 |
 | Bybit | forbundet | 3268 |
-| Gate | forbundet | 3067 |
-| OKX | forbundet | 2893 |
+| Gate | forbundet | 3071 |
+| OKX | forbundet | 2895 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 43790.9 |
-| ETH | 1369.59 |
-| SOL | 55.025 |
-| XRP | 0.73255 |
-| DOGE | 0.043725 |
-| HYPE | 62.3105 |
-| BNB | 426.715 |
+| BTC | 43752.6 |
+| ETH | 1367.24 |
+| SOL | 54.965 |
+| XRP | 0.73265 |
+| DOGE | 0.043665 |
+| HYPE | 62.005 |
+| BNB | 426.405 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1058 |
+| kun logget | 1065 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
