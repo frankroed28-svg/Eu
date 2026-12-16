@@ -1,15 +1,15 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 16/12 09:55. Kører. Startet 14/12 13:54.
+Opdateret 16/12 10:00. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
-| **Værdi** | **$432.39** |
-| Resultat | $-67.61 |
+| **Værdi** | **$431.97** |
+| Resultat | $-68.03 |
 | Afsluttede handler | 310 (103 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $56.32 |
-| Signaler set | 2940 |
+| Signaler set | 2945 |
 
 ## Pr. strategi
 
@@ -24,8 +24,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.02 % (n=1950) | -0.01 % (n=1938) | -0.04 % (n=1945) | -0.05 % (n=1935) | -0.11 % (n=1915) |
-| Squeeze (køb under stigning) | +0.01 % (n=980) | -0.00 % (n=981) | -0.00 % (n=983) | -0.02 % (n=982) | -0.04 % (n=973) |
+| Dyk (køb efter fald) | -0.02 % (n=1958) | -0.01 % (n=1943) | -0.04 % (n=1948) | -0.05 % (n=1939) | -0.11 % (n=1915) |
+| Squeeze (køb under stigning) | +0.01 % (n=980) | -0.00 % (n=981) | -0.00 % (n=983) | -0.02 % (n=983) | -0.04 % (n=979) |
 
 ## Seneste handler
 
@@ -51,26 +51,26 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 9851 |
-| Bybit | forbundet | 10858 |
-| Gate | forbundet | 10480 |
-| OKX | forbundet | 7775 |
+| Binance | forbundet | 9880 |
+| Bybit | forbundet | 10876 |
+| Gate | forbundet | 10519 |
+| OKX | forbundet | 7798 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44321.8 |
-| ETH | 1383.61 |
-| SOL | 55.585 |
-| XRP | 0.74055 |
-| DOGE | 0.044175 |
-| HYPE | 63.9075 |
-| BNB | 429.825 |
+| BTC | 44250.1 |
+| ETH | 1379.26 |
+| SOL | 55.525 |
+| XRP | 0.74045 |
+| DOGE | 0.044115 |
+| HYPE | 63.9025 |
+| BNB | 429.44 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| har allerede mønten | 1859 |
-| risikoloft nået | 768 |
+| har allerede mønten | 1863 |
+| risikoloft nået | 769 |
