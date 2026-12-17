@@ -1,14 +1,14 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 17/12 19:34. Kører. Startet 14/12 18:31.
+Opdateret 17/12 19:39. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$499.77** |
-| Resultat | $-0.23 |
-| Afsluttede handler | 66 (29 med gevinst) |
-| Åbne handler | 1 |
-| Betalt i gebyr | ca. $11.95 |
+| **Værdi** | **$499.46** |
+| Resultat | $-0.54 |
+| Afsluttede handler | 67 (29 med gevinst) |
+| Åbne handler | 0 |
+| Betalt i gebyr | ca. $12.15 |
 | Signaler set | 168 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Trend (køb ved ny top) | 66 | 29 | $+0.36 |
+| Trend (køb ved ny top) | 67 | 29 | $-0.54 |
 
 ## Prisen efter et signal
 
@@ -31,6 +31,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 17/12 19:11 | BTC | trend | stop | $-0.90 |
 | 17/12 17:37 | DOGE | trend | gevinst | $+1.28 |
 | 17/12 17:51 | SOL | trend | gevinst | $+0.63 |
 | 17/12 17:42 | ETH | trend | gevinst | $+1.31 |
@@ -45,28 +46,27 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 17/12 05:43 | ETH | trend | tid | $+0.27 |
 | 17/12 07:45 | BTC | trend | stop | $-0.26 |
 | 17/12 02:36 | SOL | trend | tid | $+1.08 |
-| 17/12 03:07 | HYPE | trend | stop | $-0.09 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 16124 |
-| Bybit | forbundet | 19168 |
-| Gate | forbundet | 19961 |
-| OKX | forbundet | 12445 |
+| Binance | forbundet | 16153 |
+| Bybit | forbundet | 19184 |
+| Gate | forbundet | 19971 |
+| OKX | forbundet | 12475 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 46260.4 |
-| ETH | 1492.91 |
-| SOL | 58.125 |
-| XRP | 0.77885 |
-| DOGE | 0.047445 |
-| HYPE | 65.7295 |
-| BNB | 445.52 |
+| BTC | 46139.4 |
+| ETH | 1487.61 |
+| SOL | 57.975 |
+| XRP | 0.77625 |
+| DOGE | 0.047325 |
+| HYPE | 65.4725 |
+| BNB | 444.415 |
 
 ## Hvorfor den lod være
 
