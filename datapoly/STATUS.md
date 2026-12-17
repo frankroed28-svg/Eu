@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 17/12 01:33. Kører. Startet 15/12 18:01.
+Opdateret 17/12 01:38. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 17/12 01:33. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2674 |
+| Signaler set | 2681 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1221) | -0.00 % (n=1209) | -0.00 % (n=1205) | -0.01 % (n=1199) | -0.02 % (n=1153) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1447) | +0.01 % (n=1452) | -0.01 % (n=1439) | -0.01 % (n=1428) | -0.04 % (n=1427) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1228) | -0.00 % (n=1216) | -0.00 % (n=1210) | -0.01 % (n=1200) | -0.02 % (n=1156) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1447) | +0.01 % (n=1452) | -0.01 % (n=1441) | -0.01 % (n=1434) | -0.03 % (n=1431) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6721 |
-| Bybit | forbundet | 7351 |
-| Gate | forbundet | 6879 |
-| OKX | forbundet | 5242 |
+| Binance | forbundet | 6791 |
+| Bybit | forbundet | 7530 |
+| Gate | forbundet | 7018 |
+| OKX | forbundet | 5278 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44249.1 |
-| ETH | 1365.24 |
-| SOL | 54.315 |
-| XRP | 0.73345 |
-| DOGE | 0.044105 |
-| HYPE | 64.2795 |
-| BNB | 430.795 |
+| BTC | 44492.9 |
+| ETH | 1372.36 |
+| SOL | 54.525 |
+| XRP | 0.73525 |
+| DOGE | 0.044315 |
+| HYPE | 64.5085 |
+| BNB | 432.075 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 1953 |
+| kun logget | 1960 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
