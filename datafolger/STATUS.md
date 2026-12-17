@@ -1,6 +1,6 @@
 # eu: altcoins, der halter efter BTC (papirpenge)
 
-Opdateret 17/12 17:55. Kører. Startet 14/12 18:31.
+Opdateret 17/12 18:00. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
@@ -25,7 +25,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Følger (halter efter BTC) | +0.02 % (n=281) | +0.03 % (n=280) | +0.04 % (n=280) | +0.02 % (n=280) | +0.10 % (n=280) |
+| Følger (halter efter BTC) | +0.02 % (n=281) | +0.03 % (n=281) | +0.04 % (n=280) | +0.02 % (n=280) | +0.10 % (n=280) |
 
 ## Seneste handler
 
@@ -51,22 +51,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 15688 |
-| Bybit | forbundet | 18692 |
-| Gate | forbundet | 19268 |
-| OKX | forbundet | 12076 |
+| Binance | forbundet | 15709 |
+| Bybit | forbundet | 18695 |
+| Gate | forbundet | 19279 |
+| OKX | forbundet | 12085 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45745.8 |
-| ETH | 1478.36 |
-| SOL | 57.575 |
-| XRP | 0.77185 |
-| DOGE | 0.047175 |
-| HYPE | 66.216 |
-| BNB | 441.35 |
+| BTC | 45871.4 |
+| ETH | 1484.2 |
+| SOL | 57.755 |
+| XRP | 0.77245 |
+| DOGE | 0.047295 |
+| HYPE | 66.3545 |
+| BNB | 442.25 |
 
 ## Hvorfor den lod være
 
