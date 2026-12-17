@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 17/12 05:15. Kører. Startet 15/12 18:01.
+Opdateret 17/12 05:20. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 17/12 05:15. Kører. Startet 15/12 18:01.
 | Afsluttede handler | 212 (58 med gevinst) |
 | Åbne handler | 0 |
 | Betalt i gebyr | ca. $38.92 |
-| Signaler set | 2982 |
+| Signaler set | 2991 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
 
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.00 % (n=1408) | +0.00 % (n=1403) | +0.02 % (n=1392) | +0.03 % (n=1386) | +0.07 % (n=1356) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1568) | +0.01 % (n=1570) | +0.00 % (n=1560) | +0.02 % (n=1549) | +0.02 % (n=1538) |
+| Op (Polymarket tror på stigning) | +0.00 % (n=1414) | +0.00 % (n=1403) | +0.02 % (n=1399) | +0.03 % (n=1390) | +0.07 % (n=1356) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1569) | +0.01 % (n=1573) | +0.00 % (n=1560) | +0.02 % (n=1552) | +0.02 % (n=1539) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7401 |
+| Binance | forbundet | 7406 |
 | Bybit | forbundet | 8151 |
 | Gate | forbundet | 7596 |
-| OKX | forbundet | 5622 |
+| OKX | forbundet | 5623 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44963.9 |
-| ETH | 1393.89 |
-| SOL | 55.395 |
-| XRP | 0.74375 |
-| DOGE | 0.044855 |
-| HYPE | 66.3425 |
-| BNB | 433.485 |
+| BTC | 45051.1 |
+| ETH | 1397.22 |
+| SOL | 55.545 |
+| XRP | 0.74455 |
+| DOGE | 0.044935 |
+| HYPE | 66.1035 |
+| BNB | 434.09 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 2261 |
+| kun logget | 2270 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
