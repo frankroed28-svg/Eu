@@ -3263,7 +3263,7 @@
  "since": 1797269463.775361,
  "liqs": {
   "Gate": 15697,
-  "Binance": 13635,
+  "Binance": 13637,
   "Bybit": 16301,
   "OKX": 10547
  },
@@ -3276,30 +3276,30 @@
   "trend": "Trend (k\u00f8b ved ny top)"
  },
  "prices": {
-  "BTC": "45193.4",
-  "ETH": "1409.01",
-  "SOL": "56.355",
-  "XRP": "0.75765",
-  "DOGE": "0.045655",
-  "HYPE": "65.4255",
-  "BNB": "434.685"
+  "BTC": "ingen pris",
+  "ETH": "ingen pris",
+  "SOL": "ingen pris",
+  "XRP": "ingen pris",
+  "DOGE": "ingen pris",
+  "HYPE": "ingen pris",
+  "BNB": "ingen pris"
  },
  "mu": {
-  "BTC": 0.01566666666666667,
-  "ETH": 0.009,
+  "BTC": 0.015777777777777776,
+  "ETH": 0.009111111111111111,
   "SOL": 0.003777777777777778,
   "XRP": 0.002,
   "DOGE": 0.0033333333333333335,
   "HYPE": 0.002,
   "BNB": 0.002
  },
- "updated": 1797497334.6859653,
- "running": true,
+ "updated": 1797497429.0127227,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
   "OKX": "forbundet",
   "Gate": "forbundet"
  },
- "value": 497.4801866410055
+ "value": 497.4491439580396
 }
