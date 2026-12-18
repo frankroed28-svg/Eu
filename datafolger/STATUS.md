@@ -1,6 +1,6 @@
 # eu: altcoins, der halter efter BTC (papirpenge)
 
-Opdateret 18/12 05:21. Kører. Startet 14/12 18:31.
+Opdateret 18/12 05:26. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
@@ -60,13 +60,13 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44741.4 |
-| ETH | 1428.8 |
-| SOL | 55.625 |
-| XRP | 0.76465 |
+| BTC | 44749.4 |
+| ETH | 1429.01 |
+| SOL | 55.675 |
+| XRP | 0.76485 |
 | DOGE | 0.045835 |
-| HYPE | 62.8305 |
-| BNB | 433.91 |
+| HYPE | 62.902 |
+| BNB | 433.965 |
 
 ## Hvorfor den lod være
 
