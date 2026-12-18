@@ -1,11 +1,11 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 18/12 12:10. Kører. Startet 14/12 18:31.
+Opdateret 18/12 12:15. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$495.48** |
-| Resultat | $-4.52 |
+| **Værdi** | **$494.98** |
+| Resultat | $-5.02 |
 | Afsluttede handler | 77 (31 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $13.83 |
@@ -25,7 +25,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Trend (køb ved ny top) | +0.01 % (n=189) | +0.03 % (n=188) | +0.05 % (n=188) | +0.07 % (n=182) | +0.09 % (n=180) |
+| Trend (køb ved ny top) | +0.01 % (n=189) | +0.03 % (n=189) | +0.05 % (n=188) | +0.08 % (n=184) | +0.09 % (n=180) |
 
 ## Seneste handler
 
@@ -51,22 +51,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 19071 |
-| Bybit | forbundet | 21014 |
-| Gate | forbundet | 21800 |
+| Binance | forbundet | 19073 |
+| Bybit | forbundet | 21015 |
+| Gate | forbundet | 21803 |
 | OKX | forbundet | 14798 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44634.9 |
-| ETH | 1443.99 |
-| SOL | 55.495 |
-| XRP | 0.76335 |
-| DOGE | 0.045945 |
-| HYPE | 63.644 |
-| BNB | 433.99 |
+| BTC | 44603.4 |
+| ETH | 1440.66 |
+| SOL | 55.445 |
+| XRP | 0.76205 |
+| DOGE | 0.045895 |
+| HYPE | 63.7755 |
+| BNB | 433.78 |
 
 ## Hvorfor den lod være
 
