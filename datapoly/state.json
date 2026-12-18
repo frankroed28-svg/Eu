@@ -51245,10 +51245,10 @@
  ],
  "since": 1797354118.7484736,
  "liqs": {
-  "OKX": 12315,
-  "Bybit": 15198,
-  "Binance": 15777,
-  "Gate": 16349
+  "OKX": 12316,
+  "Bybit": 15204,
+  "Binance": 15787,
+  "Gate": 16354
  },
  "skips": {
   "kun logget": 5711,
@@ -51261,25 +51261,25 @@
   "ned": "Ned (kun logget, kan ikke handles)"
  },
  "prices": {
-  "BTC": "45600.4",
-  "ETH": "1495.51",
-  "SOL": "57.255",
-  "XRP": "0.76905",
-  "DOGE": "0.047545",
-  "HYPE": "65.7365",
-  "BNB": "443.065"
+  "BTC": "ingen pris",
+  "ETH": "ingen pris",
+  "SOL": "ingen pris",
+  "XRP": "ingen pris",
+  "DOGE": "ingen pris",
+  "HYPE": "ingen pris",
+  "BNB": "ingen pris"
  },
  "mu": {
-  "BTC": 0.013555555555555557,
-  "ETH": 0.013222222222222222,
+  "BTC": 0.01411111111111111,
+  "ETH": 0.014888888888888889,
   "SOL": 0.0057777777777777775,
   "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
   "BNB": 0.002
  },
- "updated": 1797627519.5333197,
- "running": true,
+ "updated": 1797627604.9337227,
+ "running": false,
  "feeds": {
   "Bybit": "forbundet",
   "Binance": "forbundet",
