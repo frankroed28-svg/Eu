@@ -1,6 +1,6 @@
 # eu: Polymarket som signal (papirpenge)
 
-Opdateret 18/12 08:26. Kører. Startet 15/12 18:01.
+Opdateret 18/12 08:31. Kører. Startet 15/12 18:01.
 
 | | |
 |---|---|
@@ -26,8 +26,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Op (Polymarket tror på stigning) | +0.01 % (n=1565) | +0.02 % (n=1565) | +0.04 % (n=1561) | +0.06 % (n=1554) | +0.13 % (n=1530) |
-| Ned (kun logget, kan ikke handles) | -0.00 % (n=1426) | -0.01 % (n=1425) | +0.01 % (n=1412) | +0.03 % (n=1399) | +0.06 % (n=1382) |
+| Op (Polymarket tror på stigning) | +0.01 % (n=1560) | +0.02 % (n=1561) | +0.04 % (n=1559) | +0.06 % (n=1557) | +0.13 % (n=1527) |
+| Ned (kun logget, kan ikke handles) | -0.00 % (n=1437) | -0.01 % (n=1431) | +0.00 % (n=1415) | +0.03 % (n=1399) | +0.06 % (n=1387) |
 
 ## Seneste handler
 
@@ -53,28 +53,28 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 12788 |
-| Bybit | forbundet | 12791 |
-| Gate | forbundet | 13618 |
-| OKX | forbundet | 9873 |
+| Binance | forbundet | 12790 |
+| Bybit | forbundet | 12792 |
+| Gate | forbundet | 13620 |
+| OKX | forbundet | 9875 |
 | Polymarket | forbundet | 0 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44841.6 |
-| ETH | 1429.76 |
-| SOL | 55.645 |
-| XRP | 0.76215 |
-| DOGE | 0.045995 |
-| HYPE | 63.8705 |
-| BNB | 432.84 |
+| BTC | 44822.2 |
+| ETH | 1429.39 |
+| SOL | 55.615 |
+| XRP | 0.76145 |
+| DOGE | 0.045975 |
+| HYPE | 63.9005 |
+| BNB | 432.47 |
 
 ## Hvorfor den lod være
 
 | Grund | Antal |
 |---|---|
-| kun logget | 4577 |
+| kun logget | 4583 |
 | risikoloft nået | 332 |
 | har allerede mønten | 177 |
