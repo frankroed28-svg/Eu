@@ -7086,10 +7086,10 @@
  ],
  "since": 1797269462.159599,
  "liqs": {
-  "Gate": 23214,
-  "Binance": 20224,
-  "Bybit": 22297,
-  "OKX": 15563
+  "Gate": 23221,
+  "Binance": 20231,
+  "Bybit": 22298,
+  "OKX": 15580
  },
  "skips": {
   "risikoloft n\u00e5et": 39,
@@ -7101,30 +7101,30 @@
   "folger": "F\u00f8lger (halter efter BTC)"
  },
  "prices": {
-  "BTC": "ingen pris",
-  "ETH": "ingen pris",
-  "SOL": "ingen pris",
-  "XRP": "ingen pris",
-  "DOGE": "ingen pris",
-  "HYPE": "ingen pris",
-  "BNB": "ingen pris"
+  "BTC": "44936.6",
+  "ETH": "1469.11",
+  "SOL": "55.655",
+  "XRP": "0.76325",
+  "DOGE": "0.046395",
+  "HYPE": "64.2505",
+  "BNB": "437.515"
  },
  "mu": {
-  "BTC": 0.1328888888888889,
-  "ETH": 0.14433333333333334,
-  "SOL": 0.02288888888888889,
-  "XRP": 0.014666666666666668,
-  "DOGE": 0.008888888888888889,
-  "HYPE": 0.0031111111111111114,
-  "BNB": 0.0057777777777777775
+  "BTC": 0.004666666666666667,
+  "ETH": 0.013333333333333334,
+  "SOL": 0.002,
+  "XRP": 0.002,
+  "DOGE": 0.002,
+  "HYPE": 0.002,
+  "BNB": 0.002
  },
- "updated": 1797606624.4341023,
- "running": false,
+ "updated": 1797606738.9276216,
+ "running": true,
  "feeds": {
-  "Binance": "forbundet",
-  "Bybit": "forbundet",
   "OKX": "forbundet",
-  "Gate": "forbundet"
+  "Binance": "forbundet",
+  "Gate": "forbundet",
+  "Bybit": "forbundet"
  },
  "value": 483.02508628028727
 }
