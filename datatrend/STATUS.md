@@ -1,11 +1,11 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 18/12 12:35. Kører. Startet 14/12 18:31.
+Opdateret 18/12 12:40. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$494.63** |
-| Resultat | $-5.37 |
+| **Værdi** | **$494.43** |
+| Resultat | $-5.57 |
 | Afsluttede handler | 77 (31 med gevinst) |
 | Åbne handler | 3 |
 | Betalt i gebyr | ca. $13.83 |
@@ -25,7 +25,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Trend (køb ved ny top) | +0.01 % (n=189) | +0.03 % (n=189) | +0.05 % (n=189) | +0.08 % (n=188) | +0.09 % (n=180) |
+| Trend (køb ved ny top) | +0.01 % (n=189) | +0.03 % (n=189) | +0.05 % (n=189) | +0.07 % (n=189) | +0.09 % (n=180) |
 
 ## Seneste handler
 
@@ -60,13 +60,13 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44489.9 |
-| ETH | 1442.12 |
-| SOL | 55.345 |
-| XRP | 0.75895 |
-| DOGE | 0.045875 |
-| HYPE | 63.548 |
-| BNB | 433.555 |
+| BTC | 44457.4 |
+| ETH | 1440.86 |
+| SOL | 55.325 |
+| XRP | 0.75925 |
+| DOGE | 0.045805 |
+| HYPE | 63.659 |
+| BNB | 433.255 |
 
 ## Hvorfor den lod være
 
