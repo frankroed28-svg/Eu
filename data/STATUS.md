@@ -1,6 +1,6 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 19/12 00:18. Kører. Startet 14/12 13:54.
+Opdateret 19/12 00:23. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
@@ -24,8 +24,8 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Efter | 1 min | 5 min | 15 min | 30 min | 60 min |
 |---|---|---|---|---|---|
-| Dyk (køb efter fald) | -0.01 % (n=1325) | -0.02 % (n=1323) | -0.05 % (n=1321) | +0.00 % (n=1316) | +0.14 % (n=1296) |
-| Squeeze (køb under stigning) | +0.02 % (n=1672) | +0.03 % (n=1669) | +0.07 % (n=1661) | +0.13 % (n=1672) | +0.23 % (n=1664) |
+| Dyk (køb efter fald) | -0.01 % (n=1325) | -0.02 % (n=1323) | -0.05 % (n=1323) | +0.00 % (n=1316) | +0.14 % (n=1301) |
+| Squeeze (køb under stigning) | +0.02 % (n=1672) | +0.03 % (n=1669) | +0.07 % (n=1661) | +0.13 % (n=1672) | +0.23 % (n=1666) |
 
 ## Seneste handler
 
@@ -51,22 +51,22 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 23378 |
-| Bybit | forbundet | 24824 |
-| Gate | forbundet | 26077 |
-| OKX | forbundet | 18312 |
+| Binance | forbundet | 23381 |
+| Bybit | forbundet | 24825 |
+| Gate | forbundet | 26078 |
+| OKX | forbundet | 18316 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 45674.6 |
-| ETH | 1517.26 |
-| SOL | 57.625 |
-| XRP | 0.76985 |
-| DOGE | 0.047795 |
-| HYPE | 66.6825 |
-| BNB | 442.705 |
+| BTC | 45609.6 |
+| ETH | 1515.47 |
+| SOL | 57.645 |
+| XRP | 0.76965 |
+| DOGE | 0.047775 |
+| HYPE | 66.7065 |
+| BNB | 442.245 |
 
 ## Hvorfor den lod være
 
