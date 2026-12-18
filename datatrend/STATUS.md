@@ -1,14 +1,14 @@
 # eu: køb ved ny top (papirpenge)
 
-Opdateret 18/12 08:40. Kører. Startet 14/12 18:31.
+Opdateret 18/12 08:45. Kører. Startet 14/12 18:31.
 
 | | |
 |---|---|
-| **Værdi** | **$495.13** |
-| Resultat | $-4.87 |
-| Afsluttede handler | 72 (30 med gevinst) |
-| Åbne handler | 3 |
-| Betalt i gebyr | ca. $13.14 |
+| **Værdi** | **$494.77** |
+| Resultat | $-5.23 |
+| Afsluttede handler | 73 (31 med gevinst) |
+| Åbne handler | 2 |
+| Betalt i gebyr | ca. $13.34 |
 | Signaler set | 180 |
 
 Under 300 handler: resultatet kan sagtens være held eller uheld.
@@ -17,7 +17,7 @@ Under 300 handler: resultatet kan sagtens være held eller uheld.
 
 | Strategi | Handler | Med gevinst | Resultat |
 |---|---|---|---|
-| Trend (køb ved ny top) | 72 | 30 | $-5.10 |
+| Trend (køb ved ny top) | 73 | 31 | $-4.65 |
 
 ## Prisen efter et signal
 
@@ -31,6 +31,7 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Tid | Mønt | Strategi | Udgang | Resultat |
 |---|---|---|---|---|
+| 18/12 05:35 | HYPE | trend | gevinst | $+0.44 |
 | 18/12 04:47 | XRP | trend | stop | $-0.96 |
 | 18/12 02:32 | DOGE | trend | stop | $-1.72 |
 | 18/12 02:32 | BNB | trend | stop | $-1.00 |
@@ -45,28 +46,27 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 | 17/12 11:17 | BTC | trend | gevinst | $+0.46 |
 | 17/12 10:44 | HYPE | trend | gevinst | $+0.52 |
 | 17/12 12:06 | ETH | trend | stop | $-0.34 |
-| 17/12 10:47 | DOGE | trend | gevinst | $-0.18 |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 18544 |
+| Binance | forbundet | 18548 |
 | Bybit | forbundet | 20696 |
-| Gate | forbundet | 21447 |
+| Gate | forbundet | 21448 |
 | OKX | forbundet | 14514 |
 
 ## Mønter på OKX
 
 | Mønt | Pris |
 |---|---|
-| BTC | 44887.4 |
-| ETH | 1431.05 |
+| BTC | 44814.8 |
+| ETH | 1430.22 |
 | SOL | 55.705 |
-| XRP | 0.76255 |
-| DOGE | 0.046055 |
-| HYPE | 63.573 |
-| BNB | 433.165 |
+| XRP | 0.76215 |
+| DOGE | 0.046025 |
+| HYPE | 63.564 |
+| BNB | 432.665 |
 
 ## Hvorfor den lod være
 
