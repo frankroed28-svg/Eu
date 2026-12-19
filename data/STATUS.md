@@ -1,6 +1,6 @@
 # eu: kaskader på almindelig kryptohandel (papirpenge)
 
-Opdateret 19/12 16:19. Kører. Startet 14/12 13:54.
+Opdateret 19/12 16:24. Kører. Startet 14/12 13:54.
 
 | | |
 |---|---|
@@ -60,13 +60,13 @@ Gennemsnitlig kursændring efter hvert signal, uanset om botten handlede. En han
 
 | Mønt | Pris |
 |---|---|
-| BTC | 47271.6 |
-| ETH | 1562.68 |
-| SOL | 60.365 |
-| XRP | 0.79865 |
-| DOGE | 0.050015 |
-| HYPE | 65.9795 |
-| BNB | 456.105 |
+| BTC | 47337.9 |
+| ETH | 1564.05 |
+| SOL | 60.455 |
+| XRP | 0.79925 |
+| DOGE | 0.050165 |
+| HYPE | 65.972 |
+| BNB | 456.635 |
 
 ## Hvorfor den lod være
 
