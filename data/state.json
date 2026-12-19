@@ -53223,8 +53223,8 @@
   "risikoloft n\u00e5et": 789,
   "kun logget": 4302
  },
- "updated": 1797709957.2731838,
- "running": false,
+ "updated": 1797710063.2531474,
+ "running": true,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
@@ -53233,18 +53233,18 @@
  },
  "value": 428.1686739754299,
  "prices": {
-  "BTC": "ingen pris",
-  "ETH": "ingen pris",
-  "SOL": "ingen pris",
-  "XRP": "ingen pris",
-  "DOGE": "ingen pris",
-  "HYPE": "ingen pris",
-  "BNB": "ingen pris"
+  "BTC": "47020.6",
+  "ETH": "1547.72",
+  "SOL": "59.875",
+  "XRP": "0.79145",
+  "DOGE": "0.049815",
+  "HYPE": "66.3585",
+  "BNB": "452.995"
  },
  "mu": {
-  "BTC": 0.0074444444444444445,
-  "ETH": 0.005666666666666667,
-  "SOL": 0.0025555555555555557,
+  "BTC": 0.002,
+  "ETH": 0.002,
+  "SOL": 0.002,
   "XRP": 0.002,
   "DOGE": 0.002,
   "HYPE": 0.002,
